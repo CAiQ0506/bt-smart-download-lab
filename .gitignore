@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+.venv/
+vendor/**/*.o
+vendor/**/ttorrent
+vendor/**/test_client
+vendor/**/test_smart
+vendor/**/test_strategy
+runtime/
+*.log
+!experiments/data/*.log
+!experiments/data/*/trials/*/client.log
+!results/prior-study/*/trials/*/client.log
+experiments/data/*/dataset/
+experiments/data/*/trials/*/download/
+*.torrent
+!fixtures/*.torrent

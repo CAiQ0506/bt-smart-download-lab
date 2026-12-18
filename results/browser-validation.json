@@ -1,0 +1,35 @@
+{
+  "passed": true,
+  "browser": "Managed Playwright with installed Edge; Browser plugin unavailable",
+  "url": "http://127.0.0.1:8870",
+  "viewports": [
+    {
+      "width": 1440,
+      "height": 1100
+    },
+    {
+      "width": 390,
+      "height": 844
+    }
+  ],
+  "checks": {
+    "title": true,
+    "nonblank": true,
+    "console_errors": 0,
+    "seed_upload": true,
+    "real_native_download": true,
+    "pause_resume": true,
+    "all_slices_green": true,
+    "deep_model_applied": true,
+    "experiment_filter": true,
+    "native_smoke_trials": 2,
+    "openapi": true,
+    "mobile_no_overflow": true
+  },
+  "download_job": "fe494d979ac846cc",
+  "experiment_jobs": [
+    "794bdab0e8a04238",
+    "a83d6e61f8054cb5",
+    "e5cb302ca7c84382"
+  ]
+}

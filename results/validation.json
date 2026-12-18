@@ -1,0 +1,111 @@
+{
+  "passed": true,
+  "research_trials": 285,
+  "parts": {
+    "joint": {
+      "runs": 162,
+      "passed": 162,
+      "source_sha256": "bfa780c04ca7d9501be6442b4e00a10f328fd71bd9d3ab0de0c0f2119360802c"
+    },
+    "download": {
+      "runs": 54,
+      "passed": 54,
+      "source_sha256": "656fb36d90d008619fd9be83cde5d5b7538e7c99a4ad129022188f3be5fe97f0"
+    },
+    "course": {
+      "runs": 9,
+      "passed": 9,
+      "source_sha256": "0d97ec6730d492ae3a48025190b9f0fe5a5ea6ab70501eaa15dbd2b6d63292b1"
+    },
+    "model-evaluation": {
+      "runs": 60,
+      "passed": 60,
+      "source_sha256": "c50349b4d7f496c7cfa7a30ff4f136ccbf6f54b6ea5abbb5673b401741b199e0"
+    }
+  },
+  "unit_tests": {
+    "tests": 15,
+    "failures": 0,
+    "errors": 0,
+    "passed": true
+  },
+  "browser_validation": {
+    "passed": true,
+    "browser": "Managed Playwright with installed Edge; Browser plugin unavailable",
+    "url": "http://127.0.0.1:8870",
+    "viewports": [
+      {
+        "width": 1440,
+        "height": 1100
+      },
+      {
+        "width": 390,
+        "height": 844
+      }
+    ],
+    "checks": {
+      "title": true,
+      "nonblank": true,
+      "console_errors": 0,
+      "seed_upload": true,
+      "real_native_download": true,
+      "pause_resume": true,
+      "all_slices_green": true,
+      "deep_model_applied": true,
+      "experiment_filter": true,
+      "native_smoke_trials": 2,
+      "openapi": true,
+      "mobile_no_overflow": true
+    },
+    "download_job": "fe494d979ac846cc",
+    "experiment_jobs": [
+      "794bdab0e8a04238",
+      "a83d6e61f8054cb5",
+      "e5cb302ca7c84382"
+    ]
+  },
+  "api_integrity": {
+    "passed": true,
+    "files_content_matched": 16,
+    "pieces_sha1_verified": 33,
+    "bytes": 8388721,
+    "source_sha256": "f7ea2ba27218bab7d88798dac5f227aae68beab99d2af256262e88ea050d5e38",
+    "native_neural_prior_consumed": true,
+    "pause_resume_and_complete": true
+  },
+  "inference_performance": {
+    "download": {
+      "repeats": 120,
+      "median_ms": 6.12806350000028,
+      "minimum_ms": 5.170114000065951,
+      "maximum_ms": 7.869503000051736,
+      "p95_ms": 7.019392000074731,
+      "platform": "Linux-6.18.40.1-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+      "python": "3.14.4",
+      "method": "includes model JSON loading, portable inference and candidate enumeration; outside native transfer timing"
+    },
+    "upload": {
+      "repeats": 120,
+      "median_ms": 7.23900949998324,
+      "minimum_ms": 6.0562249999520645,
+      "maximum_ms": 10.536285000057433,
+      "p95_ms": 9.10942600000908,
+      "platform": "Linux-6.18.40.1-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+      "python": "3.14.4",
+      "method": "includes model JSON loading, portable inference and candidate enumeration; outside native transfer timing"
+    }
+  },
+  "native_tests": "smart and deep priority boundary tests passed",
+  "publication_report_render": {
+    "passed": true,
+    "pages": 37,
+    "figures": 31,
+    "sha256": "262eaf33d428427e9587354990a0a250f345a531609d097789e43b535cc33d0c",
+    "font": "宋体",
+    "text_color": "black",
+    "headers": 0,
+    "review": "all pages reviewed; headings at page starts; no isolated overflow pages",
+    "minimum_body_bottom_ratio": 0.862
+  },
+  "prior_research_runs_packaged": 129
+}

@@ -1,0 +1,22 @@
+{
+  "download": {
+    "repeats": 120,
+    "median_ms": 6.12806350000028,
+    "minimum_ms": 5.170114000065951,
+    "maximum_ms": 7.869503000051736,
+    "p95_ms": 7.019392000074731,
+    "platform": "Linux-6.18.40.1-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+    "python": "3.14.4",
+    "method": "includes model JSON loading, portable inference and candidate enumeration; outside native transfer timing"
+  },
+  "upload": {
+    "repeats": 120,
+    "median_ms": 7.23900949998324,
+    "minimum_ms": 6.0562249999520645,
+    "maximum_ms": 10.536285000057433,
+    "p95_ms": 9.10942600000908,
+    "platform": "Linux-6.18.40.1-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+    "python": "3.14.4",
+    "method": "includes model JSON loading, portable inference and candidate enumeration; outside native transfer timing"
+  }
+}

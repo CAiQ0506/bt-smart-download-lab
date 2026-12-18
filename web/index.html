@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BT 智能下载实验台</title><link rel="icon" href="data:,"><link rel="stylesheet" href="/style.css"></head>
+<body><header><div class="brand-mark" aria-hidden="true">BT</div><div><h1>智能下载实验台</h1><p>下载管理与策略对照</p></div><div id="health" class="status">正在连接</div></header>
+<nav aria-label="页面导航"><button class="tab active" data-tab="download">下载任务</button><button class="tab" data-tab="experiments">实验对照</button><button class="tab" data-tab="interfaces">接口说明</button></nav>
+<main><div id="notice" role="status" hidden></div>
+<section id="download" class="tab-panel"><aside class="panel config"><h2>新建下载</h2>
+<label class="upload" for="torrent-file"><span class="upload-icon" aria-hidden="true">＋</span><strong>选择种子文件</strong><span>支持 .torrent 文件</span><input id="torrent-file" type="file" accept=".torrent,application/x-bittorrent"></label>
+<div id="torrent-summary" class="seed-summary">尚未选择种子</div>
+<button id="load-demo" class="secondary">加载演示种子</button>
+<label>下载策略<select id="policy"><option value="smart">在线智能调度</option><option value="course">课程基础版</option><option value="deep">深度学习配置</option></select></label>
+<label>实验网络场景<select id="profile"><option value="uniform">各来源速度相同</option><option value="heterogeneous">各来源速度不同</option><option value="changing">下载中交换快慢</option></select></label>
+<div class="two"><label>工作线程 T<select id="threads"><option value="auto">自动</option><option>1</option><option>2</option><option>4</option><option>8</option><option>12</option><option>16</option></select></label><label>普通槽 K<select id="regular"><option value="auto">自动</option><option>3</option><option>4</option><option>6</option><option>8</option></select></label></div>
+<label>乐观槽 O<select id="optimistic"><option>1</option><option>0</option><option>2</option></select></label>
+<button id="start-download" class="primary" disabled>开始下载</button><button id="recommend" class="secondary">查看深度学习建议</button><div id="recommendation" class="explanation" hidden></div>
+</aside><article class="panel workspace"><div class="panel-head"><div><h2 id="task-name">文件下载进度</h2><p id="task-state">选择种子后查看文件列表</p></div><div class="actions"><button id="pause" disabled>异常暂停</button><button id="resume" disabled>继续下载</button></div></div>
+<div class="metrics"><div><span>已校验分片</span><strong id="pieces">—</strong></div><div><span>完成进度</span><strong id="progress">—</strong></div><div><span>接收速率</span><strong id="rate">—</strong></div><div><span>工作线程</span><strong id="worker-count">—</strong></div></div>
+<div class="legend"><span><i class="pending"></i>等待接收</span><span><i class="received"></i>已接收</span><span><i class="verified"></i>校验完成</span></div>
+<div id="files" class="files"><div class="empty"><span aria-hidden="true">▤</span><h3>每个文件单独展示</h3><p>上传种子后，可以查看文件和切片进度。</p></div></div>
+<details class="logs"><summary>运行日志</summary><pre id="log">等待下载任务</pre></details>
+</article></section>
+<section id="experiments" class="tab-panel" hidden><div class="panel"><div class="panel-head"><div><h2>真实实验结果</h2><p id="study-state">正在读取已有实验</p></div><button id="smoke" class="primary">运行快速验收</button></div>
+<div class="filters"><label>工作线程<select id="chart-threads"><option>1</option><option selected>4</option><option>8</option></select></label><label>供数条件<select id="chart-profile"><option value="upload">容量固定</option><option value="changing">中途交换容量</option></select></label><button id="refresh" class="secondary">刷新结果</button></div>
+<div id="plot" class="plot" aria-label="不同槽位组合的有效吞吐对比"></div>
+<div class="table-scroll"><table><thead><tr><th>线程 T</th><th>普通槽 K</th><th>乐观槽 O</th><th>独立轮次</th><th>吞吐中位数</th><th>服务到的 Peer</th></tr></thead><tbody id="result-table"></tbody></table></div>
+<div id="experiment-progress" class="explanation" hidden></div></div></section>
+<section id="interfaces" class="tab-panel" hidden><div class="panel"><div class="panel-head"><div><h2>种子与实验接口</h2><p>同一平台提供种子解析、原生下载和实验结果。</p></div><a href="/api/openapi.json" target="_blank">打开 OpenAPI 文档</a></div>
+<table class="api-table"><thead><tr><th>方法</th><th>路径</th><th>用途</th></tr></thead><tbody>
+<tr><td>POST</td><td>/api/torrents</td><td>上传种子并获取文件及分片信息</td></tr><tr><td>POST</td><td>/api/downloads</td><td>选择策略，启动原生客户端下载</td></tr><tr><td>GET</td><td>/api/downloads/{id}</td><td>获取实际接收与校验进度</td></tr><tr><td>POST</td><td>/api/experiments</td><td>运行快速验收、下载或槽位实验</td></tr><tr><td>GET</td><td>/api/experiments/{id}</td><td>读取任务状态和测量结果</td></tr><tr><td>GET</td><td>/api/models/recommend</td><td>获取神经网络配置建议</td></tr><tr><td>GET</td><td>/api/studies</td><td>读取已有对照实验</td></tr></tbody></table>
+<h3>上传种子</h3><pre>curl -X POST http://127.0.0.1:8870/api/torrents \
+  -H 'Content-Type: application/x-bittorrent' \
+  --data-binary @fixtures/demo.torrent</pre><h3>运行快速验收</h3><pre>curl -X POST http://127.0.0.1:8870/api/experiments \
+  -H 'Content-Type: application/json' \
+  -d '{"kind":"smoke"}'</pre></div></section>
+</main><footer>BT 智能下载实验平台<span>接收完成后，经 SHA-1 分片校验确认进度</span></footer><script src="/app.js"></script></body></html>

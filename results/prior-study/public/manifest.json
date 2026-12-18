@@ -1,0 +1,2006 @@
+{
+  "phase": "public",
+  "files": 397,
+  "bytes": 227086166,
+  "pieces": 434,
+  "info_hash": "3ddeb53ded64644a8c904e923622fb4f5349e3dd",
+  "payload_sha256": "7d97e1b8a6e2ab6a95bac72d9d9a7f86b2a3906af4f4c99036de33e12f98ed0b",
+  "repeats": 3,
+  "seed": 1326,
+  "gui_pacing": false,
+  "download_work_root": "/home/cczcz/.cache/ttorrent-smart",
+  "platform": "Linux-6.18.40.1-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+  "client_hashes": {
+    "basic": "a4b1fe978457a3753c3d986fcca05d7ee77d6e235ebdf652dbb41235fb13a0fd",
+    "strategy": "30fba49d4b95fb7603e4e60cd11fb6c50cfeb25abb497701f1f20a14cbc9b875",
+    "smart": "da9ca9b5beaa598fd6c355bac459457f9a7bf17a4f410f76a5ca5c773fc96216"
+  },
+  "method": "actual TCP peers + native C clients; source content SHA1 and output SHA256 verified",
+  "files_sha256": [
+    {
+      "path": "SongsOfInnocenceAndExperience_librivox.m4b",
+      "bytes": 39520923,
+      "sha256": "499fd7e6613e8579de58fcc7c9cdd4c4096ffe121d51d22eb1f4dd132fa4cf0e"
+    },
+    {
+      "path": "Songs_Innocence_Experience_1104.jpg",
+      "bytes": 131647,
+      "sha256": "c74c1cc8d7e54824f52cb2cdd62cc8a3fd7f806829a35476531486f78a8517fe"
+    },
+    {
+      "path": "Songs_Innocence_Experience_1104.pdf",
+      "bytes": 419444,
+      "sha256": "3f37cf3a9696835e9b132360c2b10d75639308518993028a8c269b129edd67d1"
+    },
+    {
+      "path": "Songs_Innocence_Experience_1104_abbyy.gz",
+      "bytes": 23811,
+      "sha256": "35cb4ee22d5dc72b4f810a966d4040d0c847aa22ebb8757db422bfbef4fb71fa"
+    },
+    {
+      "path": "Songs_Innocence_Experience_1104_chocr.html.gz",
+      "bytes": 21911,
+      "sha256": "f8bc0bc5ed864d3a4d343f9d2ccfe7ead18103baf45f3ea25209b7ed96704941"
+    },
+    {
+      "path": "Songs_Innocence_Experience_1104_djvu.txt",
+      "bytes": 2059,
+      "sha256": "c9c75e14402f1b172d186efbe8923d8917b17e612ca797e1910af5f6c298e0ce"
+    },
+    {
+      "path": "Songs_Innocence_Experience_1104_djvu.xml",
+      "bytes": 26378,
+      "sha256": "e9e62937aed85914f9d3fd2deeb15784191bb7b6b9011fb98efe4c656e99ae28"
+    },
+    {
+      "path": "Songs_Innocence_Experience_1104_hocr.html",
+      "bytes": 52179,
+      "sha256": "48c3741b6dd68d5b873ad16e99f3480e5aa2d00be885ae3ae3effd5f0407a52b"
+    },
+    {
+      "path": "Songs_Innocence_Experience_1104_hocr_pageindex.json.gz",
+      "bytes": 41,
+      "sha256": "130dad5d4f4937d0e495be20267436d430ee3585f8857f1d627953cab8bd8d27"
+    },
+    {
+      "path": "Songs_Innocence_Experience_1104_hocr_searchtext.txt.gz",
+      "bytes": 966,
+      "sha256": "bd3d1a944e3e57844f68bed604145907c64fca196796ca720fd29774874414ed"
+    },
+    {
+      "path": "Songs_Innocence_Experience_1104_jp2.zip",
+      "bytes": 946512,
+      "sha256": "be674798457177dd7ffe15ab2c022a1e160bee512c92e43e704c34336783eb14"
+    },
+    {
+      "path": "Songs_Innocence_Experience_1104_page_numbers.json",
+      "bytes": 155,
+      "sha256": "d0a4a81bb5860c6ab60aca18f3048255e6e1a3b77a62e9fb6db3d90bc999e96a"
+    },
+    {
+      "path": "Songs_Innocence_Experience_1104_scandata.xml",
+      "bytes": 545,
+      "sha256": "836b8d1609773405b4ecd81bc322009ae4ed91bdea24fde0cb03347983df05aa"
+    },
+    {
+      "path": "Songs_Innocence_Experience_1104_thumb.jpg",
+      "bytes": 66120,
+      "sha256": "484d27a338974329d2a745a08c9ba4dc6842d44b9f0d32e45a3af1430ff38536"
+    },
+    {
+      "path": "__ia_thumb.jpg",
+      "bytes": 16968,
+      "sha256": "bb4be9357400b3ab0b92e17a7b4090498f62f6cc775f47a58a85308d9560243a"
+    },
+    {
+      "path": "songs_innocence_experience_librivox.json",
+      "bytes": 59249,
+      "sha256": "a7035f96ad29ba7804e841b10d42bfbe823fe5a10991952de25f3e1515e42356"
+    },
+    {
+      "path": "songs_innocence_experience_librivox.storj-store.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "songs_innocence_experience_librivox.storj-store.trigger",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "songs_innocence_experience_librivox_128kb.m3u",
+      "bytes": 5405,
+      "sha256": "7810c9940e93166bc4e0e361ac5415c4dfe1f696a5fa154a2f0424f33535a84c"
+    },
+    {
+      "path": "songs_innocence_experience_librivox_64kb.m3u",
+      "bytes": 5640,
+      "sha256": "c98c4a3201b9f0d2d8d86992636dbbda03ddf9246e97a0c3e5618568a1d5dc9d"
+    },
+    {
+      "path": "songs_innocence_experience_librivox_meta.sqlite",
+      "bytes": 20480,
+      "sha256": "160387ad85f7af0b565834724def8d0b0a2502b059cf3de7ea6eb25177069f57"
+    },
+    {
+      "path": "songs_innocence_experience_librivox_meta.xml",
+      "bytes": 3649,
+      "sha256": "b2f117990a443716f6d6812a004501e306d643f21161a0fce38387a3d07b0d72"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_01_blake.afpk",
+      "bytes": 14400,
+      "sha256": "5432df7bc093f199ea8a3458e38620704ce14eed076cefe9faec4b65cafa9e0c"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_01_blake.mp3",
+      "bytes": 1429712,
+      "sha256": "8ed29f5e0323b57cdac0f16eac40949ee1fc54807018a5aece80998533d57628"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_01_blake.ogg",
+      "bytes": 1023882,
+      "sha256": "6bd884f8084d688057d0d51852ae68bd784519d9c8d6e9e5dfc7d967718e43a0"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_01_blake.png",
+      "bytes": 10150,
+      "sha256": "b8a946f505da83723ed351b9fbc90715584c07751bdecf7bee468147f9acd0f5"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_01_blake_64kb.mp3",
+      "bytes": 714504,
+      "sha256": "221189efa1536319977b5ae303c8441b7991f1b81069d897b12cd4887d49bd2a"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_01_blake_esshigh.json.gz",
+      "bytes": 2017,
+      "sha256": "e8561a0a6946e92bd1f8dc4add694a4fa75a60ea8e75a9c6c33d55a71ab5d8e9"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_01_blake_esslow.json.gz",
+      "bytes": 22440,
+      "sha256": "f1419238a6387b66cacf37f05872a82f12b3e930d732006a7a3e80e15eec1fb9"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_01_blake_spectrogram.png",
+      "bytes": 267117,
+      "sha256": "a8faaeaec4e929b65faf64c597113454f6ea457c7eccf342c28cc17215648cfa"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_02_blake.afpk",
+      "bytes": 8960,
+      "sha256": "303619b55cda33149c48b772854475cff58305e7f161e8f6ad71f11e32d8d8eb"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_02_blake.mp3",
+      "bytes": 954493,
+      "sha256": "17b079943fa2d75235f0422aafed0ed6f59957d9259091e4f0692ac213b502d0"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_02_blake.ogg",
+      "bytes": 682492,
+      "sha256": "80ba9b86ed3677be6fb8759d4eebaf236b74b1bd0a19ff1152cd6d9287e61911"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_02_blake.png",
+      "bytes": 10348,
+      "sha256": "c6ad3f49c26c9522051d4f4ad66e9977f1e494e868543e0ef8be98f94f4d10fc"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_02_blake_64kb.mp3",
+      "bytes": 476808,
+      "sha256": "8723b34729486f9ac8ca138afb8f93a51906e286272744c973143d65ba572d98"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_02_blake_esshigh.json.gz",
+      "bytes": 2024,
+      "sha256": "06f7362bc3162c3a6d3f6a1199e47b34f37876667552c4c30b25892d1c079e04"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_02_blake_esslow.json.gz",
+      "bytes": 21797,
+      "sha256": "899810e99e6fcab1692f8722dbeb915db5e8463c6e7e58887e2af8d355c66607"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_02_blake_spectrogram.png",
+      "bytes": 267298,
+      "sha256": "d58d9ac0de5733a4090ac0f0d918779f457e43a4fe8fa32f838d325f632fcf8e"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_03_blake.afpk",
+      "bytes": 15120,
+      "sha256": "625aab54436db2ad02683075fa0438bea3f2c20b6054d302135dd6c85dc644e0"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_03_blake.mp3",
+      "bytes": 1508706,
+      "sha256": "bce1b920ac92388f3de98f3704059c449968cb1ef01bc0d3f7c43e19cc3a23cd"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_03_blake.ogg",
+      "bytes": 1092034,
+      "sha256": "72ef9e3db69e531400b34970b3fed83164f509236ae62592d088beb34fbad55d"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_03_blake.png",
+      "bytes": 11038,
+      "sha256": "b8c485c2de4bacd3e3f706051ba24005f426bf9c947ae8427d2d18209d550ae8"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_03_blake_64kb.mp3",
+      "bytes": 753869,
+      "sha256": "24c57f205e3786ca9c1747b697e5e8790bc38497f531bdd4732eb6f0a39a3062"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_03_blake_esshigh.json.gz",
+      "bytes": 2033,
+      "sha256": "e9484c42ada60f8d3307fd20df2a94c0d030e5adca298aa8054b2c81a104c2cd"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_03_blake_esslow.json.gz",
+      "bytes": 22256,
+      "sha256": "2d67ca28977604eeddd47673197f9f03219331b8e1ccdecfa5a7e0bc895c0199"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_03_blake_spectrogram.png",
+      "bytes": 267880,
+      "sha256": "15a0ad6de335718204f4b3ae3a56ed3be1b0f53d2608e5ab8b1fcaa387359f66"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_04_blake.afpk",
+      "bytes": 13680,
+      "sha256": "b79ddda87322bbbfd133dd5994f4eb591cf12854c69534a814dbd44f6b9a6d51"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_04_blake.mp3",
+      "bytes": 1405471,
+      "sha256": "bcca090f485b2080871c73b1e901542d0fb17ec72c833f18d9e37cd27922a810"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_04_blake.ogg",
+      "bytes": 1012995,
+      "sha256": "d9a52554a8518f1ce3c1851db61bdac4931bb3f373722fda8e8e675d02a82f12"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_04_blake.png",
+      "bytes": 10298,
+      "sha256": "28a11480a26d4cc0b280fdad71685459e8ebade21555c4acc8b9a55c0870f9d7"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_04_blake_64kb.mp3",
+      "bytes": 702404,
+      "sha256": "e1651f1f0452822d10391307f0fdfeea924e424e3aa78414c02d6196a42be99c"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_04_blake_esshigh.json.gz",
+      "bytes": 2050,
+      "sha256": "d52c3101d7423e9dab4cb7e0c2cbc1bacdbc8a7f3ab41b0af9b7e0a694ae63a1"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_04_blake_esslow.json.gz",
+      "bytes": 21890,
+      "sha256": "6f6ce0aefc2fd3a9ff6b0c62ed7822d494c2ce54d33df68e10281237b6526293"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_04_blake_spectrogram.png",
+      "bytes": 267986,
+      "sha256": "f70cad676e4ca1a0873601d478c46b32b1b2931d9c6d5151ac00b4e69ad5539a"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_05_blake.afpk",
+      "bytes": 19112,
+      "sha256": "222efc3f3fd12b3ce03e65fe674637df6f979f3d0fc5d4933ad750ec89fe1039"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_05_blake.mp3",
+      "bytes": 2819843,
+      "sha256": "c7efeec4ff1d780f4440f5becae564d66e29d131e906983f44049d7261ec13c5"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_05_blake.ogg",
+      "bytes": 1782337,
+      "sha256": "adfacfac6d74daed9077529a57c938de38122876a73519cd7fd6a8e6032722b8"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_05_blake.png",
+      "bytes": 10174,
+      "sha256": "af8565a4a34cbfa68775b3a462feb83e04d2db60a8e8ddbc027fb826b5b49662"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_05_blake_64kb.mp3",
+      "bytes": 1409360,
+      "sha256": "427331412d9ec438a621cb8ae04898e8e6413da1a162c4d3cb2cfb753937b3d5"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_05_blake_esshigh.json.gz",
+      "bytes": 2050,
+      "sha256": "45af8362974cde32bba63ab98b88cbfddd6a78a8064949c678b86a8e5119b093"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_05_blake_esslow.json.gz",
+      "bytes": 23586,
+      "sha256": "29e12222779eff2252bf88771081267a5d99c0de517eb959a75187da836a402c"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_05_blake_spectrogram.png",
+      "bytes": 235277,
+      "sha256": "bccde71af341c51fede5f23f9ec383a457d0bcbae53057cb6fd88ac2328faf58"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_06_blake.afpk",
+      "bytes": 9208,
+      "sha256": "ec365174c67cc49973dffe52dcc33901827ee4ac0adc63b6cc475c46744a9810"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_06_blake.mp3",
+      "bytes": 1058950,
+      "sha256": "c4e48f653060ef279d75f4ad19a3842df87dabbdf9c7906b936aa02624dce65e"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_06_blake.ogg",
+      "bytes": 620144,
+      "sha256": "4b3ed168f7038563787180d3b9d24e5c6cc4df9556d473910133c72ee26abc15"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_06_blake.png",
+      "bytes": 8787,
+      "sha256": "409785a653859c9d6e9de229a2147b335332e099b87d2bf82aab4e1748f0b223"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_06_blake_64kb.mp3",
+      "bytes": 529189,
+      "sha256": "0fe33b37f3df4d329f73526af33c87108cc4ac76bcb35c35d955ced298487b95"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_06_blake_esshigh.json.gz",
+      "bytes": 1990,
+      "sha256": "83fcf4c16d9975e312fc7713321ecf865e2b4a0ca154ddcee1c1b0ea7e6648c0"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_06_blake_esslow.json.gz",
+      "bytes": 21771,
+      "sha256": "6d2c4d1f2fa5a818660886f6fce65451e40b0775ac76cbc1cc6d36913123a3e3"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_06_blake_spectrogram.png",
+      "bytes": 302749,
+      "sha256": "075afcd424068900c5e4dbb8da808b7d250ffbf67c19e60813b0e8f73b908985"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_07_blake.afpk",
+      "bytes": 16712,
+      "sha256": "fff89c3650c42197d08e32121b977812f49b211759106d0aae0764dff9286126"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_07_blake.mp3",
+      "bytes": 2619223,
+      "sha256": "78897ec0679204d780af1d27e17b6f987c6ad74cb92a6bc87e4f8879990c6730"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_07_blake.ogg",
+      "bytes": 1767427,
+      "sha256": "7601fee8af6776f353de5d34fa3f3ddb4f7558529e7f4d37071827778103a734"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_07_blake.png",
+      "bytes": 10159,
+      "sha256": "7bd72b3ad58be3c9a5d7789869415fcdf70bd3a8a675b5072064a379a522ed8e"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_07_blake_64kb.mp3",
+      "bytes": 1308943,
+      "sha256": "598632da7d654f7b975590a2e1aeb11a5a732fd4a53d0383a82b549420d40899"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_07_blake_esshigh.json.gz",
+      "bytes": 2055,
+      "sha256": "e4fd187c2e5a7a19bad2105dec62d8dcc61db54d5eca3124c3cd0971e5b874fc"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_07_blake_esslow.json.gz",
+      "bytes": 23239,
+      "sha256": "01f6b5b44d2286993f634dcaeebad025d4a3e3fc109a7181fb0cb6c6e063fe21"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_07_blake_spectrogram.png",
+      "bytes": 222947,
+      "sha256": "178b4869a8ae8cf9cf9487145204d08e8ce2789fd0cb2807d4cedebd41c6456a"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_08_blake.afpk",
+      "bytes": 7600,
+      "sha256": "e890949253cc7025e25fc3607cc09e8ea8de505bfdab3a884f064ce288e6d8ae"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_08_blake.mp3",
+      "bytes": 850196,
+      "sha256": "634abc087641a64bf853dda71128b8a27534b7c6ced163762fc964485cc30bf8"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_08_blake.ogg",
+      "bytes": 456797,
+      "sha256": "b6bcea89803c22a10c67a9b170da562bd4552b812f4694b13b0b3004d1342fef"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_08_blake.png",
+      "bytes": 9469,
+      "sha256": "9b70a57b7387c26c6ee68c889147d079b41dfeca74458fa81121ddac8605915d"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_08_blake_64kb.mp3",
+      "bytes": 424498,
+      "sha256": "adef2c67ceca973a305a7a0a04b9e9da9b38f8abce00ea5ffa8bc89219e0f3d0"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_08_blake_esshigh.json.gz",
+      "bytes": 1977,
+      "sha256": "c2d2eaa855088c49019ff5e94d561a549f8de6ed31ebcc393a2608ac92671035"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_08_blake_esslow.json.gz",
+      "bytes": 21395,
+      "sha256": "0a3108bc13d8399be65d4fb047bafdc5db1b3c83eff22ee0452dc79d6625471b"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_08_blake_spectrogram.png",
+      "bytes": 303769,
+      "sha256": "15a0b7696c1312083b9857360e0c12f44499cbc9c44f2febfb1f5e6339451bdc"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_09_blake.afpk",
+      "bytes": 8056,
+      "sha256": "9aacf141c9a9886f9ba6014d1a0518b639f0830f6e0d7eb3a62eda7396e1f9ab"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_09_blake.mp3",
+      "bytes": 807370,
+      "sha256": "e7924df8e798563c7a7827c051ae8c7412dda8f34e932b17c61dd48cd9c0cbb8"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_09_blake.ogg",
+      "bytes": 437264,
+      "sha256": "f49b04c164beb2e9283e5c0cd8443b91c040a94783202c307c9c3ac7b821c62b"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_09_blake.png",
+      "bytes": 10917,
+      "sha256": "d11d9cb2a2e60d92621a5e014597e3d31c690006e0f8148abb2a7e4854564f94"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_09_blake_64kb.mp3",
+      "bytes": 403183,
+      "sha256": "6bc5372ce2fb0fc525660ff2886ca6a6a22a8bb5d9b868562d41181945bd90d2"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_09_blake_esshigh.json.gz",
+      "bytes": 1967,
+      "sha256": "bc9db5e78b3f4ad6600a8ce4c83346734d47615c1f85873a799af35812909919"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_09_blake_esslow.json.gz",
+      "bytes": 21412,
+      "sha256": "2d1dba52e4ff62986489b5ae3d91db57d2ef7fed4e91df7021fabfd123df5ec1"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_09_blake_spectrogram.png",
+      "bytes": 302562,
+      "sha256": "e45a2997fafc30c45f99299e3e568525374cd21a1c2d31bf5085b1c4b942f671"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_10_blake.afpk",
+      "bytes": 10792,
+      "sha256": "0d0e521f8e1fd243fdc85b684113fc0f10f1f7a90cd4f1a63c0a1c1d352826dc"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_10_blake.mp3",
+      "bytes": 1115406,
+      "sha256": "31206fb8f67fb87454e17772941047bef0c84636e377c319567fd69c2c972464"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_10_blake.ogg",
+      "bytes": 608539,
+      "sha256": "ac217e496d1d50556c614808a9b0407c0ff17ea70505033624bf7c50bd8b5053"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_10_blake.png",
+      "bytes": 11145,
+      "sha256": "c442fa8bb7cdd852c1abc3f8147a1a963ae622fe38f0a5dead6c3d9223bc28fe"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_10_blake_64kb.mp3",
+      "bytes": 557194,
+      "sha256": "3a4e674abef7a9f008ea12fbf977d43e877a7046b4d8128dcefc32e25473378a"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_10_blake_esshigh.json.gz",
+      "bytes": 1954,
+      "sha256": "da6a4c10fbb704114c0c0b50575c52417340d1fe1b840661c7cf135b31673dc5"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_10_blake_esslow.json.gz",
+      "bytes": 22150,
+      "sha256": "6e8bd42a6e7599477263b1194a93c1304d7ec0a45cee8a8fd142a51dc5676911"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_10_blake_spectrogram.png",
+      "bytes": 306382,
+      "sha256": "bc4518ba4eb0a7911e6995fb8d76d8e8a45bcddb0124c1d16c26ae3aa8114ad4"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_11_blake.afpk",
+      "bytes": 19184,
+      "sha256": "1cc4c5570e767bdaaea74d65409efefa84516ca63debf58b6eb260561ce2d78e"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_11_blake.mp3",
+      "bytes": 2211682,
+      "sha256": "5077619110652e3991d715c2263a6b5de66e966c5ee0c74ced3379484b0969e0"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_11_blake.ogg",
+      "bytes": 1341690,
+      "sha256": "bab9dbb9ec7f6dd08036277930411c82f474b6026e44701c138342d3ec89d934"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_11_blake.png",
+      "bytes": 10227,
+      "sha256": "46aa1e274841c960fd5920d82bbc88cd05a58ed00b54e098ccc4e5823742ceff"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_11_blake_64kb.mp3",
+      "bytes": 1105557,
+      "sha256": "aa5a50fa7ce977d01c04ad683a6fedb80d9291495a916bd75d77604b776e8882"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_11_blake_esshigh.json.gz",
+      "bytes": 1993,
+      "sha256": "ae2bc6cac0b282d4a66b01a654a148ff20412ac92c83f53e8c3ca6f0209ca9ed"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_11_blake_esslow.json.gz",
+      "bytes": 23111,
+      "sha256": "95882a535469e59e874cbb1b9493a81c597fbd09bdb53eae1f06672dbb6ab763"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_11_blake_spectrogram.png",
+      "bytes": 316944,
+      "sha256": "a8a2c0606e6cfc1a71911ea21e13be111da7e7d04d7c89ca84802f96e21015e5"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_12_blake.afpk",
+      "bytes": 14104,
+      "sha256": "3a6e3a52e4443b18865bcd6bbfde3383b18bbed22379ac1fdc0d128ca96b05c9"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_12_blake.mp3",
+      "bytes": 1612777,
+      "sha256": "1be0a3295edf40fbe7ba82b073f3c97280261171bf4789915b6cb797e5e183fb"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_12_blake.ogg",
+      "bytes": 1122058,
+      "sha256": "ba741ed743ca4dfdd60c9f8bec3d5a82f9359d357cdc0f141e0a45b7b44a909b"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_12_blake.png",
+      "bytes": 10974,
+      "sha256": "5392884847d245118883aa696506dbf00f0748417a7038152aa60735ab29b786"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_12_blake_64kb.mp3",
+      "bytes": 805708,
+      "sha256": "4ed5b30eb44c9e43dc05ea7b71c866c0e8ea4ed9a21415d00fa627e6dca3f865"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_12_blake_esshigh.json.gz",
+      "bytes": 2013,
+      "sha256": "4d8c32d060168f7432e9926b6cae3d2f9d6555a022d10e0f4aece9d172b498a7"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_12_blake_esslow.json.gz",
+      "bytes": 22525,
+      "sha256": "96d05775a4b1d2ca303047fe8535c58721259580df35306863cc0a791a3c6bc0"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_12_blake_spectrogram.png",
+      "bytes": 325938,
+      "sha256": "8c62ccb3d0f3690b489213f9c378ada08b82a49615bf2db6cb6fcae1e3fa7015"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_13_blake.afpk",
+      "bytes": 13720,
+      "sha256": "624b24ebfaa037c7595a5741f11583bf95df6e1eefa9d96bd7e962815c9568eb"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_13_blake.mp3",
+      "bytes": 2093817,
+      "sha256": "8333989316d564c15417f56d878ce7ecdf75193e21744b60c3bb75f318f3f958"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_13_blake.ogg",
+      "bytes": 1631072,
+      "sha256": "48bd5399b0d98861c0279c3d8a102be66bbaf8363a8aefd267c49b8c5eed97e7"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_13_blake.png",
+      "bytes": 8850,
+      "sha256": "fc87ad46f765d4a66508de2c277984c909222fcae383ec4fe59cebb665fb5ece"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_13_blake_64kb.mp3",
+      "bytes": 1046473,
+      "sha256": "b60c790cfc087bce6f878d59fa4a51147a3c299d5dd5580abdd718958a45579e"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_13_blake_esshigh.json.gz",
+      "bytes": 2051,
+      "sha256": "9e88380d49b34b7060e7df9ad32ce7d872b6a39e631603ca7cf17ef35e68219c"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_13_blake_esslow.json.gz",
+      "bytes": 22957,
+      "sha256": "b00dea189ebd3d937a6c5a7fbd76f1ab6c5318226ba771db2fa0acb159bd944c"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_13_blake_spectrogram.png",
+      "bytes": 238757,
+      "sha256": "483aa941b631d8b4a94afc5e49ba592f8305483afe7341a6981adebc0df50354"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_14_blake.afpk",
+      "bytes": 24480,
+      "sha256": "721498ad3b57d182b9dd631c554b44db18e4e5aaa80c2564cb5d259091941cbf"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_14_blake.mp3",
+      "bytes": 2762584,
+      "sha256": "29e45fb5a1603ad7f6a8e2beebcc2fc1cd894492ee60ae796c220d40a1123a21"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_14_blake.ogg",
+      "bytes": 1638017,
+      "sha256": "c11377bbd0a291238d7986463a4ae4bee27ad1af7026c7baab07f8ee85212389"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_14_blake.png",
+      "bytes": 10799,
+      "sha256": "c6139b4310b66ea9626d67af0eec3e4d3422a81711498f52c932470bb270a122"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_14_blake_64kb.mp3",
+      "bytes": 1380984,
+      "sha256": "43a63ef5b07ad2748db7c4dbe01de98c5c77882d86c3e8859f7520f4119229e0"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_14_blake_esshigh.json.gz",
+      "bytes": 1986,
+      "sha256": "32a7eb06e83c8c43bdf02105137b698e9cb99aef415af773b892a79919544d15"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_14_blake_esslow.json.gz",
+      "bytes": 23752,
+      "sha256": "889a677314aa4bf5d8d10255a9f8c4ae4d5ae1623462c4e140d526f7b6eb95ec"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_14_blake_spectrogram.png",
+      "bytes": 315937,
+      "sha256": "c580e92b3db2205120617613580fb55810ba02af9e720d06005d8d8df4b42837"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_15_blake.afpk",
+      "bytes": 11760,
+      "sha256": "ae0c158847c5eba402f86c4e0a126c26cafabcfbcc861792abd85c3b63cf360a"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_15_blake.mp3",
+      "bytes": 1323132,
+      "sha256": "3284d5bc2eebc315a16318cd73c51851c089e67c120dcc79b43b53af33a368be"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_15_blake.ogg",
+      "bytes": 915891,
+      "sha256": "b352dcc671494958fbbfaeee896fde055e5736273a4499f9bc7c904ffb4bd46c"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_15_blake.png",
+      "bytes": 10374,
+      "sha256": "51e380ab8cb224df13e20ac60d7381b2398e40ba074d6da1184c8e96db72ed75"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_15_blake_64kb.mp3",
+      "bytes": 660930,
+      "sha256": "5dc73b2b7e1cfe6ce628da7c4516958881fce79e9c6545a921ff0d0d3164b5cb"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_15_blake_esshigh.json.gz",
+      "bytes": 1987,
+      "sha256": "6242f197fae9d30648958c1d1d0291e98429c3a9b95d1b378f0d958ec6aae899"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_15_blake_esslow.json.gz",
+      "bytes": 22190,
+      "sha256": "b2e04f930e6717585ee96756c98b0fa7e1dec0cd5e7fca5ab861e83818b54a6d"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_15_blake_spectrogram.png",
+      "bytes": 324028,
+      "sha256": "5289d06b8637a5bbfebbefa3ed878bae21639a6ffc9b01b1cf9b603af091de5e"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_16_blake.afpk",
+      "bytes": 11792,
+      "sha256": "ee79cd180e8e60c2f2b677a1cf9de858471c091e46760aab4e959515f5d208f8"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_16_blake.mp3",
+      "bytes": 1595642,
+      "sha256": "8faf106e10e99580e7679b9ab6e7165e1a074c0502ec46f47b586fe2e98ba0b1"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_16_blake.ogg",
+      "bytes": 1223622,
+      "sha256": "dd8d24021576911f833d786769d9776d68cd6340783ad888c78f4976c884c332"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_16_blake.png",
+      "bytes": 8292,
+      "sha256": "1eead3d754610909620699ee947037bc04320dc0197e102149f921249025ac74"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_16_blake_64kb.mp3",
+      "bytes": 797448,
+      "sha256": "a82997b0aa6a41174030188487c9cf2dd6a60d2bb2dde552fc8d66b65e72c507"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_16_blake_esshigh.json.gz",
+      "bytes": 2041,
+      "sha256": "0adbaad6371f1cdee9e9ed2c83889080306136762c7ce65576a307c726df687b"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_16_blake_esslow.json.gz",
+      "bytes": 22603,
+      "sha256": "e677d9fca2282618ce57fd04c4ecf0d703b943d1b7695845f8648548942427b1"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_16_blake_spectrogram.png",
+      "bytes": 242517,
+      "sha256": "49a359e079db724d8e2fbedc5674fa797baabb33ab52088f31bd62a9d339865d"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_17_blake.afpk",
+      "bytes": 9336,
+      "sha256": "e4b0e651593dcbc039077a143e1a63194c0c15879b9cef9539477be71967874b"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_17_blake.mp3",
+      "bytes": 1100359,
+      "sha256": "7f3c9979281a60b48e2ca272c86dfd01b03c4cbd8b0717a8e69d2767df16837c"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_17_blake.ogg",
+      "bytes": 771565,
+      "sha256": "6a32dfd291dfe1e3ed3eb77db84b45b6792d7c2e0f39855c940a25f395b98d62"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_17_blake.png",
+      "bytes": 9433,
+      "sha256": "b68da3d53c513ef5a52ca6f250907caa01d77f62fb5f3049b396ef894fc3cc97"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_17_blake_64kb.mp3",
+      "bytes": 549574,
+      "sha256": "61729f94b53d5fa2f42a1e329459b15852baf4bcdc3a941c13c4fd73a62f34fc"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_17_blake_esshigh.json.gz",
+      "bytes": 2019,
+      "sha256": "9bd5b6885e1044f78993eda3fa57cbff00156ad72e17aecc8788a37dbc8774ba"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_17_blake_esslow.json.gz",
+      "bytes": 22007,
+      "sha256": "76fe0f668b8bf63fb791d90262c53a9288001c378c584b9432455dbe57594c74"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_17_blake_spectrogram.png",
+      "bytes": 326953,
+      "sha256": "6b1ff4bc21d82ff7506866ce086933d32a4d64a70ed82c890a717a1ee42aae1f"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_18_blake.afpk",
+      "bytes": 13584,
+      "sha256": "62c48ee5dc6d1a651df3075638b081e134775d09ce73582be606258186b53916"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_18_blake.mp3",
+      "bytes": 1562205,
+      "sha256": "f9e1e7bdd54fbc0f3f11cb7ec9e1d4910638758b02b475fca819dd306456bb86"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_18_blake.ogg",
+      "bytes": 939497,
+      "sha256": "c1807ec68aaa24d05715cf808dd762cf2dcb09f730f6a46e8cc773ec0b37228e"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_18_blake.png",
+      "bytes": 10106,
+      "sha256": "b86d3c5bd9bb18a9fb62d9a84b86d679a839d09d2f50e933a17bea53ed3a5465"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_18_blake_64kb.mp3",
+      "bytes": 780796,
+      "sha256": "8a070d855a8d73e5c30bc6dcfed2c6dfdc0539e1d26693016f2cd6aed14899e3"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_18_blake_esshigh.json.gz",
+      "bytes": 1986,
+      "sha256": "be3854b0b32b6a2822321c410e2306fca5e59ec91d09b0933bf48e9652399d48"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_18_blake_esslow.json.gz",
+      "bytes": 22178,
+      "sha256": "7a649d98f26874841fb150f9478ea6cedf9921b2adb6af7fae3c95db4f807823"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_18_blake_spectrogram.png",
+      "bytes": 309685,
+      "sha256": "9c9f5005480fcdc5e1ba4fa09eb10ef2ad2db723454b74c000587cfb300841d3"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_19_blake.afpk",
+      "bytes": 22824,
+      "sha256": "91d088e0cf2a8bcf0ae962ed91bc10b57a741d397c1d3d1c9d18c9aebb85ad4d"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_19_blake.mp3",
+      "bytes": 2446188,
+      "sha256": "2d627b73b4b449dba5aa91304237df63bd972c4b724ba57744ea7d8360159ff9"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_19_blake.ogg",
+      "bytes": 1769167,
+      "sha256": "f70a61b90714ce58107dc271af9eb11ae647113843fa9deb7e09bdfa3b50e44c"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_19_blake.png",
+      "bytes": 10719,
+      "sha256": "d37418444e55800314706e2a25596bee5d719095d33ec77a3aee3fb53425ec78"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_19_blake_64kb.mp3",
+      "bytes": 1222543,
+      "sha256": "787f178a604af066da81ed02269a8dda3b579e037a1dee0c623d26bc2b669972"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_19_blake_esshigh.json.gz",
+      "bytes": 2047,
+      "sha256": "13a7558b2fd8f407741db7bb04218668a64a35fe468f4078172cc1a0b05efa60"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_19_blake_esslow.json.gz",
+      "bytes": 23387,
+      "sha256": "b68728690c152f93c3acc93e25fac8c4fc5184d23b5d3183bc106c541a93ca62"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_19_blake_spectrogram.png",
+      "bytes": 331457,
+      "sha256": "cf0c6cf0c5df88a888ef3417a32af71732cc88cfa0b5e192d9b846ea4ad4e6e4"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_20_blake.afpk",
+      "bytes": 13472,
+      "sha256": "474badd8b6be8d0e2c587e3770140fcf60c15c8a9838a034b5ed3856093f4445"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_20_blake.mp3",
+      "bytes": 1499093,
+      "sha256": "b0bd2a583c2f8aee89b7f2222534bc33e8e3e6fd2d29cc7f680d92f786e63312"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_20_blake.ogg",
+      "bytes": 890298,
+      "sha256": "d74fe0dc535d9420d5f64e979fa7000e8905e2cd1457584c34a6b37d2dfd6366"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_20_blake.png",
+      "bytes": 10254,
+      "sha256": "e9e93dcc2af2a997eaaafaa6d1cb06d3f3b19438cccc7c77fa8089a241490a4c"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_20_blake_64kb.mp3",
+      "bytes": 749246,
+      "sha256": "c1278286176d17a31fa1c177ce6085c1e35f0284a6e52bc87189c42bf5d4ce89"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_20_blake_esshigh.json.gz",
+      "bytes": 1991,
+      "sha256": "064d517bf636a22ff00009cd7b6a6cc88b1ef72d513ea5d08897083a3050820b"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_20_blake_esslow.json.gz",
+      "bytes": 22139,
+      "sha256": "bd54be1c318f169e69c09403889df71d5a0f7bc89481bc8908d987053ba5f13e"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_20_blake_spectrogram.png",
+      "bytes": 312791,
+      "sha256": "2c2d0ac3b8b72d982dfb6f1dd749490779094d45d7d18880ab5b69f01191a812"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_21_blake.afpk",
+      "bytes": 13616,
+      "sha256": "3ce537b7a4caf5faf72d2adea434842cf3148fef73837948335b00d5f4cbfc1d"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_21_blake.mp3",
+      "bytes": 1827578,
+      "sha256": "8d0a998ad9fcf9628b10dcf4ee4233705bd68de0f471fbebab50de11ef0c88be"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_21_blake.ogg",
+      "bytes": 1170603,
+      "sha256": "7a52183f4c9adfe33071472cf43f324a2e27846cd4ad9e6d1a077da3a90f90cf"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_21_blake.png",
+      "bytes": 9571,
+      "sha256": "fc71a002cc9dd7319f6fd55bc98b826ffd1214a8b0c944946729407b2c56d4ef"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_21_blake_64kb.mp3",
+      "bytes": 913419,
+      "sha256": "d79439c4fa6ecd05f5e4c2c5a511cb07e3b560c3e4a056aafbe0fa106fe731a5"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_21_blake_esshigh.json.gz",
+      "bytes": 2136,
+      "sha256": "2ce95d82ea57876842808d45ef75c8e6dba003918a3ed5157768178a9c89a549"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_21_blake_esslow.json.gz",
+      "bytes": 22471,
+      "sha256": "fbe747513137d8bd30f111d6eb3e9541fca90409dd8848cef321816b8c85ebd9"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_21_blake_spectrogram.png",
+      "bytes": 316744,
+      "sha256": "f0d069afb8bd146c9963136d6f7a36d26106a647d539926e090c0399d35a91aa"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_22_blake.afpk",
+      "bytes": 10760,
+      "sha256": "418ae39382160fdd84f392f28ea054db22a0cde0af73a26e26e5f82c26aa60a4"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_22_blake.mp3",
+      "bytes": 1539186,
+      "sha256": "0bdce43647001b76193830558898dabe0be00618ccdb5e395c035f05fa9cc246"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_22_blake.ogg",
+      "bytes": 979964,
+      "sha256": "1c62a56101de9c96b8bd15a7eaaef48421d069ae9347eaccbf0cd30ebce68ee2"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_22_blake.png",
+      "bytes": 8813,
+      "sha256": "f7fb4ea641e7656e0cdb2da4510a2bdbf0e8f6ded13ba0b345063b5927d3122f"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_22_blake_64kb.mp3",
+      "bytes": 769236,
+      "sha256": "b910cc6b4283e320c01573525b2ea7227397053ca82b75e0514a0585efa8bbd6"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_22_blake_esshigh.json.gz",
+      "bytes": 2140,
+      "sha256": "70782d4989941ac6ff7c449925cc01d2f65d76aab84354c96bd6bc66fe621d73"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_22_blake_esslow.json.gz",
+      "bytes": 22287,
+      "sha256": "7d3f089a0a84dcb7a80f27f1ccb046a5527c4fc633bb4aab7ff4342fe0a7262b"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_22_blake_spectrogram.png",
+      "bytes": 312956,
+      "sha256": "b7c2bbf991f0882a92acd9cb06ca651e107cf5fc033960e803abf1f6bbfc8b4b"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_23_blake.afpk",
+      "bytes": 12120,
+      "sha256": "666d92e7410c3832d2eb8e9fbd7e37cf773c069dda0a09219b3f61b555127a04"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_23_blake.mp3",
+      "bytes": 1834297,
+      "sha256": "bd94edf15bc75b14a1c4411f5838fe239fd609c20f2d228ebb6467a4c7af9bc6"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_23_blake.ogg",
+      "bytes": 1420898,
+      "sha256": "8eddc1379a54b034c2155eddea6843d46cc1e6f3e042038c4035f0e1e71c8827"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_23_blake.png",
+      "bytes": 8695,
+      "sha256": "fd8e625a2a2515bc29d2b634aafbe2d5d8a79197d93fb10f675504b7f56c992e"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_23_blake_64kb.mp3",
+      "bytes": 916682,
+      "sha256": "50a7c5238785e4afe40ba76adbf3051480dc8de44e2dc3a7b0e9620179ab63d7"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_23_blake_esshigh.json.gz",
+      "bytes": 2054,
+      "sha256": "cefa2d10ce123a47972ad8fbe66c5ec94d9ab2c303342863bbe7b7823b3cf4ec"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_23_blake_esslow.json.gz",
+      "bytes": 22589,
+      "sha256": "0501fd8e7af5f6159578b487f97a63262562f20320f1d291ab9272058cd276c6"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_23_blake_spectrogram.png",
+      "bytes": 238642,
+      "sha256": "f761a44ce14bb1f5e76441391c4d9bc8aa3f81996fc9016668bdbf27d2a78cb3"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_24_blake.afpk",
+      "bytes": 22264,
+      "sha256": "715be4b15b6f55dbc98486c4d45bc5b2cc18c61ba358330bc4dcf8c80d50ebff"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_24_blake.mp3",
+      "bytes": 2979506,
+      "sha256": "146e366367811c9ad752eebe60ffb14316976561257765dbace10de4219f61e1"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_24_blake.ogg",
+      "bytes": 1881787,
+      "sha256": "3a0c3920e9e3b51125a9212e35995eb0cfa86576d775863c2fc85c9c715323a9"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_24_blake.png",
+      "bytes": 10612,
+      "sha256": "40eae3ed49d89bd8c1263242b41c89d12e775d2248ff844be146bad6b3bc8990"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_24_blake_64kb.mp3",
+      "bytes": 1489425,
+      "sha256": "048d2f2fb40b45f819dc9d598ffc1542d9b758cfd4abd490b582992c66f8a133"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_24_blake_esshigh.json.gz",
+      "bytes": 2159,
+      "sha256": "16a79fbffc5f6cd8d51165b697234eac2ec6f956db7dcb027d1c890cb06c934b"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_24_blake_esslow.json.gz",
+      "bytes": 23622,
+      "sha256": "bf2f23ca200a66ebf79d9121b79b642c20a14e769e7724c386bf97a3ef53fa8c"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_24_blake_spectrogram.png",
+      "bytes": 314761,
+      "sha256": "25bc3c756ef1f902b6329682904dda277c9224c18a4d1369631c8b3113376f36"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_25_blake.afpk",
+      "bytes": 22840,
+      "sha256": "d2476c76e0ed6da295a54eedbc72c9701b5c60ff1e339785aad4a5b88feae0ce"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_25_blake.mp3",
+      "bytes": 2979474,
+      "sha256": "934789e65bdf76111aff1530e145e4ec0ec3d37c56327fa3d9ff439ed5e613aa"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_25_blake.ogg",
+      "bytes": 1894497,
+      "sha256": "b517e0061b4fd878b30c8943d9f55fe34d7849e897d0635337313e4c5875fcf7"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_25_blake.png",
+      "bytes": 10364,
+      "sha256": "71e99220eaff4d59d85ad8a59094dec278aa9dd807f8bf30465adb23e655dccc"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_25_blake_64kb.mp3",
+      "bytes": 1489426,
+      "sha256": "7a2ae5789749835827786fab6a414ebfef8942b1e4fafb264d171a06b44c6be8"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_25_blake_esshigh.json.gz",
+      "bytes": 2140,
+      "sha256": "4f47ff050763bc267bbdbe5928ffeaebc426cb8710fd27a4eb9ffa9d0cc55ec4"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_25_blake_esslow.json.gz",
+      "bytes": 23571,
+      "sha256": "9e8caf3bf90a4d0c0f0f80283c064956f75118527c9e20e1dc9310468899f611"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_25_blake_spectrogram.png",
+      "bytes": 315461,
+      "sha256": "5822b06dba99ca5b5ed059981b0bf2573d7c87a5d65f68453f3087d3b1d83f35"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_26_blake.afpk",
+      "bytes": 11424,
+      "sha256": "b81ce32ecb6374b329b229b5c7318a71329f10059d841a5b3bebddf520cb912e"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_26_blake.mp3",
+      "bytes": 1745688,
+      "sha256": "633a5e1cc72d24f79bff1c0e39e3cd5b2764910f8f779d7d3ad527dfcafda463"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_26_blake.ogg",
+      "bytes": 1162402,
+      "sha256": "c1282e4770254e69b0367768c86eec6809a6ce3cee370f98e1b2d3976310c30d"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_26_blake.png",
+      "bytes": 7636,
+      "sha256": "82fc54e5e817635e44bc227cdf308a88390b7bf292ea693f08843dc6f54795c9"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_26_blake_64kb.mp3",
+      "bytes": 872144,
+      "sha256": "5efa2789a8848fb3a8e722a57defdf8924578e5a48ae52924c4899fd61bf7361"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_26_blake_esshigh.json.gz",
+      "bytes": 2046,
+      "sha256": "733d50b2dd0608f175424bb7acbadb50bcf27c2f89d0d882ea0a03958c261f49"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_26_blake_esslow.json.gz",
+      "bytes": 22763,
+      "sha256": "015e55a19e802844f066912ac9441e93df6a21e6c330a914d95d1d10d54791bc"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_26_blake_spectrogram.png",
+      "bytes": 218284,
+      "sha256": "2e20458223df632e5e1c38ac3f01e4b0b21a719a9fafb8b83e2a31772c77d510"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_27_blake.afpk",
+      "bytes": 8464,
+      "sha256": "8b062c7be4265d55ed0e0bef5fbc9ea7f74ace69d80aae819b6cb26a216bfa31"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_27_blake.mp3",
+      "bytes": 1476943,
+      "sha256": "f135d3301dea50edd997ef53d302d3ccc04c9bad29418a09224ccc6f5440c573"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_27_blake.ogg",
+      "bytes": 1009966,
+      "sha256": "2feb62b96232c47a99260f7f3222a5648df3daa9d806d26c048921ca979f47c9"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_27_blake.png",
+      "bytes": 8265,
+      "sha256": "3dc210812997bc544fc5517a7c38d032ea1b39847ad038e57a252abaa213bec1"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_27_blake_64kb.mp3",
+      "bytes": 738121,
+      "sha256": "05b86d9199755029bc31500ea07421104a09d7bea16cf87fe7d1c6d79e5687d6"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_27_blake_esshigh.json.gz",
+      "bytes": 2089,
+      "sha256": "5d47a6e463280b1be958f953376f3e876453e8ad8ff71bc7267eafd9d87d8943"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_27_blake_esslow.json.gz",
+      "bytes": 22332,
+      "sha256": "135ee863152fdd686dd9a064819a5c61724c7e99986bc171c73d39f3e4ad7fe9"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_27_blake_spectrogram.png",
+      "bytes": 253404,
+      "sha256": "9d17c84d618a33486aabb1ec0ba2cd9a1f3f60e146edfea7dd5b6817da029a97"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_28_blake.afpk",
+      "bytes": 7888,
+      "sha256": "f662c966cf37f70485c2d6a7a1861f0e2dc727d0fd739ebfa2e001435d7dee7f"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_28_blake.mp3",
+      "bytes": 937773,
+      "sha256": "a50c1366d4ce769802de88957dafe2a5f642f3c2d0bf5b15a9310c7dd31bed00"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_28_blake.ogg",
+      "bytes": 563287,
+      "sha256": "fa35947e11c94102ce857aa343b59b83fbd207e2d6ae7d7e854f02457f5cd133"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_28_blake.png",
+      "bytes": 9124,
+      "sha256": "59f2fed2a8e0b3227eb9942697a8e1637c2a345fc64252ef92cbb6e190efab69"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_28_blake_64kb.mp3",
+      "bytes": 468170,
+      "sha256": "cddf5eb293ede520f3b44d3fb9ee54e4880ba72354e263b42e08e1aa8d5e120f"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_28_blake_esshigh.json.gz",
+      "bytes": 1970,
+      "sha256": "4c8ca6d3ce15f6b70451612b7967f9e63c696be5f326e6160caf2be9b40f8484"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_28_blake_esslow.json.gz",
+      "bytes": 21711,
+      "sha256": "3396fbaa8d4de002b0e8e46d1c07efcfef4bebd6b28244437ad3b8e8b621220e"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_28_blake_spectrogram.png",
+      "bytes": 206188,
+      "sha256": "03e28bdd828a31870718d1abd7e62e81e63e5b6ba189c7bd333d5995d07503fa"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_29_blake.afpk",
+      "bytes": 9168,
+      "sha256": "616ec330fc0c61bcc061c9bd5ea70cc6623ba3ff460b218927c02afad524aa02"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_29_blake.mp3",
+      "bytes": 1453537,
+      "sha256": "8eb6b0d8c43d298b34f137cbbed9e06a007c39fef235183f7b3aa682fcc4889b"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_29_blake.ogg",
+      "bytes": 1002543,
+      "sha256": "94e2454f2225ae2881755bc78a2d0c3d33344625e6c86b5bbeaab99f5a1f5544"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_29_blake.png",
+      "bytes": 8029,
+      "sha256": "68b0268552a2e768d68141072e8ba4f802b430cd20788657f026158340f37fd8"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_29_blake_64kb.mp3",
+      "bytes": 726404,
+      "sha256": "eb8a390f732e0c2a7d043416b50c66d98bdd1c97abdf29caa993623f55c0a481"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_29_blake_esshigh.json.gz",
+      "bytes": 2076,
+      "sha256": "fc3f2fbcb1bb7c3155cae87c56a93bf8443a3a058394a7e26f202576a68c39e7"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_29_blake_esslow.json.gz",
+      "bytes": 22310,
+      "sha256": "fc1bb8dc369a9646288a54339baf4171cb5b8fbfd2eef0d748f203ab9a19c171"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_29_blake_spectrogram.png",
+      "bytes": 253195,
+      "sha256": "a0be0c3548f382c5da5220b4b2bfc0b17f07f440cd13459a1014174030c6e10e"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_30_blake.afpk",
+      "bytes": 13776,
+      "sha256": "fe66c739652aa3ec16c0ebd801dc1bcaa68fd8c0dc750faa459a159f49ed2621"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_30_blake.mp3",
+      "bytes": 1578506,
+      "sha256": "e33710d3a0e164a3abc1752d0e140cf7062c5dd6fb64e13cf1b63ab87a2804bc"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_30_blake.ogg",
+      "bytes": 938543,
+      "sha256": "4e91abad0fe8bea5615b77d32760d8b05948b8a4ea3db35437b48fbf9f5b4ac0"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_30_blake.png",
+      "bytes": 10186,
+      "sha256": "f226b2b1997e5b78565cb6f575e92b36421d5fe1f1eede2cbe24eda5ee385852"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_30_blake_64kb.mp3",
+      "bytes": 788950,
+      "sha256": "f10b16453fe25192f7c1a40466258398fb82d58bb77cdccafffaa9baafef6f30"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_30_blake_esshigh.json.gz",
+      "bytes": 1981,
+      "sha256": "5d7aa89b15de72ec905a764942dec00a2d1c684e791196eddeaf6810ccc9f3c4"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_30_blake_esslow.json.gz",
+      "bytes": 22362,
+      "sha256": "e8286099b73c8d69e16959b78efc4de35f4bc9dbf3ab0ad0046f33940c256709"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_30_blake_spectrogram.png",
+      "bytes": 308108,
+      "sha256": "44361d4c7df60196448ccff5652ee6cfd20b0addcb9d414a3f93d04ad34ce787"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_31_blake.afpk",
+      "bytes": 18304,
+      "sha256": "67b1d0a9f8cf290f199fbd21bc24d114010ba2eb2fd783e789cf79a9dc2304f6"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_31_blake.mp3",
+      "bytes": 2527659,
+      "sha256": "219f404b8c9c1488a961fd996eee8ad20cf093a9a1db489804bac5bb9196e69d"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_31_blake.ogg",
+      "bytes": 1372390,
+      "sha256": "444b53f1b7bcd098b4f71db9f793053396fcf0e9723b89c22cebd6b8095b7d43"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_31_blake.png",
+      "bytes": 9449,
+      "sha256": "eec4ba2de0b2b1c276a5a9f130529f96c5c6170a226821fa024a55ae62ffe5bb"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_31_blake_64kb.mp3",
+      "bytes": 1263542,
+      "sha256": "75499f98959762cf1f28a52a9e1963abeb7133141e85e400326cc3289740f864"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_31_blake_esslow.json.gz",
+      "bytes": 23242,
+      "sha256": "004e77efc9e520bd91b8016b4c38ec2ddb30a55ec3b378d711cfbb2b1e6bbab7"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_31_blake_spectrogram.png",
+      "bytes": 285273,
+      "sha256": "9ca2b4977d93c014a24a887f1b14a36b7e0f971196fb7184b9ba11b7d7aac606"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_32_blake.afpk",
+      "bytes": 9752,
+      "sha256": "b119c4a09b1e9a6cf49327c34790d478083fa781041a4b1417d35ba83466ce55"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_32_blake.mp3",
+      "bytes": 1006319,
+      "sha256": "a24458a05ed070d28c454d130f68007101d4dd9be15e25c19abadaab56bc92ef"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_32_blake.ogg",
+      "bytes": 716660,
+      "sha256": "5ed9d1f841ac35b230701a99b02d4d4d2215b445413c56558d475f92333ee7d9"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_32_blake.png",
+      "bytes": 8657,
+      "sha256": "4898a4efb45a893a7c85caa8af89657188db354d13960952311a45bbc494fc2c"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_32_blake_64kb.mp3",
+      "bytes": 502736,
+      "sha256": "b4ac11df0e5afa5c0de5ce08b11bb1cee5e527645d185beeafdcd1ee2d7d0d47"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_32_blake_esshigh.json.gz",
+      "bytes": 2041,
+      "sha256": "49d176f432c450e34b7b9c10bdbe587edc167f9e66534b579a3a6d1154a886e2"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_32_blake_esslow.json.gz",
+      "bytes": 21686,
+      "sha256": "7930b8b8145cc276c0dee4ea2e59d5315ffafc1b5573a96deee2d31c748a5fb6"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_32_blake_spectrogram.png",
+      "bytes": 266480,
+      "sha256": "a29b235e3865f5332319f1fc5acb75ea020a2c39e86fe8cdd36145fe08642e72"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_33_blake.afpk",
+      "bytes": 9616,
+      "sha256": "01d61dfaefcec431e161f520b12ab9d39dd077b297dc3240a840deb226b5ea33"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_33_blake.mp3",
+      "bytes": 1251213,
+      "sha256": "ff949b4607e42e6e73e19d35e017327e634e263f4cb15e8c117b85a9d1507076"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_33_blake.ogg",
+      "bytes": 789917,
+      "sha256": "6b81e2144ad605e9fd6ad15f7cc67deedd28dfa1ba28206ab9e28eb3ebe7d8ef"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_33_blake.png",
+      "bytes": 8733,
+      "sha256": "879782974108a2496667e7de159201c19abdedcaf819a1cd739d1f35f2a2ee79"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_33_blake_64kb.mp3",
+      "bytes": 625226,
+      "sha256": "5c3ff3ad7fa193a61870aa6367b421da750ea5628168dcda81aec1b0c7f835f4"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_33_blake_esshigh.json.gz",
+      "bytes": 2130,
+      "sha256": "7acf915f017387ce29a8c5668f4ceebf7ccd30d0d2f04fccec088626afa2591b"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_33_blake_esslow.json.gz",
+      "bytes": 21994,
+      "sha256": "33065fbbf718bd951a21a7bc079037658cdad44a4e6e5d765145f21e59786025"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_33_blake_spectrogram.png",
+      "bytes": 313437,
+      "sha256": "a9fe4fb7d9fbad10fdc9681d30946f12840661f4dc16434576ba5b146400c57b"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_34_blake.afpk",
+      "bytes": 7272,
+      "sha256": "07561c45c8ba52a4707067bdff1b939072b66e4f32cbf230c280f9b1fa6fe1cf"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_34_blake.mp3",
+      "bytes": 1147591,
+      "sha256": "0c0e2a8a0cf98c671afad338a9c443350f66336b4a34c8fd501847d168036fb8"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_34_blake.ogg",
+      "bytes": 692389,
+      "sha256": "e1e9074352897bee1278ec52a340986bebda244aab79a20ff0c123ce03bc2b03"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_34_blake.png",
+      "bytes": 7928,
+      "sha256": "ef57aaa194d3837f2b15cd92757d77e41eb4a77ea7501f9592a14ae2860fa57c"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_34_blake_64kb.mp3",
+      "bytes": 573381,
+      "sha256": "0c027b2f8fa8ddc97c54071ccaf715a65760322b33e9d5f434549ceba669d8df"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_34_blake_esshigh.json.gz",
+      "bytes": 2131,
+      "sha256": "c71380c5477fcd9db05db6d4f0866f2a90b5495e6ab49953301a20fc488729c1"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_34_blake_esslow.json.gz",
+      "bytes": 21697,
+      "sha256": "55800a4556e63e9cc60eba7573f5894de28d8f6f1d4a83c2bd6998d6cf590970"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_34_blake_spectrogram.png",
+      "bytes": 292623,
+      "sha256": "e6955cdc08111d44739dc992291549ce8e3d0d2a1cdc54f2b879cad04ea03304"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_35_blake.afpk",
+      "bytes": 11808,
+      "sha256": "246d9dcdc14013203a062d4e3fb79a7ead6ba441af1d3278ef1eaa1182d90de0"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_35_blake.mp3",
+      "bytes": 1667532,
+      "sha256": "9567af149a38c2b8220dcb67492a7468f06a2c6c35b19ce9908e7dccc81394f0"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_35_blake.ogg",
+      "bytes": 1024191,
+      "sha256": "a0723ac1da7dd20eccedaf88bccc5c6dc200d073d1fd0a61fcf471ee63136a58"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_35_blake.png",
+      "bytes": 8213,
+      "sha256": "c4fb02902faec21f3fb57e67bca88f08469ef9df9200ed7f627fe89b9cc80dcd"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_35_blake_64kb.mp3",
+      "bytes": 833359,
+      "sha256": "b7d80281b22bb61effd720e4379e86fe09743ce8b39ca808f0053fa191498c90"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_35_blake_esshigh.json.gz",
+      "bytes": 2120,
+      "sha256": "5c5d275250b83fdf98ac088e4347695897f181177a65eeb8b03bca8c4d5a27de"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_35_blake_esslow.json.gz",
+      "bytes": 22405,
+      "sha256": "83275a50cddd84b57ff5431ae557b05fdd8efb21aaf24f12372198a98fb6bab6"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_35_blake_spectrogram.png",
+      "bytes": 304187,
+      "sha256": "fb1083e3ec8679a8cb640cd48e7a2b1875896866390c937b099f7eed9718c569"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_36_blake.afpk",
+      "bytes": 15632,
+      "sha256": "e140ed4ebc81190bf6852406afb07037db8b80b0de127faa9ace2413d8327cf5"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_36_blake.mp3",
+      "bytes": 1755302,
+      "sha256": "7927863cd5d944bde9745cf8a32d461136b20ecb623582a79f751cd7c88bebf9"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_36_blake.ogg",
+      "bytes": 1047881,
+      "sha256": "2a0d410f3cabb93ef1e7b07de368515d1ac036454cc2c41c549c23b530ac11f1"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_36_blake.png",
+      "bytes": 11103,
+      "sha256": "599ce0a1baf453f1d1940b5dfaa2e3134c827e5fc584a385d7f9765635db3178"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_36_blake_64kb.mp3",
+      "bytes": 877358,
+      "sha256": "d56466d49a3c79ba3bd88ef3b508e24b6dfb1798c16c3890841b87b1f246e732"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_36_blake_esshigh.json.gz",
+      "bytes": 2003,
+      "sha256": "10eee8a4e8e6f51c51423289902c50141df9a5ab3e5f16f5d9ca865fa068aaef"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_36_blake_esslow.json.gz",
+      "bytes": 22332,
+      "sha256": "28743ced91e8ad2d7263b9de35b6f1cf775645cb6180d61d41498a31469ff2d5"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_36_blake_spectrogram.png",
+      "bytes": 314887,
+      "sha256": "d4cae1faa5c150a7fc7dc6b87811ca4777d1eaa6df33d049d17435b6e0b4b59b"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_37_blake.afpk",
+      "bytes": 11680,
+      "sha256": "64c8c1598d9054488a4ee627de468714b0a762c91dbbf1f5744b0ace75762ccc"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_37_blake.mp3",
+      "bytes": 1955474,
+      "sha256": "483604dcffd744792adb1c38ad6dec779339394b59c14bd71d22714bde4e63c3"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_37_blake.ogg",
+      "bytes": 1367769,
+      "sha256": "42fb354223ef8827182e4e9674eb953e3d0eb1c528b850da6590c93213810402"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_37_blake.png",
+      "bytes": 7886,
+      "sha256": "d07219024946159ba08770a2ea0f9c100852128708fc17a7e0bfebb2647faaed"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_37_blake_64kb.mp3",
+      "bytes": 977347,
+      "sha256": "fad7303dc58409a91b3e034f8f05f0424f0e1cb6349883763cc9f2e1e9c09225"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_37_blake_esshigh.json.gz",
+      "bytes": 2061,
+      "sha256": "e0465d88f5f5968bd3b47b8dc5c882c26a8d2ba8593348ebb628514d88f8d4de"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_37_blake_esslow.json.gz",
+      "bytes": 22613,
+      "sha256": "678b20ea5c4da3353751d9126f383ce16b8f0011fbcef2f2d26664b33de5ecc6"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_37_blake_spectrogram.png",
+      "bytes": 259804,
+      "sha256": "29b7d78bf5b5a0a9e419bfd4210bd8518e1989bbdf938c0ee3dad77b0639abcc"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_38_blake.afpk",
+      "bytes": 16264,
+      "sha256": "982f32b9755ee73a33a02784975b484591d7e20e6b44149d70382d0f406a6007"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_38_blake.mp3",
+      "bytes": 2339578,
+      "sha256": "8d6151f76266735486b1815086cbecad3d7043709fc8fdbc5343602b10935408"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_38_blake.ogg",
+      "bytes": 1457104,
+      "sha256": "f29d074164dcb808a52aaef02814c431fa9477856c4456c89897c60cc821f0e2"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_38_blake.png",
+      "bytes": 8535,
+      "sha256": "b5416902c49d8567bbe8d8a2b2367016b9a8246a1f92c80d7c8f5a937db3555c"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_38_blake_64kb.mp3",
+      "bytes": 1169359,
+      "sha256": "192fdd32f002e24f7aa019134743aa066a91f778b7ac290a1e31f57beb9f848c"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_38_blake_esshigh.json.gz",
+      "bytes": 2148,
+      "sha256": "26012889f5598912462059c1ddf78f0d60576936d96272a70047c7592704d73b"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_38_blake_esslow.json.gz",
+      "bytes": 22766,
+      "sha256": "6ef283eee28b35ec4eb137eba5ea8c9cb9614e6f3ee119040c966c7ec40722fe"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_38_blake_spectrogram.png",
+      "bytes": 309279,
+      "sha256": "ee7978015dbfcfc50ed37aeb7644cea58f74d352266494789d364ed478bc8fdf"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_39_blake.afpk",
+      "bytes": 9456,
+      "sha256": "3568b5ba2774de7373fb1742d581fa943d0c559254481035dd6c6dfbab864d15"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_39_blake.mp3",
+      "bytes": 1403382,
+      "sha256": "d0cbe7adcf9d2497c9afa8f91c7dff288206a80c92ec2d0038917e38e689c510"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_39_blake.ogg",
+      "bytes": 863554,
+      "sha256": "b4f6a7088e05ee6369969eb063e3778dba24f73f191176148dd5717f24e7b45d"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_39_blake.png",
+      "bytes": 8136,
+      "sha256": "3663ac32874e6bd8b773ec4301aaea2384b67e6a64f2b3c5a1d3eb598cc409f2"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_39_blake_64kb.mp3",
+      "bytes": 701258,
+      "sha256": "6b587896a5d6e71713d12148445551a8424c366b53e944e1591296367fd335f8"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_39_blake_esshigh.json.gz",
+      "bytes": 2128,
+      "sha256": "50220b0947eaa46d1ea6076340d1dcff9d6b875f85704ac642d375acb5125714"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_39_blake_esslow.json.gz",
+      "bytes": 22131,
+      "sha256": "97f6e4f98d7722a3318ed9df90e84e3136f2dd2ce64f037dee6620c9d3bf2334"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_39_blake_spectrogram.png",
+      "bytes": 306505,
+      "sha256": "2c6773f5c0aa4b675204a1475432beca671c6c87b5ce2f1a8408bcc66f674fd6"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_40_blake.afpk",
+      "bytes": 12872,
+      "sha256": "b944e9c8b3c07da0b062fddfa23c6a84cdc88804f4569baad7a322d870e19d53"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_40_blake.mp3",
+      "bytes": 1971356,
+      "sha256": "97ba318ef5a447406cc9f6c8265bd174eccdfc325ae637360d91f5cab18e9ec2"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_40_blake.ogg",
+      "bytes": 1211207,
+      "sha256": "eb52465a3fbc9d90f6653e80d9216df4846bca08f27b1cb55733e17367c8f81b"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_40_blake.png",
+      "bytes": 6980,
+      "sha256": "c37d38b04bae90117320cf7eee77ed94aeaefe255743928c0c4e7761a655364c"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_40_blake_64kb.mp3",
+      "bytes": 985226,
+      "sha256": "d9de103b0fc4e6e9f5ea151e04fd02730fe80e773aa3b4d56ecf7a6178ebb7d8"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_40_blake_esshigh.json.gz",
+      "bytes": 2136,
+      "sha256": "c9f0a6009290d2c3433e1326bbc987e51268a4c854d4b57fd222ca39b76ec30d"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_40_blake_esslow.json.gz",
+      "bytes": 22413,
+      "sha256": "ba405b34136e7eea9e83378e94353f842bd8f44980819d7d722a3797ce116fb6"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_40_blake_spectrogram.png",
+      "bytes": 302059,
+      "sha256": "5c0ae04a1820c0ade25257acc1d5516c4e513b09c75f88fb11541b3a0c7d5f84"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_41_blake.afpk",
+      "bytes": 17144,
+      "sha256": "6ace542f070902443af2cccac0b6e4e3a9ee57f9bbe96a13d357763b8f1b2e66"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_41_blake.mp3",
+      "bytes": 1977239,
+      "sha256": "1b129089e81ebf5dccf0e975146a813cbfa42a3e9ebc85941cbe251f4066654b"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_41_blake.ogg",
+      "bytes": 1198858,
+      "sha256": "11aac5a59def05c8c5f6d462d3c256551bda289328bfcd117b7a370052125a2d"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_41_blake.png",
+      "bytes": 10670,
+      "sha256": "bd2f19e2f33e9787e5ae36171e94ca7c17e31183aa7ff0cf0e334cdc9c87257a"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_41_blake_64kb.mp3",
+      "bytes": 988324,
+      "sha256": "9f3b1b976ae60840a1ef02d7fbf5292114ad826b4637b0680c1bf7e5832469c5"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_41_blake_esshigh.json.gz",
+      "bytes": 2012,
+      "sha256": "2e87233d6f74cd34cfbe4016b73ab4fcee46c5e2f22dfe470f513251f833b617"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_41_blake_esslow.json.gz",
+      "bytes": 22773,
+      "sha256": "0ba219e7fdfb4803f096c943d788324ef97f8b8c01fadbed484434fc40ef8ad8"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_41_blake_spectrogram.png",
+      "bytes": 314906,
+      "sha256": "6a81e0f9e91e45419c387f1bfe70ba97731b3995e8503ee8dfebcfd1bdeaa65e"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_42_blake.afpk",
+      "bytes": 20064,
+      "sha256": "b6223244f05ec36ec7230b29e40be9851588dbd3d6c7c6dd901a252e9980bb8d"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_42_blake.mp3",
+      "bytes": 2154871,
+      "sha256": "60a58fc19817816e0481b7667fb3dfaeab31c7f61d3fbb9a1d94a908f10ac3eb"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_42_blake.ogg",
+      "bytes": 1293927,
+      "sha256": "f44986a3cd4f0b3fa0028d546bb001e01fcd30bea4bf72adedb9b6dff3aa5dd2"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_42_blake.png",
+      "bytes": 11334,
+      "sha256": "b9d7aa7f36539baf72ab7da625b372a577a7de8319e3cd5bcb7bb8f91a8d5736"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_42_blake_64kb.mp3",
+      "bytes": 1077141,
+      "sha256": "8ceaf599080234e043e727875c2d470f7f3b7defebbe3d96fd4e11cdfff4edf1"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_42_blake_esshigh.json.gz",
+      "bytes": 2003,
+      "sha256": "6fc54c64c57162db3386085b53cd5b5d829c2258d285b09ec9136ea9c858cae8"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_42_blake_esslow.json.gz",
+      "bytes": 22941,
+      "sha256": "9c38b606d9764fede26a0044a88edcb6f3e45700ce4d09132e4e9ccd42c058fb"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_42_blake_spectrogram.png",
+      "bytes": 315122,
+      "sha256": "8aaa9bb9a27d595f6fda1199b17424bcd0ec377c5697fd916d5658d58c453a20"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_43_blake.afpk",
+      "bytes": 6416,
+      "sha256": "367e20e92abf65541e85e5e137fc77b1a3d676197ecc509a98def066763e78e9"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_43_blake.mp3",
+      "bytes": 977062,
+      "sha256": "9571ebf1dd736e067a9d40fa41c9cf5532a14b80048336f6913a7aa1a25d139c"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_43_blake.ogg",
+      "bytes": 536826,
+      "sha256": "909a26e937c435aac7b2aca417dd1996cff8f1002ce5fc0b3a81018f27d52329"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_43_blake.png",
+      "bytes": 8045,
+      "sha256": "a2492c4fc583a47ffec29f0a81d5f72204dbc07a8d45f67f694c96423a50b3fb"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_43_blake_64kb.mp3",
+      "bytes": 488233,
+      "sha256": "695f8b55237a51be77556f0113ef4dd9ac7a95880394f477bb735218f3f558b0"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_43_blake_esshigh.json.gz",
+      "bytes": 2008,
+      "sha256": "e29633df7baa564bb1d91dc836d8fe5ce6a338fa9cf768825259a0a8f6e901b5"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_43_blake_esslow.json.gz",
+      "bytes": 21850,
+      "sha256": "2f40ffdd632e754c973e9cd56a9d3b4ad30a2db8d63633775b0d71ebd3612fb8"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_43_blake_spectrogram.png",
+      "bytes": 274964,
+      "sha256": "69c8af2a11b17558f858fe6e3abbef121f0018a2bc6e636617d12c11866c6515"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_44_blake.afpk",
+      "bytes": 12304,
+      "sha256": "e983f23a38e9d912bb133c21d3da9802a039731b45960acf1927da8b96fec4fc"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_44_blake.mp3",
+      "bytes": 1275903,
+      "sha256": "47a25591873c32e090f4969bc5ec97ee5a32b25bdd1c6b62bf93c0e4c49c636f"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_44_blake.ogg",
+      "bytes": 912528,
+      "sha256": "0627151a1b116e03aa61b93f1242d0b954e48a214c87b0b5f30210cd7ed0a9bb"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_44_blake.png",
+      "bytes": 10296,
+      "sha256": "804a9653436ed5414943537ab9f75bc843b0d1fcaf9aba4e65cdf04598bbc8d8"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_44_blake_64kb.mp3",
+      "bytes": 637514,
+      "sha256": "f8027c63f80400784efe4ec843a7f688fb2c30fe18f3f1481fa74ba9b0a67c39"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_44_blake_esshigh.json.gz",
+      "bytes": 2008,
+      "sha256": "8aa39f54948d8691dfb08fc4dacf0a0f9a1b41651e5bef7655b8c97ee6825a07"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_44_blake_esslow.json.gz",
+      "bytes": 22207,
+      "sha256": "8a881432ca6053db5b0aa48d84149c8671e16cc3e23c1bfce79bb606353d684f"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_44_blake_spectrogram.png",
+      "bytes": 266996,
+      "sha256": "cb681a4cab68c344797bb5d14a213bdf8f4239e84209856cfaeb393fe32b6596"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_45_blake.afpk",
+      "bytes": 19680,
+      "sha256": "bd5faf573519660095f043744a2362d0b1aa2bfa2bb4e0fd7d46ca6dd79ba017"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_45_blake.mp3",
+      "bytes": 1910783,
+      "sha256": "ba1c524cd00e4b1eab0f8bce8672e5a40920da7f94cf713c3f1fb9dd529e7998"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_45_blake.ogg",
+      "bytes": 1369737,
+      "sha256": "4a6bfcf6143c0de94a4f7f59b3f9de40bc20b6ee2f55c3201ba7d0cb9997c864"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_45_blake.png",
+      "bytes": 10664,
+      "sha256": "bd492048ab66f73b73dbeebdbc8c093b07f6374d8617bda1412400d2c2aa59f5"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_45_blake_64kb.mp3",
+      "bytes": 954890,
+      "sha256": "37ccc23c07abfc34e6566636ae661769885b05374349a0515f29bb011161ae61"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_45_blake_esshigh.json.gz",
+      "bytes": 2029,
+      "sha256": "555302eb8c6e5d0163225355e35e4ddad53e04b850aafd35aba4fcb3aa6f8f96"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_45_blake_esslow.json.gz",
+      "bytes": 22513,
+      "sha256": "2af43b7dca3cfe99d23e92b7ca3e63f34ec28de0835f73e4f68c36520a9a2355"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_45_blake_spectrogram.png",
+      "bytes": 267578,
+      "sha256": "a75f310ec6b7f3d3d81cddb24a858dc618fcf8c0021ff7c0c5ba710e264ed303"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_46_blake.afpk",
+      "bytes": 13184,
+      "sha256": "72e7f4dc6102e3e75dab311dede98c0aa77d758198c422355db7d9f6340b84da"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_46_blake.mp3",
+      "bytes": 1389170,
+      "sha256": "ed8beb68d6af6574b7d45454f291a4cd0d55f93ce27db584b6fdfafdf7438b9f"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_46_blake.ogg",
+      "bytes": 1000128,
+      "sha256": "ee2df0a070937fc4598e363bc571a459741ac25e309b7ce3f4aaa3b265e18cfe"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_46_blake.png",
+      "bytes": 10731,
+      "sha256": "9c32f0d89363d03cc8706c7f7d1a880e3372d91a2af9a36be2aa2484dc16bd86"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_46_blake_64kb.mp3",
+      "bytes": 694150,
+      "sha256": "07985653bb844572cc3483cf2694a46ef57aa9136042dae624917bd015395f91"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_46_blake_esshigh.json.gz",
+      "bytes": 2056,
+      "sha256": "ef38a33bf309bc2ee1f599ec1d1b3a66229d171752e5271126aff10a8a0fc1ec"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_46_blake_esslow.json.gz",
+      "bytes": 21768,
+      "sha256": "70fa0a4a521ceccc4b1371ada563ef2ce1aacbb9935472ce4d5eaec24e48277c"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_46_blake_spectrogram.png",
+      "bytes": 267429,
+      "sha256": "9476c2e7bfb1873eba051c00082bcae4b24b9846430eef3d3aa08769c5c125b5"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_47_blake.afpk",
+      "bytes": 11528,
+      "sha256": "af3fc744199cf3d583315ba89ee7566c4b99bccb95625a738b7c42abd240449e"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_47_blake.mp3",
+      "bytes": 1229092,
+      "sha256": "f6e88981aca9d8078af381d5a718a3a17ba088a05c92ca4317b1cd15ed59fde6"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_47_blake.ogg",
+      "bytes": 884191,
+      "sha256": "73269e8114c95e61fbacdc799528e0e68a8094b02536a68e8a0a1e6a219d2bb8"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_47_blake.png",
+      "bytes": 10098,
+      "sha256": "6445a4bfdf55bd7e9822b015446de55db1a70941e0ad82afc5cf3032add20536"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_47_blake_64kb.mp3",
+      "bytes": 614106,
+      "sha256": "f134eec24248d4bbe41e2a58a9f9adbbf5fb7554212a4357d7accc9758e38c6c"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_47_blake_esshigh.json.gz",
+      "bytes": 2023,
+      "sha256": "4d51b9d79b559314ea1a0f23f502bbd3ed309d6bd92a53fdfef18cbe73dd7f24"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_47_blake_esslow.json.gz",
+      "bytes": 22310,
+      "sha256": "4dcecde6d5bd81dca8f4793bc010b0180948805df5b9cb7f1c560e31afabff63"
+    },
+    {
+      "path": "songs_of_innocence_and_experience_47_blake_spectrogram.png",
+      "bytes": 267141,
+      "sha256": "12e4aa2ddf93bd473dc955c72c3deb14f6e22bd15256fec9101c4637ffd4ca6d"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{"done": 1, "total": 9, "tag": "001-r1-uniform-t4-kNone-oNone", "success": true, "seconds": 17.715641, "mib_s": 2.257898}
+{"done": 2, "total": 9, "tag": "002-r3-uniform-t12-kNone-oNone", "success": true, "seconds": 6.530114, "mib_s": 6.125484}
+{"done": 3, "total": 9, "tag": "003-r2-uniform-t1-kNone-oNone", "success": true, "seconds": 71.185414, "mib_s": 0.561914}
+{"done": 4, "total": 9, "tag": "004-r1-uniform-t1-kNone-oNone", "success": true, "seconds": 71.287033, "mib_s": 0.561113}
+{"done": 5, "total": 9, "tag": "005-r1-uniform-t12-kNone-oNone", "success": true, "seconds": 6.597456, "mib_s": 6.06296}
+{"done": 6, "total": 9, "tag": "006-r2-uniform-t4-kNone-oNone", "success": true, "seconds": 17.928186, "mib_s": 2.23113}
+{"done": 7, "total": 9, "tag": "007-r2-uniform-t12-kNone-oNone", "success": true, "seconds": 6.823913, "mib_s": 5.861755}
+{"done": 8, "total": 9, "tag": "008-r3-uniform-t4-kNone-oNone", "success": true, "seconds": 17.859399, "mib_s": 2.239723}
+{"done": 9, "total": 9, "tag": "009-r3-uniform-t1-kNone-oNone", "success": true, "seconds": 71.409296, "mib_s": 0.560153}
+EXPERIMENTS_COMPLETE

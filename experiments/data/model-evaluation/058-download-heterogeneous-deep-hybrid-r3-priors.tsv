@@ -1,0 +1,7 @@
+# MLP predicted byte/s; actual measurements update these estimates.
+threads	1	7811392.474696
+threads	2	7792496.788320
+threads	4	7787212.080269
+threads	8	7823671.157166
+threads	12	7824115.412117
+threads	16	7817014.164102

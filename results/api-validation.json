@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "files_content_matched": 16,
+  "pieces_sha1_verified": 33,
+  "bytes": 8388721,
+  "source_sha256": "f7ea2ba27218bab7d88798dac5f227aae68beab99d2af256262e88ea050d5e38",
+  "native_neural_prior_consumed": true,
+  "pause_resume_and_complete": true
+}

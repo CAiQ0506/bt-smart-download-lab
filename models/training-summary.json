@@ -1,0 +1,625 @@
+{
+  "training": [
+    {
+      "role": "download",
+      "epochs": [
+        74,
+        39,
+        100
+      ],
+      "n": 18,
+      "mae_mib_s": 0.1147039969903256,
+      "rmse_mib_s": 0.1911301291940856,
+      "r_squared": 0.8884846362198068
+    },
+    {
+      "role": "upload",
+      "epochs": [
+        1979,
+        1052,
+        2491
+      ],
+      "n": 54,
+      "mae_mib_s": 0.011848427533778768,
+      "rmse_mib_s": 0.016858250645141067,
+      "r_squared": 0.9995877747843436
+    }
+  ],
+  "recommendations": {
+    "download": {
+      "uniform": {
+        "policy": "deep-mlp",
+        "fallback": false,
+        "role": "download",
+        "profile": "uniform",
+        "T": 2,
+        "K": 4,
+        "O": 1,
+        "predicted_mib_s": 6.476121405535202,
+        "ensemble_spread_mib_s": 0.04227310246120994,
+        "efficiency_threshold": 0.98,
+        "candidates": [
+          {
+            "T": 1,
+            "K": 4,
+            "O": 1,
+            "predicted_mib_s": 6.37558990337176,
+            "ensemble_spread_mib_s": 0.041447169958225706
+          },
+          {
+            "T": 2,
+            "K": 4,
+            "O": 1,
+            "predicted_mib_s": 6.476121405535202,
+            "ensemble_spread_mib_s": 0.04227310246120994
+          },
+          {
+            "T": 4,
+            "K": 4,
+            "O": 1,
+            "predicted_mib_s": 6.547693173097248,
+            "ensemble_spread_mib_s": 0.03898832983622542
+          },
+          {
+            "T": 8,
+            "K": 4,
+            "O": 1,
+            "predicted_mib_s": 6.596932891039849,
+            "ensemble_spread_mib_s": 0.023871401367902948
+          },
+          {
+            "T": 12,
+            "K": 4,
+            "O": 1,
+            "predicted_mib_s": 6.598139932404422,
+            "ensemble_spread_mib_s": 0.018149290769815533
+          },
+          {
+            "T": 16,
+            "K": 4,
+            "O": 1,
+            "predicted_mib_s": 6.601715687990521,
+            "ensemble_spread_mib_s": 0.03305182269724753
+          }
+        ],
+        "scope": "同一 80 文件载荷、12 个本机 TCP Peer、已知场景、有限候选档位；不保证公网或未见网络泛化",
+        "model_schema": "bt-mlp-v1",
+        "slot_effect": "下载模型只选择 T；K/O 保留对照设置"
+      },
+      "heterogeneous": {
+        "policy": "deep-mlp",
+        "fallback": false,
+        "role": "download",
+        "profile": "heterogeneous",
+        "T": 1,
+        "K": 4,
+        "O": 1,
+        "predicted_mib_s": 7.449524378486985,
+        "ensemble_spread_mib_s": 0.058316292394290564,
+        "efficiency_threshold": 0.98,
+        "candidates": [
+          {
+            "T": 1,
+            "K": 4,
+            "O": 1,
+            "predicted_mib_s": 7.449524378486985,
+            "ensemble_spread_mib_s": 0.058316292394290564
+          },
+          {
+            "T": 2,
+            "K": 4,
+            "O": 1,
+            "predicted_mib_s": 7.431504047699147,
+            "ensemble_spread_mib_s": 0.02270003001279782
+          },
+          {
+            "T": 4,
+            "K": 4,
+            "O": 1,
+            "predicted_mib_s": 7.42646415736117,
+            "ensemble_spread_mib_s": 0.05335687182616061
+          },
+          {
+            "T": 8,
+            "K": 4,
+            "O": 1,
+            "predicted_mib_s": 7.46123424259725,
+            "ensemble_spread_mib_s": 0.011861273575627993
+          },
+          {
+            "T": 12,
+            "K": 4,
+            "O": 1,
+            "predicted_mib_s": 7.461657917134552,
+            "ensemble_spread_mib_s": 0.014021507848448838
+          },
+          {
+            "T": 16,
+            "K": 4,
+            "O": 1,
+            "predicted_mib_s": 7.454885639288137,
+            "ensemble_spread_mib_s": 0.03537549090370228
+          }
+        ],
+        "scope": "同一 80 文件载荷、12 个本机 TCP Peer、已知场景、有限候选档位；不保证公网或未见网络泛化",
+        "model_schema": "bt-mlp-v1",
+        "slot_effect": "下载模型只选择 T；K/O 保留对照设置"
+      },
+      "changing": {
+        "policy": "deep-mlp",
+        "fallback": false,
+        "role": "download",
+        "profile": "changing",
+        "T": 1,
+        "K": 4,
+        "O": 1,
+        "predicted_mib_s": 7.680585305174645,
+        "ensemble_spread_mib_s": 0.05015522463450622,
+        "efficiency_threshold": 0.98,
+        "candidates": [
+          {
+            "T": 1,
+            "K": 4,
+            "O": 1,
+            "predicted_mib_s": 7.680585305174645,
+            "ensemble_spread_mib_s": 0.05015522463450622
+          },
+          {
+            "T": 2,
+            "K": 4,
+            "O": 1,
+            "predicted_mib_s": 7.764013007300022,
+            "ensemble_spread_mib_s": 0.01657215990282243
+          },
+          {
+            "T": 4,
+            "K": 4,
+            "O": 1,
+            "predicted_mib_s": 7.7969876532145586,
+            "ensemble_spread_mib_s": 0.02744311867790243
+          },
+          {
+            "T": 8,
+            "K": 4,
+            "O": 1,
+            "predicted_mib_s": 7.765545173805736,
+            "ensemble_spread_mib_s": 0.03406784841408202
+          },
+          {
+            "T": 12,
+            "K": 4,
+            "O": 1,
+            "predicted_mib_s": 7.73933141364603,
+            "ensemble_spread_mib_s": 0.07605704666679176
+          },
+          {
+            "T": 16,
+            "K": 4,
+            "O": 1,
+            "predicted_mib_s": 7.71720674368468,
+            "ensemble_spread_mib_s": 0.10238202332830001
+          }
+        ],
+        "scope": "同一 80 文件载荷、12 个本机 TCP Peer、已知场景、有限候选档位；不保证公网或未见网络泛化",
+        "model_schema": "bt-mlp-v1",
+        "slot_effect": "下载模型只选择 T；K/O 保留对照设置"
+      }
+    },
+    "upload": {
+      "uniform": {
+        "policy": "deep-mlp",
+        "fallback": false,
+        "role": "upload",
+        "profile": "uniform",
+        "T": 1,
+        "K": 4,
+        "O": 2,
+        "predicted_mib_s": 3.8079121058368393,
+        "ensemble_spread_mib_s": 0.004716185213415729,
+        "efficiency_threshold": 0.98,
+        "candidates": [
+          {
+            "T": 1,
+            "K": 3,
+            "O": 0,
+            "predicted_mib_s": 0.8911025662574126,
+            "ensemble_spread_mib_s": 0.001460748178917821
+          },
+          {
+            "T": 1,
+            "K": 3,
+            "O": 1,
+            "predicted_mib_s": 2.601826461847183,
+            "ensemble_spread_mib_s": 0.001847697170644495
+          },
+          {
+            "T": 1,
+            "K": 3,
+            "O": 2,
+            "predicted_mib_s": 3.4777346176516133,
+            "ensemble_spread_mib_s": 0.005464864960587802
+          },
+          {
+            "T": 1,
+            "K": 4,
+            "O": 0,
+            "predicted_mib_s": 1.5391772666776842,
+            "ensemble_spread_mib_s": 0.0019212470692236666
+          },
+          {
+            "T": 1,
+            "K": 4,
+            "O": 1,
+            "predicted_mib_s": 3.390952855887466,
+            "ensemble_spread_mib_s": 0.003941128426923668
+          },
+          {
+            "T": 1,
+            "K": 4,
+            "O": 2,
+            "predicted_mib_s": 3.8079121058368393,
+            "ensemble_spread_mib_s": 0.004716185213415729
+          },
+          {
+            "T": 1,
+            "K": 6,
+            "O": 0,
+            "predicted_mib_s": 3.6219219233104414,
+            "ensemble_spread_mib_s": 0.007512132091270409
+          },
+          {
+            "T": 1,
+            "K": 6,
+            "O": 1,
+            "predicted_mib_s": 3.8410722433362956,
+            "ensemble_spread_mib_s": 0.003418914189802615
+          },
+          {
+            "T": 1,
+            "K": 6,
+            "O": 2,
+            "predicted_mib_s": 3.8450122664401216,
+            "ensemble_spread_mib_s": 0.0005524531810494101
+          },
+          {
+            "T": 4,
+            "K": 3,
+            "O": 0,
+            "predicted_mib_s": 0.8942351152199169,
+            "ensemble_spread_mib_s": 0.007341413527240768
+          },
+          {
+            "T": 4,
+            "K": 3,
+            "O": 1,
+            "predicted_mib_s": 2.6102925984348944,
+            "ensemble_spread_mib_s": 0.002598004360153311
+          },
+          {
+            "T": 4,
+            "K": 3,
+            "O": 2,
+            "predicted_mib_s": 3.5004696519329523,
+            "ensemble_spread_mib_s": 0.012010134802702141
+          },
+          {
+            "T": 4,
+            "K": 4,
+            "O": 0,
+            "predicted_mib_s": 1.5372629689886885,
+            "ensemble_spread_mib_s": 0.0036504645653435575
+          },
+          {
+            "T": 4,
+            "K": 4,
+            "O": 1,
+            "predicted_mib_s": 3.3897264932647997,
+            "ensemble_spread_mib_s": 0.00725336042266811
+          },
+          {
+            "T": 4,
+            "K": 4,
+            "O": 2,
+            "predicted_mib_s": 3.8047976874952236,
+            "ensemble_spread_mib_s": 0.012598771767474069
+          },
+          {
+            "T": 4,
+            "K": 6,
+            "O": 0,
+            "predicted_mib_s": 3.616417810564537,
+            "ensemble_spread_mib_s": 0.008233780399673605
+          },
+          {
+            "T": 4,
+            "K": 6,
+            "O": 1,
+            "predicted_mib_s": 3.855603787464739,
+            "ensemble_spread_mib_s": 0.005282134103221402
+          },
+          {
+            "T": 4,
+            "K": 6,
+            "O": 2,
+            "predicted_mib_s": 3.8577907985313478,
+            "ensemble_spread_mib_s": 0.0038823245379145215
+          },
+          {
+            "T": 8,
+            "K": 3,
+            "O": 0,
+            "predicted_mib_s": 0.8966702025579204,
+            "ensemble_spread_mib_s": 0.002927764706165811
+          },
+          {
+            "T": 8,
+            "K": 3,
+            "O": 1,
+            "predicted_mib_s": 2.615516307851649,
+            "ensemble_spread_mib_s": 0.005446181669872025
+          },
+          {
+            "T": 8,
+            "K": 3,
+            "O": 2,
+            "predicted_mib_s": 3.514394341805529,
+            "ensemble_spread_mib_s": 0.015826555037689708
+          },
+          {
+            "T": 8,
+            "K": 4,
+            "O": 0,
+            "predicted_mib_s": 1.5374927780525285,
+            "ensemble_spread_mib_s": 0.006989328112449215
+          },
+          {
+            "T": 8,
+            "K": 4,
+            "O": 1,
+            "predicted_mib_s": 3.3846610842417326,
+            "ensemble_spread_mib_s": 0.004395532017659577
+          },
+          {
+            "T": 8,
+            "K": 4,
+            "O": 2,
+            "predicted_mib_s": 3.8189821310491863,
+            "ensemble_spread_mib_s": 0.014097067200196222
+          },
+          {
+            "T": 8,
+            "K": 6,
+            "O": 0,
+            "predicted_mib_s": 3.610167256998833,
+            "ensemble_spread_mib_s": 0.005484311287649344
+          },
+          {
+            "T": 8,
+            "K": 6,
+            "O": 1,
+            "predicted_mib_s": 3.8604228993923777,
+            "ensemble_spread_mib_s": 0.0033910372928452883
+          },
+          {
+            "T": 8,
+            "K": 6,
+            "O": 2,
+            "predicted_mib_s": 3.8618088665631523,
+            "ensemble_spread_mib_s": 0.0012038222073965602
+          }
+        ],
+        "scope": "同一 80 文件载荷、12 个本机 TCP Peer、已知场景、有限候选档位；不保证公网或未见网络泛化",
+        "model_schema": "bt-mlp-v1",
+        "slot_effect": "上传模型联合选择 T/K/O"
+      },
+      "changing": {
+        "policy": "deep-mlp",
+        "fallback": false,
+        "role": "upload",
+        "profile": "changing",
+        "T": 1,
+        "K": 4,
+        "O": 2,
+        "predicted_mib_s": 3.8043641829756125,
+        "ensemble_spread_mib_s": 0.00847151169209722,
+        "efficiency_threshold": 0.98,
+        "candidates": [
+          {
+            "T": 1,
+            "K": 3,
+            "O": 0,
+            "predicted_mib_s": 2.4666508428883933,
+            "ensemble_spread_mib_s": 0.004885652071409864
+          },
+          {
+            "T": 1,
+            "K": 3,
+            "O": 1,
+            "predicted_mib_s": 2.928028687841975,
+            "ensemble_spread_mib_s": 0.0019598044747673273
+          },
+          {
+            "T": 1,
+            "K": 3,
+            "O": 2,
+            "predicted_mib_s": 3.1342971964895194,
+            "ensemble_spread_mib_s": 0.006170100779689972
+          },
+          {
+            "T": 1,
+            "K": 4,
+            "O": 0,
+            "predicted_mib_s": 2.7924989901764294,
+            "ensemble_spread_mib_s": 0.004888741698678989
+          },
+          {
+            "T": 1,
+            "K": 4,
+            "O": 1,
+            "predicted_mib_s": 3.4217561434199593,
+            "ensemble_spread_mib_s": 0.0028624805835624286
+          },
+          {
+            "T": 1,
+            "K": 4,
+            "O": 2,
+            "predicted_mib_s": 3.8043641829756125,
+            "ensemble_spread_mib_s": 0.00847151169209722
+          },
+          {
+            "T": 1,
+            "K": 6,
+            "O": 0,
+            "predicted_mib_s": 3.773853206711537,
+            "ensemble_spread_mib_s": 0.000847532651242438
+          },
+          {
+            "T": 1,
+            "K": 6,
+            "O": 1,
+            "predicted_mib_s": 3.8470591311174442,
+            "ensemble_spread_mib_s": 0.008311234656367109
+          },
+          {
+            "T": 1,
+            "K": 6,
+            "O": 2,
+            "predicted_mib_s": 3.8427313411165165,
+            "ensemble_spread_mib_s": 0.004294567396666226
+          },
+          {
+            "T": 4,
+            "K": 3,
+            "O": 0,
+            "predicted_mib_s": 2.4772914879744565,
+            "ensemble_spread_mib_s": 0.013624138689859525
+          },
+          {
+            "T": 4,
+            "K": 3,
+            "O": 1,
+            "predicted_mib_s": 2.941377896333106,
+            "ensemble_spread_mib_s": 0.00588395113263473
+          },
+          {
+            "T": 4,
+            "K": 3,
+            "O": 2,
+            "predicted_mib_s": 3.157162005622233,
+            "ensemble_spread_mib_s": 0.0072025487304796364
+          },
+          {
+            "T": 4,
+            "K": 4,
+            "O": 0,
+            "predicted_mib_s": 2.790302301895076,
+            "ensemble_spread_mib_s": 0.007083689138787331
+          },
+          {
+            "T": 4,
+            "K": 4,
+            "O": 1,
+            "predicted_mib_s": 3.4227174074791455,
+            "ensemble_spread_mib_s": 0.005607286088105198
+          },
+          {
+            "T": 4,
+            "K": 4,
+            "O": 2,
+            "predicted_mib_s": 3.808156479707273,
+            "ensemble_spread_mib_s": 0.010961552083700045
+          },
+          {
+            "T": 4,
+            "K": 6,
+            "O": 0,
+            "predicted_mib_s": 3.7718533893947774,
+            "ensemble_spread_mib_s": 0.00329427726113195
+          },
+          {
+            "T": 4,
+            "K": 6,
+            "O": 1,
+            "predicted_mib_s": 3.8265349634424197,
+            "ensemble_spread_mib_s": 0.015816889073677554
+          },
+          {
+            "T": 4,
+            "K": 6,
+            "O": 2,
+            "predicted_mib_s": 3.8482986651702205,
+            "ensemble_spread_mib_s": 0.001299050408836988
+          },
+          {
+            "T": 8,
+            "K": 3,
+            "O": 0,
+            "predicted_mib_s": 2.4649064392845674,
+            "ensemble_spread_mib_s": 0.007087931587616726
+          },
+          {
+            "T": 8,
+            "K": 3,
+            "O": 1,
+            "predicted_mib_s": 2.9298924199778953,
+            "ensemble_spread_mib_s": 0.010378950644864946
+          },
+          {
+            "T": 8,
+            "K": 3,
+            "O": 2,
+            "predicted_mib_s": 3.168198242897155,
+            "ensemble_spread_mib_s": 0.003904736376074092
+          },
+          {
+            "T": 8,
+            "K": 4,
+            "O": 0,
+            "predicted_mib_s": 2.792500430701768,
+            "ensemble_spread_mib_s": 0.004838304142588586
+          },
+          {
+            "T": 8,
+            "K": 4,
+            "O": 1,
+            "predicted_mib_s": 3.4219304350642408,
+            "ensemble_spread_mib_s": 0.005313816110480533
+          },
+          {
+            "T": 8,
+            "K": 4,
+            "O": 2,
+            "predicted_mib_s": 3.8039811854081163,
+            "ensemble_spread_mib_s": 0.017648211040145488
+          },
+          {
+            "T": 8,
+            "K": 6,
+            "O": 0,
+            "predicted_mib_s": 3.7700568168635606,
+            "ensemble_spread_mib_s": 0.005250923464102313
+          },
+          {
+            "T": 8,
+            "K": 6,
+            "O": 1,
+            "predicted_mib_s": 3.854063546516157,
+            "ensemble_spread_mib_s": 0.008616103759948056
+          },
+          {
+            "T": 8,
+            "K": 6,
+            "O": 2,
+            "predicted_mib_s": 3.859753176790632,
+            "ensemble_spread_mib_s": 0.008853370470042352
+          }
+        ],
+        "scope": "同一 80 文件载荷、12 个本机 TCP Peer、已知场景、有限候选档位；不保证公网或未见网络泛化",
+        "model_schema": "bt-mlp-v1",
+        "slot_effect": "上传模型联合选择 T/K/O"
+      }
+    }
+  },
+  "training_seconds": 1.9837369000015315,
+  "execution": "CPU; deterministic NumPy forward/backprop and Adam; includes both role ensembles"
+}

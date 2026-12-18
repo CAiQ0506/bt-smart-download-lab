@@ -1,0 +1,1 @@
+["/mnt/d/BT客户端实训交付/代码/vendor/smart/ttorrent", "--threads", "4", "--regular", "8", "--optimistic", "1", "--thread-epoch", "0.6", "--choke-epoch", "0.75", "--stall-seconds", "1.5", "--seed", "1326", "--priority-file", "/home/cczcz/.cache/ttorrent-smart/run-lcz2pokd/priority.tsv", "--seed-seconds", "7.5", "--upload-limit", "4194304", "trial.torrent"]

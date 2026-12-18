@@ -1,0 +1,111 @@
+{
+  "figures": [
+    {
+      "id": "05-线程与槽位联合扫描",
+      "title": "线程与普通槽 乐观槽的联合扫描",
+      "note": "固定 6 秒接收窗，未按单个面板改变色标。",
+      "font": "SimSun",
+      "dpi": 400,
+      "width_cm": 16.637,
+      "height_cm": 12.446000000000002
+    },
+    {
+      "id": "06-四加一与单多线程",
+      "title": "固定乐观槽时普通槽与线程的相互作用",
+      "note": "图中总名额口径明确区分。",
+      "font": "SimSun",
+      "dpi": 400,
+      "width_cm": 16.637,
+      "height_cm": 9.017
+    },
+    {
+      "id": "07-乐观槽吞吐与服务覆盖",
+      "title": "乐观槽的吞吐与服务覆盖权衡",
+      "note": "点为三轮中位数；覆盖最大值为 12。",
+      "font": "SimSun",
+      "dpi": 400,
+      "width_cm": 16.637,
+      "height_cm": 9.144
+    },
+    {
+      "id": "08-不同条件下的最佳线程",
+      "title": "不同供数条件下的下载线程扫描",
+      "note": "左轴从零起始，右图揭示小幅差异而不隐藏实际量级。",
+      "font": "SimSun",
+      "dpi": 400,
+      "width_cm": 16.637,
+      "height_cm": 9.017
+    },
+    {
+      "id": "09-课程基础单线程补测",
+      "title": "课程基础版与新内核的直接比较",
+      "note": "同一 80 文件同速来源，所有耗时按完整落盘口径。",
+      "font": "SimSun",
+      "dpi": 400,
+      "width_cm": 16.637,
+      "height_cm": 9.144
+    },
+    {
+      "id": "10-神经网络真实训练曲线",
+      "title": "神经网络训练与验证误差",
+      "note": "曲线不是客户端测速，不把训练损失称作下载性能。",
+      "font": "SimSun",
+      "dpi": 400,
+      "width_cm": 16.637,
+      "height_cm": 8.89
+    },
+    {
+      "id": "11-独立测试预测误差",
+      "title": "神经网络独立测试的预测误差",
+      "note": "测试数据未用于训练、归一化或训练轮数选择。",
+      "font": "SimSun",
+      "dpi": 400,
+      "width_cm": 16.637,
+      "height_cm": 9.017
+    },
+    {
+      "id": "12-深度学习下载独立复测",
+      "title": "训练后独立下载对照",
+      "note": "同一组新运行，不与过去不同时间运行的数据混算模型提升。",
+      "font": "SimSun",
+      "dpi": 400,
+      "width_cm": 16.637,
+      "height_cm": 9.270999999999999
+    },
+    {
+      "id": "13-深度学习上传独立复测",
+      "title": "训练后独立上传对照",
+      "note": "模型混合版固定预测线程数，使用真实上传收益更新普通槽。",
+      "font": "SimSun",
+      "dpi": 400,
+      "width_cm": 16.637,
+      "height_cm": 9.270999999999999
+    }
+  ],
+  "source_summary": {
+    "joint": {
+      "runs": 162,
+      "successes": 162,
+      "failed_tags": [],
+      "sha256": "bfa780c04ca7d9501be6442b4e00a10f328fd71bd9d3ab0de0c0f2119360802c"
+    },
+    "download": {
+      "runs": 54,
+      "successes": 54,
+      "failed_tags": [],
+      "sha256": "656fb36d90d008619fd9be83cde5d5b7538e7c99a4ad129022188f3be5fe97f0"
+    },
+    "course": {
+      "runs": 9,
+      "successes": 9,
+      "failed_tags": [],
+      "sha256": "0d97ec6730d492ae3a48025190b9f0fe5a5ea6ab70501eaa15dbd2b6d63292b1"
+    },
+    "model-evaluation": {
+      "runs": 60,
+      "successes": 60,
+      "failed_tags": [],
+      "sha256": "c50349b4d7f496c7cfa7a30ff4f136ccbf6f54b6ea5abbb5673b401741b199e0"
+    }
+  }
+}

@@ -1,0 +1,386 @@
+{
+  "figures": [
+    {
+      "id": "01-智能与课程版本对比",
+      "description": "相同真实 TCP 供数条件下，课程旧版与两个新内核版本的全量耗时。",
+      "inputs": [
+        "download/results.json"
+      ],
+      "width_cm": 19.94,
+      "height_cm": 14.22,
+      "font": "SimSun",
+      "text_color": "black",
+      "estimator": "median",
+      "interval": "minimum to maximum",
+      "raw_points": "all independent trials shown; failures explicitly marked"
+    },
+    {
+      "id": "02-397文件速度与资源",
+      "description": "保留实际公开种子内容的本机受控传输，不能解读为公网测速。",
+      "inputs": [
+        "public/results.json"
+      ],
+      "width_cm": 16.64,
+      "height_cm": 9.02,
+      "font": "SimSun",
+      "text_color": "black",
+      "estimator": "median",
+      "interval": "minimum to maximum",
+      "raw_points": "all independent trials shown; failures explicitly marked"
+    },
+    {
+      "id": "03-四加一槽的现有证据",
+      "description": "按原始 wire 时间戳重算 7.5 秒窗口；12 个接收端，总发送预算 4 MiB/s。",
+      "inputs": [
+        "unchoke/results.json",
+        "unchoke/trials/*/wire.csv"
+      ],
+      "width_cm": 19.94,
+      "height_cm": 9.02,
+      "font": "SimSun",
+      "text_color": "black",
+      "estimator": "median",
+      "interval": "minimum to maximum",
+      "raw_points": "all independent trials shown; failures explicitly marked"
+    },
+    {
+      "id": "04-单多线程实测对比",
+      "description": "两轴均从零起始，保留小幅性能差异的实际量级。",
+      "inputs": [
+        "threads/results.json"
+      ],
+      "width_cm": 19.94,
+      "height_cm": 9.02,
+      "font": "SimSun",
+      "text_color": "black",
+      "estimator": "median",
+      "interval": "minimum to maximum",
+      "raw_points": "all independent trials shown; failures explicitly marked"
+    }
+  ],
+  "comparisons": [
+    {
+      "phase": "download",
+      "scenario": "changing",
+      "variant": "old-12",
+      "runs": 3,
+      "successes": 3,
+      "median_s": 5.944475,
+      "raw_seconds": [
+        5.804397,
+        5.944475,
+        5.969397
+      ]
+    },
+    {
+      "phase": "download",
+      "scenario": "changing",
+      "variant": "fixed",
+      "runs": 3,
+      "successes": 3,
+      "median_s": 5.159795,
+      "raw_seconds": [
+        5.159795,
+        5.117567,
+        5.191375
+      ]
+    },
+    {
+      "phase": "download",
+      "scenario": "changing",
+      "variant": "intelligent",
+      "runs": 3,
+      "successes": 3,
+      "median_s": 5.06013,
+      "raw_seconds": [
+        4.813645,
+        5.06013,
+        5.15373
+      ]
+    },
+    {
+      "phase": "download",
+      "scenario": "heterogeneous",
+      "variant": "old-12",
+      "runs": 3,
+      "successes": 3,
+      "median_s": 6.747982,
+      "raw_seconds": [
+        6.743765,
+        6.747982,
+        6.790667
+      ]
+    },
+    {
+      "phase": "download",
+      "scenario": "heterogeneous",
+      "variant": "fixed",
+      "runs": 3,
+      "successes": 3,
+      "median_s": 5.409618,
+      "raw_seconds": [
+        5.412188,
+        5.409618,
+        5.397919
+      ]
+    },
+    {
+      "phase": "download",
+      "scenario": "heterogeneous",
+      "variant": "intelligent",
+      "runs": 3,
+      "successes": 3,
+      "median_s": 5.328104,
+      "raw_seconds": [
+        5.328104,
+        5.319973,
+        5.34436
+      ]
+    },
+    {
+      "phase": "download",
+      "scenario": "rare-leave",
+      "variant": "old-12",
+      "runs": 3,
+      "successes": 0,
+      "median_s": null,
+      "raw_seconds": [
+        7.219138,
+        6.573591,
+        6.603903
+      ]
+    },
+    {
+      "phase": "download",
+      "scenario": "rare-leave",
+      "variant": "fixed",
+      "runs": 3,
+      "successes": 3,
+      "median_s": 6.296286,
+      "raw_seconds": [
+        6.272158,
+        6.299075,
+        6.296286
+      ]
+    },
+    {
+      "phase": "download",
+      "scenario": "rare-leave",
+      "variant": "intelligent",
+      "runs": 3,
+      "successes": 3,
+      "median_s": 6.282372,
+      "raw_seconds": [
+        6.218667,
+        6.463886,
+        6.282372
+      ]
+    },
+    {
+      "phase": "download",
+      "scenario": "uniform",
+      "variant": "old-12",
+      "runs": 3,
+      "successes": 3,
+      "median_s": 6.504675,
+      "raw_seconds": [
+        6.508144,
+        6.504675,
+        6.480707
+      ]
+    },
+    {
+      "phase": "download",
+      "scenario": "uniform",
+      "variant": "fixed",
+      "runs": 3,
+      "successes": 3,
+      "median_s": 6.132683,
+      "raw_seconds": [
+        6.132683,
+        6.139944,
+        6.092448
+      ]
+    },
+    {
+      "phase": "download",
+      "scenario": "uniform",
+      "variant": "intelligent",
+      "runs": 3,
+      "successes": 3,
+      "median_s": 6.087158,
+      "raw_seconds": [
+        6.027324,
+        6.371031,
+        6.087158
+      ]
+    },
+    {
+      "phase": "public",
+      "scenario": "uniform",
+      "variant": "old-12",
+      "runs": 3,
+      "successes": 3,
+      "median_s": 36.711843,
+      "raw_seconds": [
+        36.827154,
+        35.617212,
+        36.711843
+      ]
+    },
+    {
+      "phase": "public",
+      "scenario": "uniform",
+      "variant": "fixed",
+      "runs": 3,
+      "successes": 3,
+      "median_s": 4.262033,
+      "raw_seconds": [
+        4.483112,
+        4.262033,
+        4.184863
+      ]
+    },
+    {
+      "phase": "public",
+      "scenario": "uniform",
+      "variant": "intelligent",
+      "runs": 3,
+      "successes": 3,
+      "median_s": 4.36351,
+      "raw_seconds": [
+        4.36351,
+        4.310151,
+        4.485588
+      ]
+    }
+  ],
+  "slots": [
+    {
+      "policy": "fifo",
+      "K": 1,
+      "O": 1,
+      "T": 4,
+      "rates": [
+        1.7041666666666666,
+        1.7145833333333333,
+        1.6916666666666667
+      ],
+      "median": 1.7041666666666666
+    },
+    {
+      "policy": "fifo",
+      "K": 2,
+      "O": 1,
+      "T": 4,
+      "rates": [
+        2.2666666666666666,
+        2.275,
+        2.316666666666667
+      ],
+      "median": 2.275
+    },
+    {
+      "policy": "fifo",
+      "K": 4,
+      "O": 1,
+      "T": 4,
+      "rates": [
+        3.4916666666666667,
+        3.408333333333333,
+        3.4854166666666666
+      ],
+      "median": 3.4854166666666666
+    },
+    {
+      "policy": "fifo",
+      "K": 6,
+      "O": 1,
+      "T": 4,
+      "rates": [
+        3.8875,
+        3.8875,
+        3.8895833333333334
+      ],
+      "median": 3.8875
+    },
+    {
+      "policy": "fifo",
+      "K": 8,
+      "O": 1,
+      "T": 4,
+      "rates": [
+        3.8875,
+        3.8854166666666665,
+        3.8520833333333333
+      ],
+      "median": 3.8854166666666665
+    },
+    {
+      "policy": "fixed",
+      "K": 1,
+      "O": 1,
+      "T": 4,
+      "rates": [
+        1.73125,
+        1.7375,
+        1.7270833333333333
+      ],
+      "median": 1.73125
+    },
+    {
+      "policy": "fixed",
+      "K": 2,
+      "O": 1,
+      "T": 4,
+      "rates": [
+        2.3354166666666667,
+        2.345833333333333,
+        2.3354166666666667
+      ],
+      "median": 2.3354166666666667
+    },
+    {
+      "policy": "fixed",
+      "K": 4,
+      "O": 1,
+      "T": 4,
+      "rates": [
+        3.5104166666666665,
+        3.504166666666667,
+        3.50625
+      ],
+      "median": 3.50625
+    },
+    {
+      "policy": "fixed",
+      "K": 6,
+      "O": 1,
+      "T": 4,
+      "rates": [
+        3.8854166666666665,
+        3.8916666666666666,
+        3.8916666666666666
+      ],
+      "median": 3.8916666666666666
+    },
+    {
+      "policy": "fixed",
+      "K": 8,
+      "O": 1,
+      "T": 4,
+      "rates": [
+        3.879166666666667,
+        3.8833333333333333,
+        3.8875
+      ],
+      "median": 3.8833333333333333
+    }
+  ],
+  "source_sha256": {
+    "D:\\BT智能下载扩展\\results\\prior-study\\download\\results.json": "76ffee28b53291491bd34f586bedda650972253bfb4acd6a0d3e4b44d05d8241",
+    "D:\\BT智能下载扩展\\results\\prior-study\\public\\results.json": "308dd431ea51899332c01467008b0198d27274fa00497307c869e8964ec5b306",
+    "D:\\BT智能下载扩展\\results\\prior-study\\threads\\results.json": "e182bfa1caab23eecf390fd08341195f1a42132f60825b83f55b4f8dd0ea63b6",
+    "D:\\BT智能下载扩展\\results\\prior-study\\unchoke\\results.json": "5a374363a370bf58579d62c48b389150dc0882347337f589ed92c65b58816cce"
+  }
+}

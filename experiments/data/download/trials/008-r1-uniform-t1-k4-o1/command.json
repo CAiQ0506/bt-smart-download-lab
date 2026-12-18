@@ -1,0 +1,1 @@
+["/mnt/d/BT智能下载扩展/vendor/smart/ttorrent", "--threads", "1", "--regular", "4", "--optimistic", "1", "--thread-epoch", "0.6", "--choke-epoch", "0.75", "--stall-seconds", "1.5", "--seed", "7321", "--priority-file", "/home/cczcz/.cache/bt-teacher-study/run-7m87mkuc/priority.tsv", "trial.torrent"]
