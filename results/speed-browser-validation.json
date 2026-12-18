@@ -13,7 +13,9 @@
     "openapi": true,
     "mobile_no_overflow": true,
     "console_errors": 0,
-    "real_speed_api_trials": 6
+    "real_speed_api_trials": 6,
+    "stale_demo_not_automatically_selected": true,
+    "fixed_mode_real_native_download": true
   },
   "download_job": "b7dfb8851c284604",
   "experiment_job": "d59a4858ec414e3f",
@@ -99,5 +101,6 @@
       "bytes": 524401,
       "sha256": "9f2b2eb17f9257503a8cdc66555ffc5f86e4496801ab796974aec81d578b47de"
     }
-  ]
+  ],
+  "fixed_mode_job": "8a330216d10547c6"
 }

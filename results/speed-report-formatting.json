@@ -180,7 +180,7 @@
     },
     {
       "page": 43,
-      "body_bottom_ratio": 0.821
+      "body_bottom_ratio": 0.926
     },
     {
       "page": 44,
@@ -215,5 +215,5 @@
       "body_bottom_ratio": 0.867
     }
   ],
-  "sha256": "dc6bcb07366b0057583c2f7d8cba08596364df84c5fa2afd56aafcf157c29df6"
+  "sha256": "5557e41873f34f7c84780b9d7833ff2ab2d6d2f5f9804f58373a9051203b4f3d"
 }
