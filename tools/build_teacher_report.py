@@ -266,4 +266,6 @@ doc.core_properties.title='智能下载与深度学习性能研究'
 doc.core_properties.subject='导师问题对应的基线比较 槽位联合实验 深度学习与平台接口'
 doc.core_properties.keywords='BitTorrent; ε-greedy; MLP; K; O; T'
 a.output.parent.mkdir(exist_ok=True,parents=True);doc.save(a.output)
+from format_native_equations import format_report
+format_report(a.output,a.output)
 print(json.dumps({'report':str(a.output),'new_runs':new_runs,'new_successes':new_success,'figures_total':figure_number},ensure_ascii=False))

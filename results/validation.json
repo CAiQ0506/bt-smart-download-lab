@@ -100,12 +100,15 @@
     "passed": true,
     "pages": 37,
     "figures": 31,
-    "sha256": "262eaf33d428427e9587354990a0a250f345a531609d097789e43b535cc33d0c",
+    "sha256": "c54c35829500c519edceb21013b848f53866e3864e95e3f708c40ff4eafbde35",
     "font": "宋体",
     "text_color": "black",
     "headers": 0,
-    "review": "all pages reviewed; headings at page starts; no isolated overflow pages",
-    "minimum_body_bottom_ratio": 0.862
+    "review": "native equations reviewed on all 6 changed pages; 31 other pages pixel-identical; no overflow pages",
+    "minimum_body_bottom_ratio": 0.861,
+    "native_display_equations": 8,
+    "native_inline_equations": 17,
+    "equation_format": "Office Math (OMML)"
   },
   "prior_research_runs_packaged": 129
 }
