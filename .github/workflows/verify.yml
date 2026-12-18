@@ -14,5 +14,7 @@ jobs:
       - run: make -C vendor/strategy -j2
       - run: make -C vendor/smart -j2 && make -C vendor/smart test
       - run: make -C vendor/deep -j2 && make -C vendor/deep test
+      - run: make -C vendor/speed -j2 && make -C vendor/speed test
       - run: python3 -m unittest discover -s tests -p 'test_*.py' -v
       - run: python3 tools/smart_benchmark.py --phase smoke --variants fixed intelligent --repeats 1 --output runtime/ci-smoke
+      - run: python3 experiments/speed_study.py --part pilot --output runtime/ci-speed

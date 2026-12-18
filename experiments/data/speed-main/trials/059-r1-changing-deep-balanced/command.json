@@ -1,0 +1,1 @@
+["/mnt/d/BT智能下载扩展/vendor/deep/ttorrent", "--threads", "auto", "--regular", "auto", "--optimistic", "1", "--neural-priors", "/mnt/d/BT智能下载扩展/experiments/data/speed-main/priors-059.tsv", "--thread-epoch", "0.8", "--choke-epoch", "0.75", "--stall-seconds", "1.5", "--seed", "261218", "--priority-file", "/home/cczcz/.cache/bt-speed-study/run-giea8mmr/priority.tsv", "trial.torrent"]

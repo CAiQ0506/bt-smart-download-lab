@@ -1,0 +1,99 @@
+{
+  "figures": [
+    {
+      "name": "01-速度优先与前期版本对比",
+      "description": "四种受控供数条件下的全量校验下载耗时，不合并前期不同传输模型的数据。",
+      "estimator": "median of successful complete runs",
+      "uncertainty": "minimum to maximum; all successful raw durations plotted, failures counted separately",
+      "repeats": 3,
+      "missing": "failed runs are explicit; no successful duration assigned",
+      "width_cm": 21.59,
+      "height_cm": 14.986
+    },
+    {
+      "name": "02-互惠下载与完整性验收",
+      "description": "互惠连接使用部分位图和实际上传；完整性优先于速度排名。",
+      "estimator": "median of successful complete runs",
+      "uncertainty": "minimum to maximum; all successful raw durations plotted, failures counted separately",
+      "repeats": 3,
+      "missing": "failed runs are explicit; no successful duration assigned",
+      "width_cm": 21.59,
+      "height_cm": 9.652
+    },
+    {
+      "name": "03-速度优先的资源代价",
+      "description": "同一低延迟负载下的速度优先资源消耗，不使用资源门槛挑选速度结果。",
+      "estimator": "median of successful complete runs",
+      "uncertainty": "minimum to maximum; all successful raw durations plotted, failures counted separately",
+      "repeats": 3,
+      "missing": "failed runs are explicit; no successful duration assigned",
+      "width_cm": 21.59,
+      "height_cm": 8.636
+    },
+    {
+      "name": "04-实时速度反馈与线程来源调整",
+      "description": "展示中位耗时单轮的真实原生控制状态，区别目标和实际数量。",
+      "estimator": "median of successful complete runs",
+      "uncertainty": "minimum to maximum; all successful raw durations plotted, failures counted separately",
+      "repeats": 3,
+      "missing": "failed runs are explicit; no successful duration assigned",
+      "width_cm": 21.59,
+      "height_cm": 13.208
+    },
+    {
+      "name": "05-数据块切片及普通名额实时变化",
+      "description": "普通名额初值4和优化后名额是同一变量的前后值；O仍单独固定为1。",
+      "estimator": "median of successful complete runs",
+      "uncertainty": "minimum to maximum; all successful raw durations plotted, failures counted separately",
+      "repeats": 3,
+      "missing": "failed runs are explicit; no successful duration assigned",
+      "width_cm": 21.59,
+      "height_cm": 13.208
+    },
+    {
+      "name": "06-速度目标下的线程扫描",
+      "description": "峰值候选来自当前有限网格，微小重叠差异不作普遍最优解释。",
+      "estimator": "median of successful complete runs",
+      "uncertainty": "minimum to maximum; all successful raw durations plotted, failures counted separately",
+      "repeats": 3,
+      "missing": "failed runs are explicit; no successful duration assigned",
+      "width_cm": 21.59,
+      "height_cm": 9.144
+    },
+    {
+      "name": "07-切片窗口上限与实际在途量",
+      "description": "目标上限与实际未完成请求不同；零起始纵轴保留耗时差异量级。",
+      "estimator": "median of successful complete runs",
+      "uncertainty": "minimum to maximum; all successful raw durations plotted, failures counted separately",
+      "repeats": 3,
+      "missing": "failed runs are explicit; no successful duration assigned",
+      "width_cm": 21.59,
+      "height_cm": 9.144
+    },
+    {
+      "name": "08-流水线与选择策略对照",
+      "description": "同一新执行层下的机制对照，完整保留稀缺离场场景的失败。",
+      "estimator": "median of successful complete runs",
+      "uncertainty": "minimum to maximum; all successful raw durations plotted, failures counted separately",
+      "repeats": 3,
+      "missing": "failed runs are explicit; no successful duration assigned",
+      "width_cm": 21.59,
+      "height_cm": 9.144
+    },
+    {
+      "name": "09-重复实验中的联合配置选择",
+      "description": "保留逐轮调参轨迹，展示噪声、任务阶段和选择差异。",
+      "estimator": "median of successful complete runs",
+      "uncertainty": "minimum to maximum; all successful raw durations plotted, failures counted separately",
+      "repeats": 3,
+      "missing": "failed runs are explicit; no successful duration assigned",
+      "width_cm": 21.59,
+      "height_cm": 9.144
+    }
+  ],
+  "source_sha256": {
+    "experiments\\data\\speed-main\\results.json": "ed5a8720ac5b7648394c1764e3abcba435e6a3373971343a59b2ae2bc1c31e2b",
+    "experiments\\data\\speed-sensitivity\\results.json": "d4895c73ff631de8e49cf2abb15180837f0395fefa7caa2ae5bad6a11e04f3d4",
+    "experiments\\data\\speed-ablation\\results.json": "5be066bf82d5d3e50307a998a299f5a122a71dd130bcefbd349f8d86df655f8e"
+  }
+}

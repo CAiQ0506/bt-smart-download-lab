@@ -1,0 +1,85 @@
+{
+  "part": "pilot",
+  "objective": "maximize complete verified download goodput; no resource plateau tolerance",
+  "seed": 261218,
+  "schedule": [
+    {
+      "repeat": 1,
+      "scenario": "reciprocal",
+      "variant": "balanced"
+    },
+    {
+      "repeat": 1,
+      "scenario": "reciprocal",
+      "variant": "speed-auto"
+    },
+    {
+      "repeat": 1,
+      "scenario": "few-highrtt",
+      "variant": "speed-max"
+    },
+    {
+      "repeat": 1,
+      "scenario": "few-highrtt",
+      "variant": "balanced"
+    },
+    {
+      "repeat": 1,
+      "scenario": "reciprocal",
+      "variant": "speed-max"
+    },
+    {
+      "repeat": 1,
+      "scenario": "few-highrtt",
+      "variant": "speed-auto"
+    }
+  ],
+  "files": 4,
+  "bytes": 2097265,
+  "pieces": 33,
+  "files_sha256": [
+    {
+      "path": "file-000.bin",
+      "bytes": 523923,
+      "sha256": "5e801711a77e41d8aa7a81824f6ea8b64cfcd84eac537a1e4819750787c5a36f"
+    },
+    {
+      "path": "file-001.bin",
+      "bytes": 524054,
+      "sha256": "222799484074bd55b24fbc49edcaf634b2be4cf2976d4e6deda2eadb2352af04"
+    },
+    {
+      "path": "file-002.bin",
+      "bytes": 524185,
+      "sha256": "e54992e1274924874f2c54363cd8905385e9763e78d6fd7fa1cc35b933bf67ca"
+    },
+    {
+      "path": "file-003.bin",
+      "bytes": 525103,
+      "sha256": "aa8632fd03d90c681db83bcc7cd72c549674dbbf64177e1881ae50f5ee8ab479"
+    }
+  ],
+  "info_hash": "55398aab13aefcbd9df1d990eb3906a7e66cef69",
+  "payload_sha256": "638d122f578379cd63fcddb31a296482eac70c507e979a56b4e34ab2fe2f58ce",
+  "method": "native C clients and real TCP, software-controlled overlapping RTT and paced links",
+  "source_peers": 4,
+  "shared_pacing_mib_s": 8,
+  "profiles": {
+    "lan": "3ms overlapping RTT; 1.4MiB/s per source",
+    "latency": "80ms overlapping RTT; 1.4MiB/s per source",
+    "few-highrtt": "200ms overlapping RTT; only four of sixteen advertised sources unchoke the downloader",
+    "changing": "45ms RTT; 2/.2MiB/s halves exchange at second 4",
+    "reciprocal": "partial bitmaps; 1s bootstrap; actual valid upload plus local unchoke enables reciprocal download",
+    "rare-leave": "only peer0 holds 4 rare pieces; it leaves after second 2"
+  },
+  "K_definition": "before=baseline ordinary grant count, optimized=current ordinary grant count; O is separate",
+  "timing": "native process start through exit; model startup inference is excluded and separately disclosed",
+  "stall_rule": "terminate after 15 seconds without a newly verified piece; failures are not successful timings",
+  "deep_baseline": "earlier frozen model, no retraining on this RTT/pacing workload",
+  "binaries": {
+    "basic": "8fc48acd842f0663e20ce7045192bd36998a2912e23b7a1d18ccc9ccfd76b3f0",
+    "smart": "d30e800add07a02a5c28db7d57880e78cea56f69e40c0e44d53a7c3abb3db0cb",
+    "deep": "63bfef8ce1c79b73159eb8dbdc33b28c8c1e5d176403e3615b0f6dde5bedf1a9",
+    "speed": "588e28a7ec7f30d668de136b070a17f04fa7b52f6af54e6b848d5643f05f2743"
+  }
+}

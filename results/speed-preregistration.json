@@ -1,0 +1,960 @@
+{
+  "objective": "highest verified complete-download goodput, no 95/98-percent resource tolerance",
+  "parts": {
+    "main": [
+      {
+        "repeat": 2,
+        "scenario": "lan",
+        "variant": "speed-auto"
+      },
+      {
+        "repeat": 2,
+        "scenario": "changing",
+        "variant": "course-12"
+      },
+      {
+        "repeat": 1,
+        "scenario": "latency",
+        "variant": "speed-max"
+      },
+      {
+        "repeat": 2,
+        "scenario": "few-highrtt",
+        "variant": "speed-conservative"
+      },
+      {
+        "repeat": 1,
+        "scenario": "few-highrtt",
+        "variant": "balanced"
+      },
+      {
+        "repeat": 1,
+        "scenario": "changing",
+        "variant": "balanced"
+      },
+      {
+        "repeat": 3,
+        "scenario": "latency",
+        "variant": "speed-conservative"
+      },
+      {
+        "repeat": 1,
+        "scenario": "lan",
+        "variant": "speed-conservative"
+      },
+      {
+        "repeat": 3,
+        "scenario": "reciprocal",
+        "variant": "speed-conservative"
+      },
+      {
+        "repeat": 1,
+        "scenario": "latency",
+        "variant": "speed-auto"
+      },
+      {
+        "repeat": 1,
+        "scenario": "lan",
+        "variant": "speed-auto"
+      },
+      {
+        "repeat": 3,
+        "scenario": "changing",
+        "variant": "speed-max"
+      },
+      {
+        "repeat": 3,
+        "scenario": "reciprocal",
+        "variant": "deep-balanced"
+      },
+      {
+        "repeat": 3,
+        "scenario": "lan",
+        "variant": "speed-conservative"
+      },
+      {
+        "repeat": 3,
+        "scenario": "latency",
+        "variant": "balanced"
+      },
+      {
+        "repeat": 1,
+        "scenario": "reciprocal",
+        "variant": "speed-conservative"
+      },
+      {
+        "repeat": 3,
+        "scenario": "lan",
+        "variant": "speed-auto"
+      },
+      {
+        "repeat": 1,
+        "scenario": "lan",
+        "variant": "deep-balanced"
+      },
+      {
+        "repeat": 1,
+        "scenario": "few-highrtt",
+        "variant": "speed-max"
+      },
+      {
+        "repeat": 3,
+        "scenario": "lan",
+        "variant": "balanced"
+      },
+      {
+        "repeat": 2,
+        "scenario": "lan",
+        "variant": "course-12"
+      },
+      {
+        "repeat": 2,
+        "scenario": "changing",
+        "variant": "speed-auto"
+      },
+      {
+        "repeat": 1,
+        "scenario": "lan",
+        "variant": "balanced"
+      },
+      {
+        "repeat": 1,
+        "scenario": "reciprocal",
+        "variant": "course-12"
+      },
+      {
+        "repeat": 1,
+        "scenario": "changing",
+        "variant": "speed-max"
+      },
+      {
+        "repeat": 3,
+        "scenario": "reciprocal",
+        "variant": "speed-max"
+      },
+      {
+        "repeat": 1,
+        "scenario": "reciprocal",
+        "variant": "speed-auto"
+      },
+      {
+        "repeat": 3,
+        "scenario": "reciprocal",
+        "variant": "course-12"
+      },
+      {
+        "repeat": 3,
+        "scenario": "few-highrtt",
+        "variant": "speed-auto"
+      },
+      {
+        "repeat": 2,
+        "scenario": "reciprocal",
+        "variant": "speed-auto"
+      },
+      {
+        "repeat": 3,
+        "scenario": "latency",
+        "variant": "speed-max"
+      },
+      {
+        "repeat": 3,
+        "scenario": "lan",
+        "variant": "deep-balanced"
+      },
+      {
+        "repeat": 3,
+        "scenario": "latency",
+        "variant": "course-12"
+      },
+      {
+        "repeat": 1,
+        "scenario": "few-highrtt",
+        "variant": "speed-auto"
+      },
+      {
+        "repeat": 3,
+        "scenario": "few-highrtt",
+        "variant": "speed-max"
+      },
+      {
+        "repeat": 2,
+        "scenario": "few-highrtt",
+        "variant": "speed-auto"
+      },
+      {
+        "repeat": 2,
+        "scenario": "reciprocal",
+        "variant": "deep-balanced"
+      },
+      {
+        "repeat": 2,
+        "scenario": "lan",
+        "variant": "speed-max"
+      },
+      {
+        "repeat": 2,
+        "scenario": "latency",
+        "variant": "speed-conservative"
+      },
+      {
+        "repeat": 2,
+        "scenario": "reciprocal",
+        "variant": "course-12"
+      },
+      {
+        "repeat": 2,
+        "scenario": "latency",
+        "variant": "speed-max"
+      },
+      {
+        "repeat": 1,
+        "scenario": "latency",
+        "variant": "course-12"
+      },
+      {
+        "repeat": 2,
+        "scenario": "lan",
+        "variant": "balanced"
+      },
+      {
+        "repeat": 3,
+        "scenario": "changing",
+        "variant": "course-12"
+      },
+      {
+        "repeat": 3,
+        "scenario": "few-highrtt",
+        "variant": "course-12"
+      },
+      {
+        "repeat": 2,
+        "scenario": "latency",
+        "variant": "speed-auto"
+      },
+      {
+        "repeat": 2,
+        "scenario": "latency",
+        "variant": "balanced"
+      },
+      {
+        "repeat": 3,
+        "scenario": "changing",
+        "variant": "speed-auto"
+      },
+      {
+        "repeat": 3,
+        "scenario": "few-highrtt",
+        "variant": "deep-balanced"
+      },
+      {
+        "repeat": 3,
+        "scenario": "changing",
+        "variant": "deep-balanced"
+      },
+      {
+        "repeat": 1,
+        "scenario": "reciprocal",
+        "variant": "balanced"
+      },
+      {
+        "repeat": 1,
+        "scenario": "lan",
+        "variant": "speed-max"
+      },
+      {
+        "repeat": 2,
+        "scenario": "few-highrtt",
+        "variant": "course-12"
+      },
+      {
+        "repeat": 2,
+        "scenario": "few-highrtt",
+        "variant": "speed-max"
+      },
+      {
+        "repeat": 3,
+        "scenario": "lan",
+        "variant": "course-12"
+      },
+      {
+        "repeat": 2,
+        "scenario": "changing",
+        "variant": "deep-balanced"
+      },
+      {
+        "repeat": 2,
+        "scenario": "reciprocal",
+        "variant": "speed-conservative"
+      },
+      {
+        "repeat": 2,
+        "scenario": "lan",
+        "variant": "deep-balanced"
+      },
+      {
+        "repeat": 1,
+        "scenario": "changing",
+        "variant": "deep-balanced"
+      },
+      {
+        "repeat": 2,
+        "scenario": "latency",
+        "variant": "deep-balanced"
+      },
+      {
+        "repeat": 1,
+        "scenario": "few-highrtt",
+        "variant": "speed-conservative"
+      },
+      {
+        "repeat": 1,
+        "scenario": "reciprocal",
+        "variant": "speed-max"
+      },
+      {
+        "repeat": 1,
+        "scenario": "changing",
+        "variant": "course-12"
+      },
+      {
+        "repeat": 2,
+        "scenario": "reciprocal",
+        "variant": "balanced"
+      },
+      {
+        "repeat": 3,
+        "scenario": "changing",
+        "variant": "balanced"
+      },
+      {
+        "repeat": 2,
+        "scenario": "few-highrtt",
+        "variant": "deep-balanced"
+      },
+      {
+        "repeat": 3,
+        "scenario": "latency",
+        "variant": "deep-balanced"
+      },
+      {
+        "repeat": 1,
+        "scenario": "latency",
+        "variant": "deep-balanced"
+      },
+      {
+        "repeat": 3,
+        "scenario": "few-highrtt",
+        "variant": "speed-conservative"
+      },
+      {
+        "repeat": 1,
+        "scenario": "few-highrtt",
+        "variant": "course-12"
+      },
+      {
+        "repeat": 3,
+        "scenario": "reciprocal",
+        "variant": "speed-auto"
+      },
+      {
+        "repeat": 2,
+        "scenario": "changing",
+        "variant": "speed-max"
+      },
+      {
+        "repeat": 3,
+        "scenario": "reciprocal",
+        "variant": "balanced"
+      },
+      {
+        "repeat": 1,
+        "scenario": "reciprocal",
+        "variant": "deep-balanced"
+      },
+      {
+        "repeat": 3,
+        "scenario": "changing",
+        "variant": "speed-conservative"
+      },
+      {
+        "repeat": 1,
+        "scenario": "few-highrtt",
+        "variant": "deep-balanced"
+      },
+      {
+        "repeat": 1,
+        "scenario": "latency",
+        "variant": "speed-conservative"
+      },
+      {
+        "repeat": 3,
+        "scenario": "lan",
+        "variant": "speed-max"
+      },
+      {
+        "repeat": 3,
+        "scenario": "latency",
+        "variant": "speed-auto"
+      },
+      {
+        "repeat": 1,
+        "scenario": "latency",
+        "variant": "balanced"
+      },
+      {
+        "repeat": 2,
+        "scenario": "changing",
+        "variant": "speed-conservative"
+      },
+      {
+        "repeat": 1,
+        "scenario": "changing",
+        "variant": "speed-conservative"
+      },
+      {
+        "repeat": 2,
+        "scenario": "changing",
+        "variant": "balanced"
+      },
+      {
+        "repeat": 2,
+        "scenario": "latency",
+        "variant": "course-12"
+      },
+      {
+        "repeat": 1,
+        "scenario": "changing",
+        "variant": "speed-auto"
+      },
+      {
+        "repeat": 2,
+        "scenario": "reciprocal",
+        "variant": "speed-max"
+      },
+      {
+        "repeat": 2,
+        "scenario": "lan",
+        "variant": "speed-conservative"
+      },
+      {
+        "repeat": 1,
+        "scenario": "lan",
+        "variant": "course-12"
+      },
+      {
+        "repeat": 3,
+        "scenario": "few-highrtt",
+        "variant": "balanced"
+      },
+      {
+        "repeat": 2,
+        "scenario": "few-highrtt",
+        "variant": "balanced"
+      }
+    ],
+    "sensitivity": [
+      {
+        "repeat": 3,
+        "scenario": "few-highrtt",
+        "variant": "slice-scan",
+        "S": 64
+      },
+      {
+        "repeat": 3,
+        "scenario": "lan",
+        "variant": "thread-scan",
+        "T": 16
+      },
+      {
+        "repeat": 1,
+        "scenario": "few-highrtt",
+        "variant": "slice-scan",
+        "S": 128
+      },
+      {
+        "repeat": 3,
+        "scenario": "lan",
+        "variant": "thread-scan",
+        "T": 8
+      },
+      {
+        "repeat": 2,
+        "scenario": "lan",
+        "variant": "thread-scan",
+        "T": 12
+      },
+      {
+        "repeat": 1,
+        "scenario": "few-highrtt",
+        "variant": "thread-scan",
+        "T": 4
+      },
+      {
+        "repeat": 2,
+        "scenario": "lan",
+        "variant": "thread-scan",
+        "T": 4
+      },
+      {
+        "repeat": 3,
+        "scenario": "few-highrtt",
+        "variant": "thread-scan",
+        "T": 8
+      },
+      {
+        "repeat": 2,
+        "scenario": "few-highrtt",
+        "variant": "slice-scan",
+        "S": 256
+      },
+      {
+        "repeat": 1,
+        "scenario": "few-highrtt",
+        "variant": "slice-scan",
+        "S": 16
+      },
+      {
+        "repeat": 2,
+        "scenario": "few-highrtt",
+        "variant": "thread-scan",
+        "T": 12
+      },
+      {
+        "repeat": 2,
+        "scenario": "lan",
+        "variant": "thread-scan",
+        "T": 16
+      },
+      {
+        "repeat": 1,
+        "scenario": "lan",
+        "variant": "thread-scan",
+        "T": 16
+      },
+      {
+        "repeat": 2,
+        "scenario": "few-highrtt",
+        "variant": "thread-scan",
+        "T": 8
+      },
+      {
+        "repeat": 3,
+        "scenario": "lan",
+        "variant": "thread-scan",
+        "T": 12
+      },
+      {
+        "repeat": 2,
+        "scenario": "few-highrtt",
+        "variant": "slice-scan",
+        "S": 16
+      },
+      {
+        "repeat": 2,
+        "scenario": "few-highrtt",
+        "variant": "slice-scan",
+        "S": 128
+      },
+      {
+        "repeat": 3,
+        "scenario": "few-highrtt",
+        "variant": "thread-scan",
+        "T": 12
+      },
+      {
+        "repeat": 3,
+        "scenario": "few-highrtt",
+        "variant": "slice-scan",
+        "S": 32
+      },
+      {
+        "repeat": 3,
+        "scenario": "lan",
+        "variant": "thread-scan",
+        "T": 2
+      },
+      {
+        "repeat": 2,
+        "scenario": "lan",
+        "variant": "thread-scan",
+        "T": 2
+      },
+      {
+        "repeat": 2,
+        "scenario": "few-highrtt",
+        "variant": "slice-scan",
+        "S": 32
+      },
+      {
+        "repeat": 1,
+        "scenario": "few-highrtt",
+        "variant": "slice-scan",
+        "S": 64
+      },
+      {
+        "repeat": 1,
+        "scenario": "few-highrtt",
+        "variant": "thread-scan",
+        "T": 8
+      },
+      {
+        "repeat": 3,
+        "scenario": "few-highrtt",
+        "variant": "slice-scan",
+        "S": 128
+      },
+      {
+        "repeat": 1,
+        "scenario": "lan",
+        "variant": "thread-scan",
+        "T": 2
+      },
+      {
+        "repeat": 1,
+        "scenario": "few-highrtt",
+        "variant": "slice-scan",
+        "S": 512
+      },
+      {
+        "repeat": 3,
+        "scenario": "few-highrtt",
+        "variant": "thread-scan",
+        "T": 2
+      },
+      {
+        "repeat": 3,
+        "scenario": "few-highrtt",
+        "variant": "thread-scan",
+        "T": 16
+      },
+      {
+        "repeat": 3,
+        "scenario": "few-highrtt",
+        "variant": "thread-scan",
+        "T": 1
+      },
+      {
+        "repeat": 1,
+        "scenario": "lan",
+        "variant": "thread-scan",
+        "T": 4
+      },
+      {
+        "repeat": 3,
+        "scenario": "lan",
+        "variant": "thread-scan",
+        "T": 4
+      },
+      {
+        "repeat": 1,
+        "scenario": "few-highrtt",
+        "variant": "thread-scan",
+        "T": 1
+      },
+      {
+        "repeat": 3,
+        "scenario": "few-highrtt",
+        "variant": "slice-scan",
+        "S": 512
+      },
+      {
+        "repeat": 2,
+        "scenario": "few-highrtt",
+        "variant": "thread-scan",
+        "T": 4
+      },
+      {
+        "repeat": 3,
+        "scenario": "few-highrtt",
+        "variant": "slice-scan",
+        "S": 16
+      },
+      {
+        "repeat": 1,
+        "scenario": "few-highrtt",
+        "variant": "slice-scan",
+        "S": 32
+      },
+      {
+        "repeat": 3,
+        "scenario": "few-highrtt",
+        "variant": "thread-scan",
+        "T": 4
+      },
+      {
+        "repeat": 1,
+        "scenario": "few-highrtt",
+        "variant": "thread-scan",
+        "T": 2
+      },
+      {
+        "repeat": 1,
+        "scenario": "lan",
+        "variant": "thread-scan",
+        "T": 12
+      },
+      {
+        "repeat": 2,
+        "scenario": "few-highrtt",
+        "variant": "slice-scan",
+        "S": 64
+      },
+      {
+        "repeat": 2,
+        "scenario": "few-highrtt",
+        "variant": "slice-scan",
+        "S": 512
+      },
+      {
+        "repeat": 1,
+        "scenario": "lan",
+        "variant": "thread-scan",
+        "T": 8
+      },
+      {
+        "repeat": 2,
+        "scenario": "few-highrtt",
+        "variant": "thread-scan",
+        "T": 2
+      },
+      {
+        "repeat": 1,
+        "scenario": "few-highrtt",
+        "variant": "thread-scan",
+        "T": 12
+      },
+      {
+        "repeat": 2,
+        "scenario": "few-highrtt",
+        "variant": "thread-scan",
+        "T": 1
+      },
+      {
+        "repeat": 2,
+        "scenario": "lan",
+        "variant": "thread-scan",
+        "T": 1
+      },
+      {
+        "repeat": 1,
+        "scenario": "few-highrtt",
+        "variant": "thread-scan",
+        "T": 16
+      },
+      {
+        "repeat": 2,
+        "scenario": "few-highrtt",
+        "variant": "thread-scan",
+        "T": 16
+      },
+      {
+        "repeat": 1,
+        "scenario": "few-highrtt",
+        "variant": "slice-scan",
+        "S": 256
+      },
+      {
+        "repeat": 1,
+        "scenario": "lan",
+        "variant": "thread-scan",
+        "T": 1
+      },
+      {
+        "repeat": 3,
+        "scenario": "lan",
+        "variant": "thread-scan",
+        "T": 1
+      },
+      {
+        "repeat": 3,
+        "scenario": "few-highrtt",
+        "variant": "slice-scan",
+        "S": 256
+      },
+      {
+        "repeat": 2,
+        "scenario": "lan",
+        "variant": "thread-scan",
+        "T": 8
+      }
+    ],
+    "ablation": [
+      {
+        "repeat": 2,
+        "scenario": "few-highrtt",
+        "variant": "small-window"
+      },
+      {
+        "repeat": 3,
+        "scenario": "rare-leave",
+        "variant": "rarest"
+      },
+      {
+        "repeat": 3,
+        "scenario": "reciprocal",
+        "variant": "speed-auto"
+      },
+      {
+        "repeat": 1,
+        "scenario": "rare-leave",
+        "variant": "rarest"
+      },
+      {
+        "repeat": 3,
+        "scenario": "few-highrtt",
+        "variant": "small-window"
+      },
+      {
+        "repeat": 3,
+        "scenario": "reciprocal",
+        "variant": "sequential"
+      },
+      {
+        "repeat": 3,
+        "scenario": "rare-leave",
+        "variant": "speed-auto"
+      },
+      {
+        "repeat": 3,
+        "scenario": "reciprocal",
+        "variant": "rarest"
+      },
+      {
+        "repeat": 1,
+        "scenario": "reciprocal",
+        "variant": "sequential"
+      },
+      {
+        "repeat": 1,
+        "scenario": "reciprocal",
+        "variant": "rarest"
+      },
+      {
+        "repeat": 1,
+        "scenario": "rare-leave",
+        "variant": "sequential"
+      },
+      {
+        "repeat": 2,
+        "scenario": "reciprocal",
+        "variant": "sequential"
+      },
+      {
+        "repeat": 2,
+        "scenario": "rare-leave",
+        "variant": "rarest"
+      },
+      {
+        "repeat": 2,
+        "scenario": "reciprocal",
+        "variant": "speed-auto"
+      },
+      {
+        "repeat": 2,
+        "scenario": "reciprocal",
+        "variant": "rarest"
+      },
+      {
+        "repeat": 1,
+        "scenario": "few-highrtt",
+        "variant": "small-window"
+      },
+      {
+        "repeat": 1,
+        "scenario": "few-highrtt",
+        "variant": "one-block-per-peer"
+      },
+      {
+        "repeat": 3,
+        "scenario": "few-highrtt",
+        "variant": "one-block-per-peer"
+      },
+      {
+        "repeat": 3,
+        "scenario": "rare-leave",
+        "variant": "sequential"
+      },
+      {
+        "repeat": 2,
+        "scenario": "rare-leave",
+        "variant": "sequential"
+      },
+      {
+        "repeat": 2,
+        "scenario": "few-highrtt",
+        "variant": "speed-max"
+      },
+      {
+        "repeat": 1,
+        "scenario": "rare-leave",
+        "variant": "speed-auto"
+      },
+      {
+        "repeat": 2,
+        "scenario": "rare-leave",
+        "variant": "speed-auto"
+      },
+      {
+        "repeat": 1,
+        "scenario": "reciprocal",
+        "variant": "speed-auto"
+      },
+      {
+        "repeat": 1,
+        "scenario": "few-highrtt",
+        "variant": "speed-max"
+      },
+      {
+        "repeat": 3,
+        "scenario": "few-highrtt",
+        "variant": "speed-max"
+      },
+      {
+        "repeat": 2,
+        "scenario": "few-highrtt",
+        "variant": "one-block-per-peer"
+      }
+    ]
+  },
+  "total": 171,
+  "source_sha256": {
+    "vendor/speed/bitfield.c": "9ac12a12446c2691b896dc61a3f0f34af23cef076bac72c1e52ac6a1f2e18413",
+    "vendor/speed/bterror.c": "3984bbebbbd892bdb762fe5cd3637db7d3906cd3cc5c98d5cd42424993f6d9b9",
+    "vendor/speed/bt_hash.c": "72c330c86bc11caadea1ae54c858e4999e21e3b4a47afa7b39099f2272fb8ba0",
+    "vendor/speed/data.c": "102a4393ca9201902c33aff1cd6ee4f646947f731815a4c5a459b7a7b7d09225",
+    "vendor/speed/log.c": "4a3bcefdf3826ca33fbedc5189d287ab295dcacd29283b0fb99e34e58e6a3eb1",
+    "vendor/speed/main.c": "2e88ac543f39d566f432dc1435223ef58acd9c7df919d98fd4c3786d9d830b8e",
+    "vendor/speed/message.c": "4b87e87804d2b6a9c10bacb0a759ddfefb913193cc1509166fc0f89d178e3f40",
+    "vendor/speed/parallel.c": "cc286ebd4d013ef2dfced7f8efc73f315031f75207710f25f1ac2a35c9ebbe0c",
+    "vendor/speed/parse_metafile.c": "76c780717f2e2ef059f1f1c94a1c2cac42e4e00e4add180425a08c90888ef4d1",
+    "vendor/speed/peer.c": "8ae9919ac9108be98b04116e0070fd53873ce0ece4b409a40281af1c66a8193f",
+    "vendor/speed/policy.c": "728fb493ab112c3a620df4b6761f13534c895b732bc66786f160e4593b51f70a",
+    "vendor/speed/signal_hander.c": "78a4958c6663075c33bfcfdef4b568094494c4b79ced03e140b1d739a21c7a3b",
+    "vendor/speed/smart_main.c": "c7d098563d21caf6d01ae524401312b5528894309d15e98a33150dcd1b4b0ef4",
+    "vendor/speed/smart_policy.c": "11e29ebb9b21589ef9d1522890c2a4d50cb358d2646cee287cd275e6da1730c6",
+    "vendor/speed/torrent.c": "aad23154ac7028424db5ac6417821cf19820af6108b186d4e6b9dcb811bbd6d2",
+    "vendor/speed/tracker.c": "de3f029d131ac431ca3a24053dad08451eea9e68d9932c80c3df918a6eb4060d",
+    "vendor/speed/bitfield.h": "7c8aaec0011412888202eeeb4f1bb74aed4326a87b1b02055a328fee392404de",
+    "vendor/speed/bterror.h": "bc13e3f8f976bdc5aeb5ca51664c9a4fc97fd2592ba8369d649cb1cfe2308708",
+    "vendor/speed/bt_hash.h": "fc139b069e063ec8d0b6b7a6827e100d4a2084b6e90333a1a552fad1755a67d0",
+    "vendor/speed/data.h": "27649880e27a5048f12b8af0fb374187b53fa905fa773f68f9afd586e0122b06",
+    "vendor/speed/log.h": "f08b8a434852764bbd8e2ac03745f429500ec654b7a99f6f3bf9e0e60f19fb4f",
+    "vendor/speed/message.h": "809afcd26f11a740d3e1ed3d0a32152aec04d7983652ea44f6ba4af452c194e6",
+    "vendor/speed/parallel.h": "c79ce481d96dbf254dc3a053ebdac0170cf4939ac89648ab7804dabfc56c18e6",
+    "vendor/speed/parse_metafile.h": "4d22463ca7b78d2450a6eb43b8271e1604a9bb5f0252ac50f86b5f7071185e6f",
+    "vendor/speed/peer.h": "0b0e8364c2a28b86ef47e177bdd1641e11b8c867d376543fa6e15de0d18ddd83",
+    "vendor/speed/policy.h": "e18fe1f5309edf2e3942a0cfba6d40490990f7c45e18915f733b0c67b64e99f6",
+    "vendor/speed/signal_hander.h": "9e5df6812df302c4aa6ad6eafe5da2588730097c2652e41572881c1a304043f9",
+    "vendor/speed/smart_policy.h": "28fddba92a30e1b8aca3d9674f1d364a3cade380625201ef588da6ec6a80323b",
+    "vendor/speed/torrent.h": "5fd68a193e5258cdcb2fdfbdfbaceb676c4bc4e53e7af3b4dfa62cfb09989034",
+    "vendor/speed/tracker.h": "553ade6c954f97dacc6778c12176d253d60931a7ef15ecd815391b8fa81d883d",
+    "vendor/speed/smart_engine.inc": "3ee15df4cebbef7f70b1fcbe0fa94adf409570360d1b7e8654ed7c7eb4ce03e5",
+    "tools/speed_benchmark.py": "89de8307b38653bc1b286541c9f2e2133d93dd2e70043094bbb0eb6674a78266",
+    "tools/pipelined_network.py": "e5b871c36e1972b8ff73ddd2b77f6795fedd76a6a8bae59fc2cf7672c4bca89a",
+    "experiments/speed_study.py": "cd83864ceb29dd8f7d3a5f4d305281d0bf1b31672fbacfab9b23925e3542f18e"
+  },
+  "repeats": 3,
+  "random_order_seed": 261218,
+  "exclusions": "development pilot trials excluded; every scheduled formal trial retained, including failures"
+}

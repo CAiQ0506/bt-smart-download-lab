@@ -1,0 +1,103 @@
+{
+  "passed": true,
+  "browser": "Managed Playwright and installed Edge",
+  "checks": {
+    "default_speed": true,
+    "real_download": true,
+    "mixed_slice_states": true,
+    "pause_resume": true,
+    "verified_pieces": 33,
+    "files": 16,
+    "live_native_control": true,
+    "six_method_results": true,
+    "openapi": true,
+    "mobile_no_overflow": true,
+    "console_errors": 0,
+    "real_speed_api_trials": 6
+  },
+  "download_job": "b7dfb8851c284604",
+  "experiment_job": "d59a4858ec414e3f",
+  "all_downloaded_file_bytes_match": true,
+  "downloaded_files_sha256": [
+    {
+      "path": "demo-01.bin",
+      "bytes": 524288,
+      "sha256": "504e8f393a511d0659386b73d0c4648647ae115d0bebdef102e319389886cdbf"
+    },
+    {
+      "path": "demo-02.bin",
+      "bytes": 524288,
+      "sha256": "29b2a75ba1d85fb471b841201b173657825079514c14de3e274d542594a8eb78"
+    },
+    {
+      "path": "demo-03.bin",
+      "bytes": 524288,
+      "sha256": "bc39e668c9e72c1c0fd74b9ff2edca9ed43c4008e538fbf2897dab8a8b089220"
+    },
+    {
+      "path": "demo-04.bin",
+      "bytes": 524288,
+      "sha256": "0af14a06c708c89da561b0b26215da5bca0695dcbf3b8807ca0c36a3ff48a607"
+    },
+    {
+      "path": "demo-05.bin",
+      "bytes": 524288,
+      "sha256": "8e7ead73966d428da8fcbced97ebe8e3fb5ce8d910d57a01cdc16137d2c605b5"
+    },
+    {
+      "path": "demo-06.bin",
+      "bytes": 524288,
+      "sha256": "8a00bbecb47aa12fd62697c16b4c84c3dc947d57f8ddc6144856e333fd536119"
+    },
+    {
+      "path": "demo-07.bin",
+      "bytes": 524288,
+      "sha256": "0fe55d8f8300a83e77042d20de8329b3f9bf000e4e35af555079c3b5cb5acaff"
+    },
+    {
+      "path": "demo-08.bin",
+      "bytes": 524288,
+      "sha256": "499a030a9d38b91eb2fcef73176a76c46c0a06b7c06eb66532a0ca1c15afb821"
+    },
+    {
+      "path": "demo-09.bin",
+      "bytes": 524288,
+      "sha256": "af4e978973c6885c8ca9e9c1394e7b60ad7667e948aa6c871e9a6ee3f250dff4"
+    },
+    {
+      "path": "demo-10.bin",
+      "bytes": 524288,
+      "sha256": "9f6aadae152d858ea25c90aa2cced68a896843b74eec2845c55ea3e66e79831e"
+    },
+    {
+      "path": "demo-11.bin",
+      "bytes": 524288,
+      "sha256": "c58eaea8ffdbe11c2a1373f340788617c835765a06dea94df50d550820aa8bca"
+    },
+    {
+      "path": "demo-12.bin",
+      "bytes": 524288,
+      "sha256": "d598d3e5c1c9b5e617ee2d8ba405d8a07b8bb5b7e10f5cea69c788c392e6bc6b"
+    },
+    {
+      "path": "demo-13.bin",
+      "bytes": 524288,
+      "sha256": "1304d4213d30f496a4832fc0b9526cc66c4acaa076867392ee484e18fdca2aba"
+    },
+    {
+      "path": "demo-14.bin",
+      "bytes": 524288,
+      "sha256": "4dddd6ec9532313bcdec7ad2c6195b7ec63eb6c1f5ed269c671f0c802e145928"
+    },
+    {
+      "path": "demo-15.bin",
+      "bytes": 524288,
+      "sha256": "f1a06894c013ce2e583282a027f8273f4066e124c4b6e45db39f88773116dfc6"
+    },
+    {
+      "path": "demo-16.bin",
+      "bytes": 524401,
+      "sha256": "9f2b2eb17f9257503a8cdc66555ffc5f86e4496801ab796974aec81d578b47de"
+    }
+  ]
+}

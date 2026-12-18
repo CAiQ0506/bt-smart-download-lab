@@ -1,0 +1,6 @@
+{
+  "platform": "Linux-6.18.40.1-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+  "cpu_count": 32,
+  "cpu_model": "AMD Ryzen 9 7940HX with Radeon Graphics",
+  "meminfo": "MemTotal:        7722900 kB"
+}

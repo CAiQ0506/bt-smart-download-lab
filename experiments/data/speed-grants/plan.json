@@ -1,0 +1,362 @@
+{
+  "part": "speed-grants",
+  "schedule": [
+    {
+      "repeat": 2,
+      "factor": "slice",
+      "value": "sequential",
+      "scenario": "few-highrtt"
+    },
+    {
+      "repeat": 1,
+      "factor": "K",
+      "value": 12,
+      "scenario": "reciprocal"
+    },
+    {
+      "repeat": 1,
+      "factor": "K",
+      "value": 4,
+      "scenario": "reciprocal"
+    },
+    {
+      "repeat": 3,
+      "factor": "K",
+      "value": 0,
+      "scenario": "reciprocal"
+    },
+    {
+      "repeat": 3,
+      "factor": "K",
+      "value": 1,
+      "scenario": "reciprocal"
+    },
+    {
+      "repeat": 3,
+      "factor": "K",
+      "value": 2,
+      "scenario": "reciprocal"
+    },
+    {
+      "repeat": 2,
+      "factor": "K",
+      "value": 1,
+      "scenario": "reciprocal"
+    },
+    {
+      "repeat": 1,
+      "factor": "K",
+      "value": 2,
+      "scenario": "reciprocal"
+    },
+    {
+      "repeat": 3,
+      "factor": "K",
+      "value": 12,
+      "scenario": "reciprocal"
+    },
+    {
+      "repeat": 1,
+      "factor": "K",
+      "value": 1,
+      "scenario": "reciprocal"
+    },
+    {
+      "repeat": 2,
+      "factor": "K",
+      "value": 4,
+      "scenario": "reciprocal"
+    },
+    {
+      "repeat": 2,
+      "factor": "slice",
+      "value": "interleave",
+      "scenario": "few-highrtt"
+    },
+    {
+      "repeat": 3,
+      "factor": "K",
+      "value": 8,
+      "scenario": "reciprocal"
+    },
+    {
+      "repeat": 2,
+      "factor": "K",
+      "value": 12,
+      "scenario": "reciprocal"
+    },
+    {
+      "repeat": 3,
+      "factor": "slice",
+      "value": "sequential",
+      "scenario": "few-highrtt"
+    },
+    {
+      "repeat": 2,
+      "factor": "K",
+      "value": 2,
+      "scenario": "reciprocal"
+    },
+    {
+      "repeat": 3,
+      "factor": "K",
+      "value": 6,
+      "scenario": "reciprocal"
+    },
+    {
+      "repeat": 1,
+      "factor": "K",
+      "value": 0,
+      "scenario": "reciprocal"
+    },
+    {
+      "repeat": 1,
+      "factor": "slice",
+      "value": "sequential",
+      "scenario": "few-highrtt"
+    },
+    {
+      "repeat": 3,
+      "factor": "slice",
+      "value": "interleave",
+      "scenario": "few-highrtt"
+    },
+    {
+      "repeat": 3,
+      "factor": "K",
+      "value": 4,
+      "scenario": "reciprocal"
+    },
+    {
+      "repeat": 2,
+      "factor": "K",
+      "value": 0,
+      "scenario": "reciprocal"
+    },
+    {
+      "repeat": 2,
+      "factor": "K",
+      "value": 8,
+      "scenario": "reciprocal"
+    },
+    {
+      "repeat": 2,
+      "factor": "K",
+      "value": 6,
+      "scenario": "reciprocal"
+    },
+    {
+      "repeat": 1,
+      "factor": "slice",
+      "value": "interleave",
+      "scenario": "few-highrtt"
+    },
+    {
+      "repeat": 2,
+      "factor": "K",
+      "value": 16,
+      "scenario": "reciprocal"
+    },
+    {
+      "repeat": 1,
+      "factor": "K",
+      "value": 16,
+      "scenario": "reciprocal"
+    },
+    {
+      "repeat": 1,
+      "factor": "K",
+      "value": 8,
+      "scenario": "reciprocal"
+    },
+    {
+      "repeat": 1,
+      "factor": "K",
+      "value": 6,
+      "scenario": "reciprocal"
+    },
+    {
+      "repeat": 3,
+      "factor": "K",
+      "value": 16,
+      "scenario": "reciprocal"
+    }
+  ],
+  "total": 30,
+  "repeats": 3,
+  "seed": 261219,
+  "purpose": "isolate ordinary grant count from all other knobs, and compare slice order with the same pipeline",
+  "files": 32,
+  "bytes": 16777329,
+  "pieces": 65,
+  "files_sha256": [
+    {
+      "path": "file-000.bin",
+      "bytes": 523898,
+      "sha256": "fb34e83341f500cdf1ac8c8199832353625633538ab573c4b57b02b841b46c02"
+    },
+    {
+      "path": "file-001.bin",
+      "bytes": 524029,
+      "sha256": "97f7319295352ce6a3afa7da36760203d69533a2ad28b0f0952d29dd7499468b"
+    },
+    {
+      "path": "file-002.bin",
+      "bytes": 524160,
+      "sha256": "3f0f406db8e98112cc56ad58dda09009cab3e474cb10605a0075cd8291ed4a47"
+    },
+    {
+      "path": "file-003.bin",
+      "bytes": 524291,
+      "sha256": "99b0ad3fa707dffadb2128a3ce64c6c8ed801290069e3e78a702488ed16cd1f6"
+    },
+    {
+      "path": "file-004.bin",
+      "bytes": 524422,
+      "sha256": "66e1a45d478b4011a05480654f3a8744ce00ec05f87dd5b053121c2f6aaa0e7e"
+    },
+    {
+      "path": "file-005.bin",
+      "bytes": 524553,
+      "sha256": "accf82814193c026df8208467e8fb98e5d097aaa7c380abea60a0e74ecf041e5"
+    },
+    {
+      "path": "file-006.bin",
+      "bytes": 524684,
+      "sha256": "fd143700d5d65d22a866a9b156991dd0ad3f050d071241c666b1db5d25396077"
+    },
+    {
+      "path": "file-007.bin",
+      "bytes": 523898,
+      "sha256": "9529c0d4f88dbb1ce0cf47c1fbc042d71ed8e08482e242fc0237d1fcc61f397b"
+    },
+    {
+      "path": "file-008.bin",
+      "bytes": 524029,
+      "sha256": "8cb067dbdb4205722581efcfdef40d37290e6c53332bb67364c1905c8a243e65"
+    },
+    {
+      "path": "file-009.bin",
+      "bytes": 524160,
+      "sha256": "32ed061e1b5a08d426eca625751b2e10cfb69c233a698fe860c882abf9fcbf7e"
+    },
+    {
+      "path": "file-010.bin",
+      "bytes": 524291,
+      "sha256": "ba95eef0f8a057a4b23dec924e45906e8ce151c661650be3bf74ef55b1afa0a9"
+    },
+    {
+      "path": "file-011.bin",
+      "bytes": 524422,
+      "sha256": "1832848fa4d5288c3c598b24aa65bc374a43e94830358b579ea427ce42eeb733"
+    },
+    {
+      "path": "file-012.bin",
+      "bytes": 524553,
+      "sha256": "cf5a4ed08c6de2de71207e63c0942933a3510bf165f2bb0e024574506e2e929e"
+    },
+    {
+      "path": "file-013.bin",
+      "bytes": 524684,
+      "sha256": "d63f33cad90ae068d476b38fb526419e001d92bd47b6ffb534c9153e473c2946"
+    },
+    {
+      "path": "file-014.bin",
+      "bytes": 523898,
+      "sha256": "21c36376a8772cbbcdc38f6835f7858e8c1ec260c0d9dc09d6803ce4cda9a0b5"
+    },
+    {
+      "path": "file-015.bin",
+      "bytes": 524029,
+      "sha256": "87a7632cbad17bde35647b1bbb39ac27318d7c591fd9ec699ffbdabb43baba84"
+    },
+    {
+      "path": "file-016.bin",
+      "bytes": 524160,
+      "sha256": "fe317875ede2c992e2be745b7bfbb4a74922359e6e5c3315600bfefc1df580f9"
+    },
+    {
+      "path": "file-017.bin",
+      "bytes": 524291,
+      "sha256": "4ec56b64519dde7e6bfaf3464867e2906d06d566ce016bff658fc8e06a0231e8"
+    },
+    {
+      "path": "file-018.bin",
+      "bytes": 524422,
+      "sha256": "e9e038f428ba737e5e530e69b09355e87bb42e159416dd1aa21a1f18c2bc793d"
+    },
+    {
+      "path": "file-019.bin",
+      "bytes": 524553,
+      "sha256": "c77a67926cea630d39d00752a4aa19b8d104cecf0aa182bbd5da7cba36d9af7e"
+    },
+    {
+      "path": "file-020.bin",
+      "bytes": 524684,
+      "sha256": "308b08ca48733e5acb2c42b98e5bde30374befa40fb82b5dd50bb62b0c60dc42"
+    },
+    {
+      "path": "file-021.bin",
+      "bytes": 523898,
+      "sha256": "4c7e9e8071f81f883cb28bbd24027771c9dbe7a062502667e3e82d13d2ee3845"
+    },
+    {
+      "path": "file-022.bin",
+      "bytes": 524029,
+      "sha256": "e28b6359cebe5c56de91fcd7729a6abe54a5a90acb5b1fd5f2f05050a67af098"
+    },
+    {
+      "path": "file-023.bin",
+      "bytes": 524160,
+      "sha256": "ae80a906c7672be54321641cc8eee83d73fbc938864951f4a12dbe4b71c4c430"
+    },
+    {
+      "path": "file-024.bin",
+      "bytes": 524291,
+      "sha256": "b1dc6cfd2bcc5612967e60874da22fdeb82e935d8a99af6c2bc885e19b24994e"
+    },
+    {
+      "path": "file-025.bin",
+      "bytes": 524422,
+      "sha256": "9bda037db20312e95645ef53bfe4bf07ab479e1dd314357fe3fa6b1f7bcf6597"
+    },
+    {
+      "path": "file-026.bin",
+      "bytes": 524553,
+      "sha256": "7b39e8145d11184635f2ad169f347b6443efd69c9c019f568290fc2ecd51b461"
+    },
+    {
+      "path": "file-027.bin",
+      "bytes": 524684,
+      "sha256": "466dfbe51a5f40c1e099672722a57860cc6479ac5e00e3557a6916e70cf62f4d"
+    },
+    {
+      "path": "file-028.bin",
+      "bytes": 523898,
+      "sha256": "3aff386f756a30ae574760a237332bce8a2d2a72a17c4558b5879c686aa4393d"
+    },
+    {
+      "path": "file-029.bin",
+      "bytes": 524029,
+      "sha256": "48edd5d7e1bef8014e01541f6379502e8d1954ac34d8ed2c6ce51de70d54e5c3"
+    },
+    {
+      "path": "file-030.bin",
+      "bytes": 524160,
+      "sha256": "8219ea22d278d063a29b0e70c5ac6d06e7a982c054885d909fc0a82b6acc5d21"
+    },
+    {
+      "path": "file-031.bin",
+      "bytes": 525094,
+      "sha256": "6e793ad1bac0d9baac4657fb147e159d3531395c12a3bc95adeb17db5fea0692"
+    }
+  ],
+  "fixed": "T8 P16 B32 S256 O1; regular K only changes in the reciprocal sweep",
+  "scope": "fresh 32-file workload; do not merge its absolute times with the 128-file primary comparison",
+  "binary_sha256": "588e28a7ec7f30d668de136b070a17f04fa7b52f6af54e6b848d5643f05f2743",
+  "source_sha256": {
+    "experiments/speed_grants.py": "304646fd29d4fc2cce2c35f1282150c788b335a38aaba105e9aeaea1eb4c3a54",
+    "tools/pipelined_network.py": "e5b871c36e1972b8ff73ddd2b77f6795fedd76a6a8bae59fc2cf7672c4bca89a",
+    "tools/speed_benchmark.py": "89de8307b38653bc1b286541c9f2e2133d93dd2e70043094bbb0eb6674a78266"
+  }
+}

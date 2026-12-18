@@ -17,10 +17,10 @@ def openapi():
             'requestBody':{'required':True,'content':{'application/x-bittorrent':{'schema':{'type':'string','format':'binary'}}}}}},
         '/api/torrents/{id}':{'get':{'summary':'种子信息和每个文件的字节范围'}},
         '/api/demo':{'post':{'summary':'启动实际本机供数端，加载演示种子'}},
-        '/api/downloads':{'get':{'summary':'下载任务列表'},'post':{'summary':'启动 course/smart/deep 原生客户端'}},
+        '/api/downloads':{'get':{'summary':'下载任务列表'},'post':{'summary':'启动 course/smart/deep/speed/speed-fixed 原生客户端'}},
         '/api/downloads/{id}':{'get':{'summary':'实际切片接收和 SHA-1 分片校验进度'}},
         '/api/downloads/{id}/{action}':{'post':{'summary':'pause / resume / cancel'}},
-        '/api/experiments':{'get':{'summary':'实验任务列表'},'post':{'summary':'启动 smoke/download/joint/evaluate 实验'}},
+        '/api/experiments':{'get':{'summary':'实验任务列表'},'post':{'summary':'启动 smoke/download/joint/evaluate/speed 实验'}},
         '/api/experiments/{id}':{'get':{'summary':'实验状态、实际测量结果和日志'}},
         '/api/studies':{'get':{'summary':'读取已有受控实验，不重新测速'}},
         '/api/models/recommend':{'get':{'summary':'根据已知场景返回神经网络配置或回退策略'}}}
@@ -32,7 +32,15 @@ def openapi():
             parameters=[{'name':name,'in':'path','required':True,'schema':{'type':'string'}}
                         for name in re.findall(r'\{([^}]+)\}',path)]
             if parameters:spec['parameters']=parameters
-    return {'openapi':'3.0.3','info':{'title':'BT 智能下载实验平台','version':'1.0.0'},'paths':paths}
+    paths['/api/downloads']['post']['requestBody']={'required':True,'content':{'application/json':{'schema':{
+        'type':'object','required':['torrent_id'],'properties':{
+            'torrent_id':{'type':'string','pattern':'^[a-f0-9]{24}$'},
+            'policy':{'type':'string','enum':['course','smart','deep','speed','speed-fixed'],'default':'speed'},
+            'threads':{'oneOf':[{'type':'integer','minimum':1,'maximum':16},{'type':'string','enum':['auto']}]},
+            'regular':{'oneOf':[{'type':'integer','minimum':0,'maximum':32},{'type':'string','enum':['auto']}]},
+            'optimistic':{'type':'integer','minimum':0,'maximum':4}}}}}}
+    paths['/api/downloads/{id}']['get']['responses']['200']['description']='任务状态、文件校验进度，以及速度版的speed_control实际与目标数量'
+    return {'openapi':'3.0.3','info':{'title':'BT 智能下载实验平台','version':'1.1.0'},'paths':paths}
 
 def make_handler(runtime):
     runtime=Path(runtime);seeds=runtime/'torrents';seeds.mkdir(parents=True,exist_ok=True)

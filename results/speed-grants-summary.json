@@ -1,0 +1,481 @@
+{
+  "runs": 30,
+  "successes": 30,
+  "file_count": 32,
+  "bytes": 16777329,
+  "K": [
+    {
+      "value": 0,
+      "runs": 3,
+      "successes": 3,
+      "failed_tags": [],
+      "seconds": {
+        "median": 13.145046,
+        "minimum": 13.139821,
+        "maximum": 13.151982,
+        "raw": [
+          13.139821,
+          13.151982,
+          13.145046
+        ]
+      },
+      "goodput_mib_s": {
+        "median": 1.217197,
+        "minimum": 1.216555,
+        "maximum": 1.217681,
+        "raw": [
+          1.217681,
+          1.216555,
+          1.217197
+        ]
+      },
+      "cpu_seconds": {
+        "median": 0.423032,
+        "minimum": 0.42106,
+        "maximum": 0.436407,
+        "raw": [
+          0.436407,
+          0.423032,
+          0.42106
+        ]
+      },
+      "upload_bytes": {
+        "median": 3539396,
+        "minimum": 3523012,
+        "maximum": 3539396,
+        "raw": [
+          3523012,
+          3539396,
+          3539396
+        ]
+      }
+    },
+    {
+      "value": 1,
+      "runs": 3,
+      "successes": 3,
+      "failed_tags": [],
+      "seconds": {
+        "median": 13.139624,
+        "minimum": 13.138609,
+        "maximum": 13.159867,
+        "raw": [
+          13.138609,
+          13.139624,
+          13.159867
+        ]
+      },
+      "goodput_mib_s": {
+        "median": 1.217699,
+        "minimum": 1.215826,
+        "maximum": 1.217793,
+        "raw": [
+          1.217793,
+          1.217699,
+          1.215826
+        ]
+      },
+      "cpu_seconds": {
+        "median": 0.428783,
+        "minimum": 0.42381,
+        "maximum": 0.429991,
+        "raw": [
+          0.428783,
+          0.429991,
+          0.42381
+        ]
+      },
+      "upload_bytes": {
+        "median": 3768772,
+        "minimum": 3768772,
+        "maximum": 3785156,
+        "raw": [
+          3768772,
+          3768772,
+          3785156
+        ]
+      }
+    },
+    {
+      "value": 2,
+      "runs": 3,
+      "successes": 3,
+      "failed_tags": [],
+      "seconds": {
+        "median": 13.147447,
+        "minimum": 13.143617,
+        "maximum": 13.167246,
+        "raw": [
+          13.143617,
+          13.167246,
+          13.147447
+        ]
+      },
+      "goodput_mib_s": {
+        "median": 1.216974,
+        "minimum": 1.215145,
+        "maximum": 1.217329,
+        "raw": [
+          1.217329,
+          1.215145,
+          1.216974
+        ]
+      },
+      "cpu_seconds": {
+        "median": 0.433016,
+        "minimum": 0.432055,
+        "maximum": 0.441528,
+        "raw": [
+          0.441528,
+          0.433016,
+          0.432055
+        ]
+      },
+      "upload_bytes": {
+        "median": 3834308,
+        "minimum": 3817924,
+        "maximum": 3883460,
+        "raw": [
+          3834308,
+          3817924,
+          3883460
+        ]
+      }
+    },
+    {
+      "value": 4,
+      "runs": 3,
+      "successes": 3,
+      "failed_tags": [],
+      "seconds": {
+        "median": 13.138099,
+        "minimum": 11.558975,
+        "maximum": 13.164251,
+        "raw": [
+          13.164251,
+          13.138099,
+          11.558975
+        ]
+      },
+      "goodput_mib_s": {
+        "median": 1.21784,
+        "minimum": 1.215421,
+        "maximum": 1.384215,
+        "raw": [
+          1.215421,
+          1.21784,
+          1.384215
+        ]
+      },
+      "cpu_seconds": {
+        "median": 0.433253,
+        "minimum": 0.405715,
+        "maximum": 0.442692,
+        "raw": [
+          0.442692,
+          0.433253,
+          0.405715
+        ]
+      },
+      "upload_bytes": {
+        "median": 3932612,
+        "minimum": 3850692,
+        "maximum": 3998148,
+        "raw": [
+          3998148,
+          3932612,
+          3850692
+        ]
+      }
+    },
+    {
+      "value": 6,
+      "runs": 3,
+      "successes": 3,
+      "failed_tags": [],
+      "seconds": {
+        "median": 12.350965,
+        "minimum": 11.556522,
+        "maximum": 13.166179,
+        "raw": [
+          12.350965,
+          11.556522,
+          13.166179
+        ]
+      },
+      "goodput_mib_s": {
+        "median": 1.295454,
+        "minimum": 1.215243,
+        "maximum": 1.384509,
+        "raw": [
+          1.295454,
+          1.384509,
+          1.215243
+        ]
+      },
+      "cpu_seconds": {
+        "median": 0.418156,
+        "minimum": 0.396049,
+        "maximum": 0.457489,
+        "raw": [
+          0.418156,
+          0.396049,
+          0.457489
+        ]
+      },
+      "upload_bytes": {
+        "median": 4063684,
+        "minimum": 4030916,
+        "maximum": 4080068,
+        "raw": [
+          4030916,
+          4063684,
+          4080068
+        ]
+      }
+    },
+    {
+      "value": 8,
+      "runs": 3,
+      "successes": 3,
+      "failed_tags": [],
+      "seconds": {
+        "median": 11.580633,
+        "minimum": 10.733028,
+        "maximum": 11.580648,
+        "raw": [
+          10.733028,
+          11.580633,
+          11.580648
+        ]
+      },
+      "goodput_mib_s": {
+        "median": 1.381626,
+        "minimum": 1.381625,
+        "maximum": 1.490736,
+        "raw": [
+          1.490736,
+          1.381626,
+          1.381625
+        ]
+      },
+      "cpu_seconds": {
+        "median": 0.395305,
+        "minimum": 0.384252,
+        "maximum": 0.403215,
+        "raw": [
+          0.384252,
+          0.403215,
+          0.395305
+        ]
+      },
+      "upload_bytes": {
+        "median": 4080068,
+        "minimum": 4063684,
+        "maximum": 4096452,
+        "raw": [
+          4080068,
+          4096452,
+          4063684
+        ]
+      }
+    },
+    {
+      "value": 12,
+      "runs": 3,
+      "successes": 3,
+      "failed_tags": [],
+      "seconds": {
+        "median": 5.125617,
+        "minimum": 4.342755,
+        "maximum": 5.149119,
+        "raw": [
+          5.149119,
+          4.342755,
+          5.125617
+        ]
+      },
+      "goodput_mib_s": {
+        "median": 3.121597,
+        "minimum": 3.107349,
+        "maximum": 3.684322,
+        "raw": [
+          3.107349,
+          3.684322,
+          3.121597
+        ]
+      },
+      "cpu_seconds": {
+        "median": 0.256363,
+        "minimum": 0.248229,
+        "maximum": 0.264398,
+        "raw": [
+          0.264398,
+          0.248229,
+          0.256363
+        ]
+      },
+      "upload_bytes": {
+        "median": 4194756,
+        "minimum": 4178372,
+        "maximum": 4194756,
+        "raw": [
+          4178372,
+          4194756,
+          4194756
+        ]
+      }
+    },
+    {
+      "value": 16,
+      "runs": 3,
+      "successes": 3,
+      "failed_tags": [],
+      "seconds": {
+        "median": 2.259126,
+        "minimum": 2.23588,
+        "maximum": 2.397961,
+        "raw": [
+          2.259126,
+          2.23588,
+          2.397961
+        ]
+      },
+      "goodput_mib_s": {
+        "median": 7.082433,
+        "minimum": 6.67238,
+        "maximum": 7.156068,
+        "raw": [
+          7.082433,
+          7.156068,
+          6.67238
+        ]
+      },
+      "cpu_seconds": {
+        "median": 0.184621,
+        "minimum": 0.180194,
+        "maximum": 0.198654,
+        "raw": [
+          0.184621,
+          0.180194,
+          0.198654
+        ]
+      },
+      "upload_bytes": {
+        "median": 3981764,
+        "minimum": 3965380,
+        "maximum": 4194756,
+        "raw": [
+          3981764,
+          3965380,
+          4194756
+        ]
+      }
+    }
+  ],
+  "slice": [
+    {
+      "value": "sequential",
+      "runs": 3,
+      "successes": 3,
+      "failed_tags": [],
+      "seconds": {
+        "median": 3.946426,
+        "minimum": 3.94535,
+        "maximum": 3.957204,
+        "raw": [
+          3.957204,
+          3.94535,
+          3.946426
+        ]
+      },
+      "goodput_mib_s": {
+        "median": 4.054329,
+        "minimum": 4.043286,
+        "maximum": 4.055434,
+        "raw": [
+          4.043286,
+          4.055434,
+          4.054329
+        ]
+      },
+      "cpu_seconds": {
+        "median": 0.207049,
+        "minimum": 0.200022,
+        "maximum": 0.209629,
+        "raw": [
+          0.207049,
+          0.200022,
+          0.209629
+        ]
+      },
+      "upload_bytes": {
+        "median": 0,
+        "minimum": 0,
+        "maximum": 0,
+        "raw": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "value": "interleave",
+      "runs": 3,
+      "successes": 3,
+      "failed_tags": [],
+      "seconds": {
+        "median": 3.953627,
+        "minimum": 3.948203,
+        "maximum": 3.966269,
+        "raw": [
+          3.948203,
+          3.953627,
+          3.966269
+        ]
+      },
+      "goodput_mib_s": {
+        "median": 4.046945,
+        "minimum": 4.034045,
+        "maximum": 4.052503,
+        "raw": [
+          4.052503,
+          4.046945,
+          4.034045
+        ]
+      },
+      "cpu_seconds": {
+        "median": 0.202999,
+        "minimum": 0.202977,
+        "maximum": 0.216874,
+        "raw": [
+          0.202977,
+          0.202999,
+          0.216874
+        ]
+      },
+      "upload_bytes": {
+        "median": 0,
+        "minimum": 0,
+        "maximum": 0,
+        "raw": [
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "best_K": 16,
+  "ordinary_baseline": 4,
+  "optimistic": 1,
+  "best_rule": "lowest successful complete-time median among configurations completing every repeat; no resource tolerance",
+  "source_sha256": "e1e9cf5ebd8c718ae37069e443fd72a1557fa6030057a28cd38e2595f44e0836",
+  "figure": {
+    "name": "10-普通授权与切片顺序的单因素对照",
+    "estimator": "median",
+    "interval": "minimum to maximum",
+    "workload": "separate 32-file controlled trial; cannot merge absolute durations with 128-file primary runs"
+  }
+}

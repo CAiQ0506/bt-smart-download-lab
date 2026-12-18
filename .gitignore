@@ -6,11 +6,13 @@ vendor/**/ttorrent
 vendor/**/test_client
 vendor/**/test_smart
 vendor/**/test_strategy
+vendor/**/test_smart
 runtime/
 *.log
 !experiments/data/*.log
 !experiments/data/*/trials/*/client.log
 !results/prior-study/*/trials/*/client.log
+!results/speed-interface-evidence/trials/*/client.log
 experiments/data/*/dataset/
 experiments/data/*/trials/*/download/
 *.torrent

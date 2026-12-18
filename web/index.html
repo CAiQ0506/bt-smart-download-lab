@@ -8,18 +8,23 @@
 <label class="upload" for="torrent-file"><span class="upload-icon" aria-hidden="true">＋</span><strong>选择种子文件</strong><span>支持 .torrent 文件</span><input id="torrent-file" type="file" accept=".torrent,application/x-bittorrent"></label>
 <div id="torrent-summary" class="seed-summary">尚未选择种子</div>
 <button id="load-demo" class="secondary">加载演示种子</button>
-<label>下载策略<select id="policy"><option value="smart">在线智能调度</option><option value="course">课程基础版</option><option value="deep">深度学习配置</option></select></label>
-<label>实验网络场景<select id="profile"><option value="uniform">各来源速度相同</option><option value="heterogeneous">各来源速度不同</option><option value="changing">下载中交换快慢</option></select></label>
-<div class="two"><label>工作线程 T<select id="threads"><option value="auto">自动</option><option>1</option><option>2</option><option>4</option><option>8</option><option>12</option><option>16</option></select></label><label>普通槽 K<select id="regular"><option value="auto">自动</option><option>3</option><option>4</option><option>6</option><option>8</option></select></label></div>
+<label>下载策略<select id="policy"><option value="speed">下载速度优先自动</option><option value="speed-fixed">高并发固定对照</option><option value="smart">原在线均衡版</option><option value="course">课程基础版</option><option value="deep">原深度学习配置</option></select></label>
+<label>旧模型适用场景<select id="profile"><option value="uniform">各来源速度相同</option><option value="heterogeneous">各来源速度不同</option><option value="changing">下载中交换快慢</option></select></label>
+<div class="two"><label>工作线程 T<select id="threads"><option value="auto">自动</option><option>1</option><option>2</option><option>4</option><option>8</option><option>12</option><option>16</option></select></label><label>普通槽 K<select id="regular"><option value="auto">自动</option><option>3</option><option>4</option><option>6</option><option>8</option><option>12</option><option>16</option></select></label></div>
 <label>乐观槽 O<select id="optimistic"><option>1</option><option>0</option><option>2</option></select></label>
 <button id="start-download" class="primary" disabled>开始下载</button><button id="recommend" class="secondary">查看深度学习建议</button><div id="recommendation" class="explanation" hidden></div>
 </aside><article class="panel workspace"><div class="panel-head"><div><h2 id="task-name">文件下载进度</h2><p id="task-state">选择种子后查看文件列表</p></div><div class="actions"><button id="pause" disabled>异常暂停</button><button id="resume" disabled>继续下载</button></div></div>
 <div class="metrics"><div><span>已校验分片</span><strong id="pieces">—</strong></div><div><span>完成进度</span><strong id="progress">—</strong></div><div><span>接收速率</span><strong id="rate">—</strong></div><div><span>工作线程</span><strong id="worker-count">—</strong></div></div>
+<section id="speed-control" class="speed-control" hidden aria-label="实时速度调度参数">
+<div class="panel-head"><h3>速度优先实时调度</h3><span id="speed-verified">等待校验吞吐观测</span></div>
+<div class="speed-grid"><div><span>下载来源 活动 / 上限</span><strong id="speed-peers">—</strong></div><div><span>工作线程 实际 / 目标</span><strong id="speed-threads">—</strong></div><div><span>数据块 活动 / 上限</span><strong id="speed-blocks">—</strong></div><div><span>切片待完成 / 上限</span><strong id="speed-slices">—</strong></div><div><span>普通非阻塞槽 初值 → 当前</span><strong id="speed-regular">—</strong><small id="speed-grants"></small></div><div><span>块与切片选择</span><strong id="speed-strategy">—</strong></div></div>
+</section>
 <div class="legend"><span><i class="pending"></i>等待接收</span><span><i class="received"></i>已接收</span><span><i class="verified"></i>校验完成</span></div>
 <div id="files" class="files"><div class="empty"><span aria-hidden="true">▤</span><h3>每个文件单独展示</h3><p>上传种子后，可以查看文件和切片进度。</p></div></div>
 <details class="logs"><summary>运行日志</summary><pre id="log">等待下载任务</pre></details>
 </article></section>
 <section id="experiments" class="tab-panel" hidden><div class="panel"><div class="panel-head"><div><h2>真实实验结果</h2><p id="study-state">正在读取已有实验</p></div><button id="smoke" class="primary">运行快速验收</button></div>
+<section class="speed-study"><h3>下载速度优先对照</h3><label>网络条件<select id="speed-scenario"><option value="lan">低延迟</option><option value="latency">80 ms 往返延迟</option><option value="few-highrtt">少供数端与 200 ms 延迟</option><option value="changing">中途交换快慢</option><option value="reciprocal">实际互惠传输</option></select></label><div id="speed-comparison" class="plot" aria-label="完整下载耗时对比"></div><div class="table-scroll"><table><thead><tr><th>方法</th><th>完成 / 总轮次</th><th>完整耗时中位数</th><th>已校验吞吐</th><th>累计 CPU</th></tr></thead><tbody id="speed-results"></tbody></table></div></section>
 <div class="filters"><label>工作线程<select id="chart-threads"><option>1</option><option selected>4</option><option>8</option></select></label><label>供数条件<select id="chart-profile"><option value="upload">容量固定</option><option value="changing">中途交换容量</option></select></label><button id="refresh" class="secondary">刷新结果</button></div>
 <div id="plot" class="plot" aria-label="不同槽位组合的有效吞吐对比"></div>
 <div class="table-scroll"><table><thead><tr><th>线程 T</th><th>普通槽 K</th><th>乐观槽 O</th><th>独立轮次</th><th>吞吐中位数</th><th>服务到的 Peer</th></tr></thead><tbody id="result-table"></tbody></table></div>

@@ -1,0 +1,688 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="612pt" height="273.6pt" viewBox="0 0 612 273.6" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-19T02:48:17.310158</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 273.6 
+L 612 273.6 
+L 612 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 33.00024 229.208655 
+L 294.44 229.208655 
+L 294.44 18.453365 
+L 33.00024 18.453365 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <defs>
+       <path id="m05c5982029" d="M 0 0 
+L 0 3.5 
+" style="stroke: #000000; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#m05c5982029" x="58.300862" y="229.208655" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_1">
+      <text style="font-size: 8.5px; font-family: 'SimSun'" transform="translate(45.550862 244.110999)">课程版</text>
+      <text style="font-size: 8.5px; font-family: 'SimSun'" transform="translate(45.550862 253.806311)">12线程</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2">
+      <g>
+       <use xlink:href="#m05c5982029" x="100.468565" y="229.208655" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_2">
+      <text style="font-size: 8.5px; font-family: 'SimSun'" transform="translate(87.718565 244.110999)">原在线</text>
+      <text style="font-size: 8.5px; font-family: 'SimSun'" transform="translate(87.718565 253.806311)">均衡版</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_3">
+      <g>
+       <use xlink:href="#m05c5982029" x="142.636268" y="229.208655" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_3">
+      <text style="font-size: 8.5px; font-family: 'SimSun'" transform="translate(129.886268 244.110999)">原深度</text>
+      <text style="font-size: 8.5px; font-family: 'SimSun'" transform="translate(129.886268 253.806311)">学习版</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_4">
+      <g>
+       <use xlink:href="#m05c5982029" x="184.803972" y="229.208655" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_4">
+      <text style="font-size: 8.5px; font-family: 'SimSun'" transform="translate(172.053972 244.110999)">新内核</text>
+      <text style="font-size: 8.5px; font-family: 'SimSun'" transform="translate(172.053972 253.806311)">低并发</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_5">
+      <g>
+       <use xlink:href="#m05c5982029" x="226.971675" y="229.208655" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_5">
+      <text style="font-size: 8.5px; font-family: 'SimSun'" transform="translate(214.221675 244.110999)">新内核</text>
+      <text style="font-size: 8.5px; font-family: 'SimSun'" transform="translate(209.971675 253.806311)">固定快档</text>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_6">
+      <g>
+       <use xlink:href="#m05c5982029" x="269.139378" y="229.208655" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_6">
+      <text style="font-size: 8.5px; font-family: 'SimSun'" transform="translate(252.139378 244.110999)">速度优先</text>
+      <text style="font-size: 8.5px; font-family: 'SimSun'" transform="translate(252.139378 253.806311)">自动调参</text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_7">
+      <path d="M 33.00024 229.208655 
+L 294.44 229.208655 
+" clip-path="url(#p212f03f485)" style="fill: none; stroke-dasharray: 0.5,0.825; stroke-dashoffset: 0; stroke: #d7dbde; stroke-width: 0.5"/>
+     </g>
+     <g id="line2d_8">
+      <defs>
+       <path id="m5be453b2d8" d="M 0 0 
+L -3.5 0 
+" style="stroke: #000000; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#m5be453b2d8" x="33.00024" y="229.208655" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_7">
+      <text style="font-size: 9px; font-family: 'SimSun'; text-anchor: end" x="26.00024" y="233.075842" transform="rotate(-0 26.00024 233.075842)">0</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_9">
+      <path d="M 33.00024 184.197766 
+L 294.44 184.197766 
+" clip-path="url(#p212f03f485)" style="fill: none; stroke-dasharray: 0.5,0.825; stroke-dashoffset: 0; stroke: #d7dbde; stroke-width: 0.5"/>
+     </g>
+     <g id="line2d_10">
+      <g>
+       <use xlink:href="#m5be453b2d8" x="33.00024" y="184.197766" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_8">
+      <text style="font-size: 9px; font-family: 'SimSun'; text-anchor: end" x="26.00024" y="188.064953" transform="rotate(-0 26.00024 188.064953)">5</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_11">
+      <path d="M 33.00024 139.186877 
+L 294.44 139.186877 
+" clip-path="url(#p212f03f485)" style="fill: none; stroke-dasharray: 0.5,0.825; stroke-dashoffset: 0; stroke: #d7dbde; stroke-width: 0.5"/>
+     </g>
+     <g id="line2d_12">
+      <g>
+       <use xlink:href="#m5be453b2d8" x="33.00024" y="139.186877" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_9">
+      <text style="font-size: 9px; font-family: 'SimSun'; text-anchor: end" x="26.00024" y="143.054064" transform="rotate(-0 26.00024 143.054064)">10</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_13">
+      <path d="M 33.00024 94.175988 
+L 294.44 94.175988 
+" clip-path="url(#p212f03f485)" style="fill: none; stroke-dasharray: 0.5,0.825; stroke-dashoffset: 0; stroke: #d7dbde; stroke-width: 0.5"/>
+     </g>
+     <g id="line2d_14">
+      <g>
+       <use xlink:href="#m5be453b2d8" x="33.00024" y="94.175988" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_10">
+      <text style="font-size: 9px; font-family: 'SimSun'; text-anchor: end" x="26.00024" y="98.043175" transform="rotate(-0 26.00024 98.043175)">15</text>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_15">
+      <path d="M 33.00024 49.165099 
+L 294.44 49.165099 
+" clip-path="url(#p212f03f485)" style="fill: none; stroke-dasharray: 0.5,0.825; stroke-dashoffset: 0; stroke: #d7dbde; stroke-width: 0.5"/>
+     </g>
+     <g id="line2d_16">
+      <g>
+       <use xlink:href="#m5be453b2d8" x="33.00024" y="49.165099" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_11">
+      <text style="font-size: 9px; font-family: 'SimSun'; text-anchor: end" x="26.00024" y="53.032286" transform="rotate(-0 26.00024 53.032286)">20</text>
+     </g>
+    </g>
+    <g id="text_12">
+     <text style="font-size: 10px; font-family: 'SimSun'; text-anchor: middle" x="11.59399" y="123.83101" transform="rotate(-90 11.59399 123.83101)">成功下载耗时（秒）</text>
+    </g>
+   </g>
+   <g id="patch_3">
+    <path d="M 172.786176 229.208655 
+L 196.821767 229.208655 
+L 196.821767 73.04749 
+L 172.786176 73.04749 
+z
+" clip-path="url(#p212f03f485)" style="fill: #d2ba92; stroke: #000000; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 214.953879 229.208655 
+L 238.98947 229.208655 
+L 238.98947 153.516526 
+L 214.953879 153.516526 
+z
+" clip-path="url(#p212f03f485)" style="fill: #729f90; stroke: #000000; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 257.121583 229.208655 
+L 281.157173 229.208655 
+L 281.157173 138.196835 
+L 257.121583 138.196835 
+z
+" clip-path="url(#p212f03f485)" style="fill: #337b70; stroke: #000000; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 33.00024 229.208655 
+L 33.00024 18.453365 
+" style="fill: none; stroke: #000000; stroke-width: 0.7; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 33.00024 229.208655 
+L 294.44 229.208655 
+" style="fill: none; stroke: #000000; stroke-width: 0.7; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 8px; font-family: 'SimSun'; text-anchor: middle" x="58.300862" y="50.066659" transform="rotate(-0 58.300862 50.066659)">0/3完成</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 8px; font-family: 'SimSun'; text-anchor: middle" x="58.300862" y="77.464846" transform="rotate(-0 58.300862 77.464846)">未完成</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 8px; font-family: 'SimSun'; text-anchor: middle" x="100.468565" y="50.066659" transform="rotate(-0 100.468565 50.066659)">0/3完成</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 8px; font-family: 'SimSun'; text-anchor: middle" x="100.468565" y="77.464846" transform="rotate(-0 100.468565 77.464846)">未完成</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 8px; font-family: 'SimSun'; text-anchor: middle" x="142.636268" y="50.066659" transform="rotate(-0 142.636268 50.066659)">0/3完成</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 8px; font-family: 'SimSun'; text-anchor: middle" x="142.636268" y="77.464846" transform="rotate(-0 142.636268 77.464846)">未完成</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 8px; font-family: 'SimSun'; text-anchor: middle" x="184.803972" y="50.746514" transform="rotate(-0 184.803972 50.746514)">17.35</text>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 8px; font-family: 'SimSun'; text-anchor: middle" x="226.971675" y="144.998848" transform="rotate(-0 226.971675 144.998848)">8.41</text>
+   </g>
+   <g id="text_21">
+    <text style="font-size: 8px; font-family: 'SimSun'; text-anchor: middle" x="269.139378" y="121.847695" transform="rotate(-0 269.139378 121.847695)">10.11</text>
+   </g>
+   <g id="text_22">
+    <text style="font-size: 11px; font-family: 'SimSun'; text-anchor: middle" x="163.72012" y="12.453365" transform="rotate(-0 163.72012 12.453365)">（a）实际互惠传输</text>
+   </g>
+   <g id="LineCollection_1">
+    <path d="M 184.803972 95.26283 
+L 184.803972 59.244711 
+" clip-path="url(#p212f03f485)" style="fill: none; stroke: #000000; stroke-width: 0.8"/>
+   </g>
+   <g id="line2d_17">
+    <defs>
+     <path id="me6e0b0dc0f" d="M 3 0 
+L -3 -0 
+" style="stroke: #000000"/>
+    </defs>
+    <g clip-path="url(#p212f03f485)">
+     <use xlink:href="#me6e0b0dc0f" x="184.803972" y="95.26283" style="fill: #1f77b4; stroke: #000000"/>
+    </g>
+   </g>
+   <g id="line2d_18">
+    <g clip-path="url(#p212f03f485)">
+     <use xlink:href="#me6e0b0dc0f" x="184.803972" y="59.244711" style="fill: #1f77b4; stroke: #000000"/>
+    </g>
+   </g>
+   <g id="LineCollection_2">
+    <path d="M 226.971675 154.572778 
+L 226.971675 153.497045 
+" clip-path="url(#p212f03f485)" style="fill: none; stroke: #000000; stroke-width: 0.8"/>
+   </g>
+   <g id="line2d_19">
+    <g clip-path="url(#p212f03f485)">
+     <use xlink:href="#me6e0b0dc0f" x="226.971675" y="154.572778" style="fill: #1f77b4; stroke: #000000"/>
+    </g>
+   </g>
+   <g id="line2d_20">
+    <g clip-path="url(#p212f03f485)">
+     <use xlink:href="#me6e0b0dc0f" x="226.971675" y="153.497045" style="fill: #1f77b4; stroke: #000000"/>
+    </g>
+   </g>
+   <g id="LineCollection_3">
+    <path d="M 269.139378 151.578492 
+L 269.139378 130.345892 
+" clip-path="url(#p212f03f485)" style="fill: none; stroke: #000000; stroke-width: 0.8"/>
+   </g>
+   <g id="line2d_21">
+    <g clip-path="url(#p212f03f485)">
+     <use xlink:href="#me6e0b0dc0f" x="269.139378" y="151.578492" style="fill: #1f77b4; stroke: #000000"/>
+    </g>
+   </g>
+   <g id="line2d_22">
+    <g clip-path="url(#p212f03f485)">
+     <use xlink:href="#me6e0b0dc0f" x="269.139378" y="130.345892" style="fill: #1f77b4; stroke: #000000"/>
+    </g>
+   </g>
+   <g id="PathCollection_1">
+    <defs>
+     <path id="m094d457d58" d="M 0 2 
+C 0.530406 2 1.03916 1.789267 1.414214 1.414214 
+C 1.789267 1.03916 2 0.530406 2 0 
+C 2 -0.530406 1.789267 -1.03916 1.414214 -1.414214 
+C 1.03916 -1.789267 0.530406 -2 0 -2 
+C -0.530406 -2 -1.03916 -1.789267 -1.414214 -1.414214 
+C -1.789267 -1.03916 -2 -0.530406 -2 0 
+C -2 0.530406 -1.789267 1.03916 -1.414214 1.414214 
+C -1.03916 1.789267 -0.530406 2 0 2 
+z
+" style="stroke: #000000; stroke-width: 0.6"/>
+    </defs>
+    <g clip-path="url(#p212f03f485)">
+     <use xlink:href="#m094d457d58" x="181.008878" y="95.26283" style="fill: #ffffff; stroke: #000000; stroke-width: 0.6"/>
+     <use xlink:href="#m094d457d58" x="184.803972" y="73.04749" style="fill: #ffffff; stroke: #000000; stroke-width: 0.6"/>
+     <use xlink:href="#m094d457d58" x="188.599065" y="59.244711" style="fill: #ffffff; stroke: #000000; stroke-width: 0.6"/>
+    </g>
+   </g>
+   <g id="PathCollection_2">
+    <g clip-path="url(#p212f03f485)">
+     <use xlink:href="#m094d457d58" x="223.176582" y="153.516526" style="fill: #ffffff; stroke: #000000; stroke-width: 0.6"/>
+     <use xlink:href="#m094d457d58" x="226.971675" y="153.497045" style="fill: #ffffff; stroke: #000000; stroke-width: 0.6"/>
+     <use xlink:href="#m094d457d58" x="230.766768" y="154.572778" style="fill: #ffffff; stroke: #000000; stroke-width: 0.6"/>
+    </g>
+   </g>
+   <g id="PathCollection_3">
+    <g clip-path="url(#p212f03f485)">
+     <use xlink:href="#m094d457d58" x="265.344285" y="138.196835" style="fill: #ffffff; stroke: #000000; stroke-width: 0.6"/>
+     <use xlink:href="#m094d457d58" x="269.139378" y="130.345892" style="fill: #ffffff; stroke: #000000; stroke-width: 0.6"/>
+     <use xlink:href="#m094d457d58" x="272.934471" y="151.578492" style="fill: #ffffff; stroke: #000000; stroke-width: 0.6"/>
+    </g>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="patch_8">
+    <path d="M 347.56 229.208655 
+L 608.99976 229.208655 
+L 608.99976 18.453365 
+L 347.56 18.453365 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g clip-path="url(#p2821cd124f)">
+    <image xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAABawAAASSCAYAAABdWalUAAAkxElEQVR4nO3csQmAQBAAQRX7j2xKK7AECzDXIl5wg5kCjufC5fj5vs5nAgAAhmzHboMAADBoGR0AAAAAAABfEKwBAAAAAEgQrAEAAAAASBCsAQAAAABIEKwBAAAAAEgQrAEAAAAASBCsAQAAAABIEKwBAAAAAEgQrAEAAAAASBCsAQAAAABIEKwBAAAAAEgQrAEAAAAASBCsAQAAAABIEKwBAAAAAEgQrAEAAAAASBCsAQAAAABIEKwBAAAAAEgQrAEAAAAASBCsAQAAAABIEKwBAAAAAEgQrAEAAAAASBCsAQAAAABIEKwBAAAAAEgQrAEAAAAASBCsAQAAAABIEKwBAAAAAEgQrAEAAAAASBCsAQAAAABIEKwBAAAAAEgQrAEAAAAASBCsAQAAAABIEKwBAAAAAEgQrAEAAAAASBCsAQAAAABIEKwBAAAAAEgQrAEAAAAASBCsAQAAAABIEKwBAAAAAEgQrAEAAAAASBCsAQAAAABIEKwBAAAAAEgQrAEAAAAASBCsAQAAAABIEKwBAAAAAEgQrAEAAAAASBCsAQAAAABIEKwBAAAAAEgQrAEAAAAASBCsAQAAAABIEKwBAAAAAEgQrAEAAAAASBCsAQAAAABIEKwBAAAAAEgQrAEAAAAASBCsAQAAAABIEKwBAAAAAEgQrAEAAAAASBCsAQAAAABIEKwBAAAAAEgQrAEAAAAASBCsAQAAAABIEKwBAAAAAEgQrAEAAAAASBCsAQAAAABIEKwBAAAAAEgQrAEAAAAASBCsAQAAAABIEKwBAAAAAEgQrAEAAAAASBCsAQAAAABIEKwBAAAAAEgQrAEAAAAASBCsAQAAAABIEKwBAAAAAEgQrAEAAAAASBCsAQAAAABIEKwBAAAAAEgQrAEAAAAASBCsAQAAAABIEKwBAAAAAEgQrAEAAAAASBCsAQAAAABIEKwBAAAAAEgQrAEAAAAASBCsAQAAAABIEKwBAAAAAEgQrAEAAAAASBCsAQAAAABIEKwBAAAAAEgQrAEAAAAASBCsAQAAAABIEKwBAAAAAEgQrAEAAAAASBCsAQAAAABIEKwBAAAAAEgQrAEAAAAASBCsAQAAAABIEKwBAAAAAEgQrAEAAAAASBCsAQAAAABIEKwBAAAAAEgQrAEAAAAASBCsAQAAAABIEKwBAAAAAEgQrAEAAAAASBCsAQAAAABIEKwBAAAAAEgQrAEAAAAASBCsAQAAAABIEKwBAAAAAEgQrAEAAAAASBCsAQAAAABIEKwBAAAAAEgQrAEAAAAASBCsAQAAAABIEKwBAAAAAEgQrAEAAAAASBCsAQAAAABIEKwBAAAAAEgQrAEAAAAASBCsAQAAAABIEKwBAAAAAEgQrAEAAAAASBCsAQAAAABIEKwBAAAAAEgQrAEAAAAASBCsAQAAAABIEKwBAAAAAEgQrAEAAAAASBCsAQAAAABIEKwBAAAAAEgQrAEAAAAASBCsAQAAAABIEKwBAAAAAEgQrAEAAAAASBCsAQAAAABIEKwBAAAAAEgQrAEAAAAASBCsAQAAAABIEKwBAAAAAEgQrAEAAAAASBCsAQAAAABIEKwBAAAAAEgQrAEAAAAASBCsAQAAAABIEKwBAAAAAEgQrAEAAAAASBCsAQAAAABIEKwBAAAAAEgQrAEAAAAASBCsAQAAAABIEKwBAAAAAEgQrAEAAAAASBCsAQAAAABIEKwBAAAAAEgQrAEAAAAASBCsAQAAAABIEKwBAAAAAEgQrAEAAAAASBCsAQAAAABIEKwBAAAAAEgQrAEAAAAASBCsAQAAAABIEKwBAAAAAEgQrAEAAAAASBCsAQAAAABIEKwBAAAAAEgQrAEAAAAASBCsAQAAAABIEKwBAAAAAEgQrAEAAAAASBCsAQAAAABIEKwBAAAAAEgQrAEAAAAASBCsAQAAAABIEKwBAAAAAEgQrAEAAAAASBCsAQAAAABIEKwBAAAAAEgQrAEAAAAASBCsAQAAAABIEKwBAAAAAEgQrAEAAAAASBCsAQAAAABIEKwBAAAAAEgQrAEAAAAASBCsAQAAAABIEKwBAAAAAEgQrAEAAAAASBCsAQAAAABIEKwBAAAAAEgQrAEAAAAASBCsAQAAAABIEKwBAAAAAEgQrAEAAAAASBCsAQAAAABIEKwBAAAAAEgQrAEAAAAASBCsAQAAAABIEKwBAAAAAEgQrAEAAAAASBCsAQAAAABIEKwBAAAAAEgQrAEAAAAASBCsAQAAAABIEKwBAAAAAEgQrAEAAAAASBCsAQAAAABIEKwBAAAAAEgQrAEAAAAASBCsAQAAAABIEKwBAAAAAEgQrAEAAAAASBCsAQAAAABIEKwBAAAAAEgQrAEAAAAASBCsAQAAAABIEKwBAAAAAEgQrAEAAAAASBCsAQAAAABIEKwBAAAAAEgQrAEAAAAASBCsAQAAAABIEKwBAAAAAEgQrAEAAAAASBCsAQAAAABIEKwBAAAAAEgQrAEAAAAASBCsAQAAAABIEKwBAAAAAEgQrAEAAAAASBCsAQAAAABIEKwBAAAAAEhYt2P/+w0AAAAAAODCGgAAAACABl+CAAAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAACQIFgDAAAAAJAgWAMAAAAAkCBYAwAAAAAwFbzFOhEnXyRtVAAAAABJRU5ErkJggg==" id="image54a9becb72" transform="scale(1 -1) translate(0 -210.6)" x="347.58" y="-18.54" width="261.36" height="210.6"/>
+   </g>
+   <g id="matplotlib.axis_3">
+    <g id="xtick_7">
+     <g id="line2d_23">
+      <g>
+       <use xlink:href="#m05c5982029" x="369.346647" y="229.208655" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_23">
+      <text style="font-size: 8px; font-family: 'SimSun'" transform="translate(357.346647 243.646155)">课程版</text>
+      <text style="font-size: 8px; font-family: 'SimSun'" transform="translate(357.346647 252.771155)">12线程</text>
+     </g>
+    </g>
+    <g id="xtick_8">
+     <g id="line2d_24">
+      <g>
+       <use xlink:href="#m05c5982029" x="412.91994" y="229.208655" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_24">
+      <text style="font-size: 8px; font-family: 'SimSun'" transform="translate(400.91994 243.646155)">原在线</text>
+      <text style="font-size: 8px; font-family: 'SimSun'" transform="translate(400.91994 252.771155)">均衡版</text>
+     </g>
+    </g>
+    <g id="xtick_9">
+     <g id="line2d_25">
+      <g>
+       <use xlink:href="#m05c5982029" x="456.493233" y="229.208655" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_25">
+      <text style="font-size: 8px; font-family: 'SimSun'" transform="translate(444.493233 243.646155)">原深度</text>
+      <text style="font-size: 8px; font-family: 'SimSun'" transform="translate(444.493233 252.771155)">学习版</text>
+     </g>
+    </g>
+    <g id="xtick_10">
+     <g id="line2d_26">
+      <g>
+       <use xlink:href="#m05c5982029" x="500.066527" y="229.208655" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_26">
+      <text style="font-size: 8px; font-family: 'SimSun'" transform="translate(488.066527 243.646155)">新内核</text>
+      <text style="font-size: 8px; font-family: 'SimSun'" transform="translate(488.066527 252.771155)">低并发</text>
+     </g>
+    </g>
+    <g id="xtick_11">
+     <g id="line2d_27">
+      <g>
+       <use xlink:href="#m05c5982029" x="543.63982" y="229.208655" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_27">
+      <text style="font-size: 8px; font-family: 'SimSun'" transform="translate(531.63982 243.646155)">新内核</text>
+      <text style="font-size: 8px; font-family: 'SimSun'" transform="translate(527.63982 252.771155)">固定快档</text>
+     </g>
+    </g>
+    <g id="xtick_12">
+     <g id="line2d_28">
+      <g>
+       <use xlink:href="#m05c5982029" x="587.213113" y="229.208655" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_28">
+      <text style="font-size: 8px; font-family: 'SimSun'" transform="translate(571.213113 243.646155)">速度优先</text>
+      <text style="font-size: 8px; font-family: 'SimSun'" transform="translate(571.213113 252.771155)">自动调参</text>
+     </g>
+    </g>
+    <g id="xtick_13">
+     <g id="line2d_29">
+      <path d="M 347.56 229.208655 
+L 347.56 18.453365 
+" clip-path="url(#p2821cd124f)" style="fill: none; stroke: #ffffff; stroke-linecap: square"/>
+     </g>
+    </g>
+    <g id="xtick_14">
+     <g id="line2d_30">
+      <path d="M 391.133293 229.208655 
+L 391.133293 18.453365 
+" clip-path="url(#p2821cd124f)" style="fill: none; stroke: #ffffff; stroke-linecap: square"/>
+     </g>
+    </g>
+    <g id="xtick_15">
+     <g id="line2d_31">
+      <path d="M 434.706587 229.208655 
+L 434.706587 18.453365 
+" clip-path="url(#p2821cd124f)" style="fill: none; stroke: #ffffff; stroke-linecap: square"/>
+     </g>
+    </g>
+    <g id="xtick_16">
+     <g id="line2d_32">
+      <path d="M 478.27988 229.208655 
+L 478.27988 18.453365 
+" clip-path="url(#p2821cd124f)" style="fill: none; stroke: #ffffff; stroke-linecap: square"/>
+     </g>
+    </g>
+    <g id="xtick_17">
+     <g id="line2d_33">
+      <path d="M 521.853173 229.208655 
+L 521.853173 18.453365 
+" clip-path="url(#p2821cd124f)" style="fill: none; stroke: #ffffff; stroke-linecap: square"/>
+     </g>
+    </g>
+    <g id="xtick_18">
+     <g id="line2d_34">
+      <path d="M 565.426467 229.208655 
+L 565.426467 18.453365 
+" clip-path="url(#p2821cd124f)" style="fill: none; stroke: #ffffff; stroke-linecap: square"/>
+     </g>
+    </g>
+    <g id="xtick_19">
+     <g id="line2d_35">
+      <path d="M 608.99976 229.208655 
+L 608.99976 18.453365 
+" clip-path="url(#p2821cd124f)" style="fill: none; stroke: #ffffff; stroke-linecap: square"/>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_4">
+    <g id="ytick_6">
+     <g id="line2d_36">
+      <g>
+       <use xlink:href="#m5be453b2d8" x="347.56" y="39.528894" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_29">
+      <text style="font-size: 8px; font-family: 'SimSun'; text-anchor: end" x="340.56" y="42.966394" transform="rotate(-0 340.56 42.966394)">低延迟</text>
+     </g>
+    </g>
+    <g id="ytick_7">
+     <g id="line2d_37">
+      <g>
+       <use xlink:href="#m5be453b2d8" x="347.56" y="81.679952" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_30">
+      <text style="font-size: 8px; font-family: 'SimSun'; text-anchor: end" x="340.56" y="85.117452" transform="rotate(-0 340.56 85.117452)">80 ms延迟</text>
+     </g>
+    </g>
+    <g id="ytick_8">
+     <g id="line2d_38">
+      <g>
+       <use xlink:href="#m5be453b2d8" x="347.56" y="123.83101" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_31">
+      <text style="font-size: 8px; font-family: 'SimSun'" transform="translate(308.56 122.98726)">少来源与</text>
+      <text style="font-size: 8px; font-family: 'SimSun'" transform="translate(300.56 132.11226)">200 ms延迟</text>
+     </g>
+    </g>
+    <g id="ytick_9">
+     <g id="line2d_39">
+      <g>
+       <use xlink:href="#m5be453b2d8" x="347.56" y="165.982068" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_32">
+      <text style="font-size: 8px; font-family: 'SimSun'; text-anchor: end" x="340.56" y="169.419568" transform="rotate(-0 340.56 169.419568)">交换快慢</text>
+     </g>
+    </g>
+    <g id="ytick_10">
+     <g id="line2d_40">
+      <g>
+       <use xlink:href="#m5be453b2d8" x="347.56" y="208.133126" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_33">
+      <text style="font-size: 8px; font-family: 'SimSun'; text-anchor: end" x="340.56" y="211.570626" transform="rotate(-0 340.56 211.570626)">互惠传输</text>
+     </g>
+    </g>
+    <g id="ytick_11">
+     <g id="line2d_41">
+      <path d="M 347.56 18.453365 
+L 608.99976 18.453365 
+" clip-path="url(#p2821cd124f)" style="fill: none; stroke: #ffffff; stroke-linecap: square"/>
+     </g>
+    </g>
+    <g id="ytick_12">
+     <g id="line2d_42">
+      <path d="M 347.56 60.604423 
+L 608.99976 60.604423 
+" clip-path="url(#p2821cd124f)" style="fill: none; stroke: #ffffff; stroke-linecap: square"/>
+     </g>
+    </g>
+    <g id="ytick_13">
+     <g id="line2d_43">
+      <path d="M 347.56 102.755481 
+L 608.99976 102.755481 
+" clip-path="url(#p2821cd124f)" style="fill: none; stroke: #ffffff; stroke-linecap: square"/>
+     </g>
+    </g>
+    <g id="ytick_14">
+     <g id="line2d_44">
+      <path d="M 347.56 144.906539 
+L 608.99976 144.906539 
+" clip-path="url(#p2821cd124f)" style="fill: none; stroke: #ffffff; stroke-linecap: square"/>
+     </g>
+    </g>
+    <g id="ytick_15">
+     <g id="line2d_45">
+      <path d="M 347.56 187.057597 
+L 608.99976 187.057597 
+" clip-path="url(#p2821cd124f)" style="fill: none; stroke: #ffffff; stroke-linecap: square"/>
+     </g>
+    </g>
+    <g id="ytick_16">
+     <g id="line2d_46">
+      <path d="M 347.56 229.208655 
+L 608.99976 229.208655 
+" clip-path="url(#p2821cd124f)" style="fill: none; stroke: #ffffff; stroke-linecap: square"/>
+     </g>
+    </g>
+   </g>
+   <g id="patch_9">
+    <path d="M 347.56 229.208655 
+L 347.56 18.453365 
+" style="fill: none; stroke: #000000; stroke-width: 0.7; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 347.56 229.208655 
+L 608.99976 229.208655 
+" style="fill: none; stroke: #000000; stroke-width: 0.7; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_34">
+    <text style="font-size: 9px; font-family: 'SimSun'; text-anchor: middle" x="369.346647" y="42.763269" transform="rotate(-0 369.346647 42.763269)">3/3</text>
+   </g>
+   <g id="text_35">
+    <text style="font-size: 9px; font-family: 'SimSun'; text-anchor: middle" x="412.91994" y="42.763269" transform="rotate(-0 412.91994 42.763269)">3/3</text>
+   </g>
+   <g id="text_36">
+    <text style="font-size: 9px; font-family: 'SimSun'; text-anchor: middle" x="456.493233" y="42.763269" transform="rotate(-0 456.493233 42.763269)">3/3</text>
+   </g>
+   <g id="text_37">
+    <text style="font-size: 9px; font-family: 'SimSun'; text-anchor: middle" x="500.066527" y="42.763269" transform="rotate(-0 500.066527 42.763269)">3/3</text>
+   </g>
+   <g id="text_38">
+    <text style="font-size: 9px; font-family: 'SimSun'; text-anchor: middle" x="543.63982" y="42.763269" transform="rotate(-0 543.63982 42.763269)">3/3</text>
+   </g>
+   <g id="text_39">
+    <text style="font-size: 9px; font-family: 'SimSun'; text-anchor: middle" x="587.213113" y="42.763269" transform="rotate(-0 587.213113 42.763269)">3/3</text>
+   </g>
+   <g id="text_40">
+    <text style="font-size: 9px; font-family: 'SimSun'; text-anchor: middle" x="369.346647" y="84.914327" transform="rotate(-0 369.346647 84.914327)">3/3</text>
+   </g>
+   <g id="text_41">
+    <text style="font-size: 9px; font-family: 'SimSun'; text-anchor: middle" x="412.91994" y="84.914327" transform="rotate(-0 412.91994 84.914327)">3/3</text>
+   </g>
+   <g id="text_42">
+    <text style="font-size: 9px; font-family: 'SimSun'; text-anchor: middle" x="456.493233" y="84.914327" transform="rotate(-0 456.493233 84.914327)">3/3</text>
+   </g>
+   <g id="text_43">
+    <text style="font-size: 9px; font-family: 'SimSun'; text-anchor: middle" x="500.066527" y="84.914327" transform="rotate(-0 500.066527 84.914327)">3/3</text>
+   </g>
+   <g id="text_44">
+    <text style="font-size: 9px; font-family: 'SimSun'; text-anchor: middle" x="543.63982" y="84.914327" transform="rotate(-0 543.63982 84.914327)">3/3</text>
+   </g>
+   <g id="text_45">
+    <text style="font-size: 9px; font-family: 'SimSun'; text-anchor: middle" x="587.213113" y="84.914327" transform="rotate(-0 587.213113 84.914327)">3/3</text>
+   </g>
+   <g id="text_46">
+    <text style="font-size: 9px; font-family: 'SimSun'; text-anchor: middle" x="369.346647" y="127.065385" transform="rotate(-0 369.346647 127.065385)">3/3</text>
+   </g>
+   <g id="text_47">
+    <text style="font-size: 9px; font-family: 'SimSun'; text-anchor: middle" x="412.91994" y="127.065385" transform="rotate(-0 412.91994 127.065385)">3/3</text>
+   </g>
+   <g id="text_48">
+    <text style="font-size: 9px; font-family: 'SimSun'; text-anchor: middle" x="456.493233" y="127.065385" transform="rotate(-0 456.493233 127.065385)">3/3</text>
+   </g>
+   <g id="text_49">
+    <text style="font-size: 9px; font-family: 'SimSun'; text-anchor: middle" x="500.066527" y="127.065385" transform="rotate(-0 500.066527 127.065385)">3/3</text>
+   </g>
+   <g id="text_50">
+    <text style="font-size: 9px; font-family: 'SimSun'; text-anchor: middle" x="543.63982" y="127.065385" transform="rotate(-0 543.63982 127.065385)">3/3</text>
+   </g>
+   <g id="text_51">
+    <text style="font-size: 9px; font-family: 'SimSun'; text-anchor: middle" x="587.213113" y="127.065385" transform="rotate(-0 587.213113 127.065385)">3/3</text>
+   </g>
+   <g id="text_52">
+    <text style="font-size: 9px; font-family: 'SimSun'; text-anchor: middle" x="369.346647" y="169.216443" transform="rotate(-0 369.346647 169.216443)">3/3</text>
+   </g>
+   <g id="text_53">
+    <text style="font-size: 9px; font-family: 'SimSun'; text-anchor: middle" x="412.91994" y="169.216443" transform="rotate(-0 412.91994 169.216443)">3/3</text>
+   </g>
+   <g id="text_54">
+    <text style="font-size: 9px; font-family: 'SimSun'; text-anchor: middle" x="456.493233" y="169.216443" transform="rotate(-0 456.493233 169.216443)">3/3</text>
+   </g>
+   <g id="text_55">
+    <text style="font-size: 9px; font-family: 'SimSun'; text-anchor: middle" x="500.066527" y="169.216443" transform="rotate(-0 500.066527 169.216443)">3/3</text>
+   </g>
+   <g id="text_56">
+    <text style="font-size: 9px; font-family: 'SimSun'; text-anchor: middle" x="543.63982" y="169.216443" transform="rotate(-0 543.63982 169.216443)">3/3</text>
+   </g>
+   <g id="text_57">
+    <text style="font-size: 9px; font-family: 'SimSun'; text-anchor: middle" x="587.213113" y="169.216443" transform="rotate(-0 587.213113 169.216443)">3/3</text>
+   </g>
+   <g id="text_58">
+    <text style="font-size: 9px; font-family: 'SimSun'; text-anchor: middle" x="369.346647" y="211.367501" transform="rotate(-0 369.346647 211.367501)">0/3</text>
+   </g>
+   <g id="text_59">
+    <text style="font-size: 9px; font-family: 'SimSun'; text-anchor: middle" x="412.91994" y="211.367501" transform="rotate(-0 412.91994 211.367501)">0/3</text>
+   </g>
+   <g id="text_60">
+    <text style="font-size: 9px; font-family: 'SimSun'; text-anchor: middle" x="456.493233" y="211.367501" transform="rotate(-0 456.493233 211.367501)">0/3</text>
+   </g>
+   <g id="text_61">
+    <text style="font-size: 9px; font-family: 'SimSun'; text-anchor: middle" x="500.066527" y="211.367501" transform="rotate(-0 500.066527 211.367501)">3/3</text>
+   </g>
+   <g id="text_62">
+    <text style="font-size: 9px; font-family: 'SimSun'; text-anchor: middle" x="543.63982" y="211.367501" transform="rotate(-0 543.63982 211.367501)">3/3</text>
+   </g>
+   <g id="text_63">
+    <text style="font-size: 9px; font-family: 'SimSun'; text-anchor: middle" x="587.213113" y="211.367501" transform="rotate(-0 587.213113 211.367501)">3/3</text>
+   </g>
+   <g id="text_64">
+    <text style="font-size: 11px; font-family: 'SimSun'; text-anchor: middle" x="478.27988" y="12.453365" transform="rotate(-0 478.27988 12.453365)">（b）五类条件的完成轮次</text>
+   </g>
+  </g>
+  <g id="text_65">
+   <text style="font-size: 9px; font-family: 'SimSun'; text-anchor: middle" x="306" y="269.334135" transform="rotate(-0 306 269.334135)">未完成轮次仅以完成数和文字标注，不赋值为零秒，不参与成功耗时中位数。</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p212f03f485">
+   <rect x="33.00024" y="18.453365" width="261.43976" height="210.75529"/>
+  </clipPath>
+  <clipPath id="p2821cd124f">
+   <rect x="347.56" y="18.453365" width="261.43976" height="210.75529"/>
+  </clipPath>
+ </defs>
+</svg>
