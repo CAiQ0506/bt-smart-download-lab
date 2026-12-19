@@ -1,0 +1,59 @@
+{
+  "selected_run": "027-r1-reciprocal-speed-auto",
+  "selection": "middle complete duration among the three successful reciprocal runs",
+  "actual_complete_seconds": 10.109978,
+  "telemetry_last_seconds": 10.003951,
+  "telemetry_rows": 97,
+  "files": 128,
+  "pieces": 257,
+  "input_sha256": {
+    "experiments\\data\\speed-main\\results.json": "ed5a8720ac5b7648394c1764e3abcba435e6a3373971343a59b2ae2bc1c31e2b",
+    "experiments\\data\\speed-main\\trials\\027-r1-reciprocal-speed-auto\\controller.json": "24c165f5e2eadbec533a86ff5248d22c019b7f4240a371e676a6c776fb575cac",
+    "results\\speed-summary.json": "8d0a99c1d9542bbdbe7ce443e991c41c43e98cd1f212e7405c95d37ba470f52f"
+  },
+  "transform": "unmodified telemetry, post-step display, no smoothing or invented endpoint samples",
+  "interpretation": "P is source scheduling budget; K is local ordinary upload grant budget. Initial K and optimized K refer to one variable. O is separate.",
+  "figures": [
+    {
+      "name": "01-来源线程与普通非阻塞名额实时调整",
+      "description": "P/T/K的原始遥测；peers_active是持有待完成请求的来源数量，不等同远端Unchoke数量。",
+      "kind": "single native run, not averaged replicates",
+      "width_cm": 25.4,
+      "height_cm": 17.02
+    },
+    {
+      "name": "02-同时下载的块与切片数量实时调整",
+      "description": "块与片的原始目标及实际状态，保留目标缩小时的排空过渡。",
+      "kind": "single native run, not averaged replicates",
+      "width_cm": 25.4,
+      "height_cm": 11.94
+    },
+    {
+      "name": "03-数据块与切片选择策略的实际轨迹",
+      "description": "仅绘制日志已记录的块规则与切片规则；本轮块规则没有切换。",
+      "kind": "single native run, not averaged replicates",
+      "width_cm": 25.4,
+      "height_cm": 12.19
+    },
+    {
+      "name": "04-下载速度优化前后实测对比",
+      "kind": "complete-time medians and all successful raw observations; n=3; min-max ranges",
+      "source": "results/figures/speed/01-速度优先与前期版本对比.png"
+    }
+  ],
+  "outputs_sha256": {
+    "01-来源线程与普通非阻塞名额实时调整.pdf": "814b118a0a4cd62df4d26bbe45a2304d280fe38e2ad0838879556a1fc2b4b6a5",
+    "01-来源线程与普通非阻塞名额实时调整.png": "a17118940060069970a1a267e9dd781cf353490f40ec4e25d86697f74e494fba",
+    "01-来源线程与普通非阻塞名额实时调整.svg": "29dc61ab2a2bf0c2f2db812e6d68cde9e0440d988979081cec65aaa5aa816c1e",
+    "02-同时下载的块与切片数量实时调整.pdf": "912046ef542ae72527f2fd5e02b1294fa7dfe86b75c5db1967b7291b0defb749",
+    "02-同时下载的块与切片数量实时调整.png": "895f603b5384289b5844e77693e4937851c226ddadb46e843e1e4a3eb6758500",
+    "02-同时下载的块与切片数量实时调整.svg": "8f658ea374c1b1e909442418df7fcc2cf9c8a8116ce8a19844ddbf73d6653d17",
+    "03-数据块与切片选择策略的实际轨迹.pdf": "7bd729c0471f7370f8d7209d7d774d14d641af68826d2c14a692c95bbdf687a6",
+    "03-数据块与切片选择策略的实际轨迹.png": "dafce1a112b9e36b860f74c0854453b9691cd50e5b3c6adbdecb5cfcd3fbfb1b",
+    "03-数据块与切片选择策略的实际轨迹.svg": "742ced0154f26f05e8ea885799149c5d24e9e9620213ff6817ccb6f8054ac4cd",
+    "04-下载速度优化前后实测对比.pdf": "ee42d9b85230ba1e78031b8a1ac68215bff44f5473f72d9f3e04c030c5eab248",
+    "04-下载速度优化前后实测对比.png": "33c2cebffadc28bfcccfcb54040521aba859396a3f5b03901c1daddc89b11ce3",
+    "04-下载速度优化前后实测对比.svg": "ca787623116e74e1e5aba2825235cb5fe05483171b976242225eca846ee68693",
+    "该轮实时记录.csv": "745b01b0a9fe793b5560e46e8e59de3ee66d892d0936a33d5aff6bc52b3c487c"
+  }
+}
