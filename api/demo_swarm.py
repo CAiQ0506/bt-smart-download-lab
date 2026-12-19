@@ -13,10 +13,12 @@ async def message(reader):
 class DemoSwarm:
     def __init__(self,home):
         self.home=Path(home);self.home.mkdir(parents=True,exist_ok=True)
-        content=random.Random(2741).randbytes(8*1048576+113)
-        count=16;files=[];offset=0;source=self.home/'demo-source';source.mkdir(exist_ok=True)
-        for i in range(count):
-            length=524288 if i<count-1 else len(content)-offset;name=f'demo-{i+1:02d}.bin'
+        # A small four-file fixture keeps every file visible in the download view.
+        lengths=[524288,524288,524288,262144+113]
+        content=random.Random(2741).randbytes(sum(lengths))
+        files=[];offset=0;source=self.home/'demo-source';source.mkdir(exist_ok=True)
+        for i,length in enumerate(lengths):
+            name=f'demo-{i+1:02d}.bin'
             (source/name).write_bytes(content[offset:offset+length]);offset+=length
             files.append({b'length':length,b'path':[name.encode()]})
         piece=262144;info={b'name':b'demo-source',b'files':files,b'piece length':piece,
@@ -63,7 +65,8 @@ class DemoSwarm:
                 elif body and body[0]==6:
                     piece,offset,size=struct.unpack('!III',body[1:]);start=piece*self.dataset.piece_bytes+offset
                     if not 0<size<=16384 or offset+size>min(self.dataset.piece_bytes,self.dataset.total-piece*self.dataset.piece_bytes):return
-                    await asyncio.sleep(.08)
+                    # Demonstration pacing only; formal benchmark sources are separate.
+                    await asyncio.sleep(.32)
                     writer.write(packet(7,struct.pack('!II',piece,offset)+self.payload[start:start+size]));await writer.drain()
         except (asyncio.IncompleteReadError,ConnectionError,BrokenPipeError):pass
         finally:self.writers.discard(writer);writer.close()

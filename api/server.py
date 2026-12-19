@@ -72,10 +72,10 @@ def make_handler(runtime):
         def do_POST(self):self.safe(self.post)
         def get(self):
             url=urlsplit(self.path);parts=url.path.strip('/').split('/');q=parse_qs(url.query)
-            if url.path in ['/','/app.js','/style.css']:
-                filename={'/':'index.html','/app.js':'app.js','/style.css':'style.css'}[url.path]
+            if url.path in ['/','/app.js','/style.css','/compact.css']:
+                filename={'/':'index.html','/app.js':'app.js','/style.css':'style.css','/compact.css':'compact.css'}[url.path]
                 mime={'index.html':'text/html; charset=utf-8','app.js':'application/javascript; charset=utf-8',
-                      'style.css':'text/css; charset=utf-8'}[filename]
+                      'style.css':'text/css; charset=utf-8','compact.css':'text/css; charset=utf-8'}[filename]
                 return self.reply(200,(ROOT/'web'/filename).read_bytes(),mime)
             if url.path=='/api/openapi.json':return self.reply(200,openapi())
             if url.path=='/api/health':return self.reply(200,{'status':'ok','native_client':(ROOT/'vendor/smart/ttorrent').is_file(),
